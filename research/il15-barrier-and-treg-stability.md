@@ -183,8 +183,8 @@ These knockout studies do not predict the magnitude of risk from transient pharm
 A key translational design constraint is therefore to distinguish intestinal epithelial and lamina-propria IL-15 from systemic IL-15-dependent NK and memory CD8 biology. Abadie et al. 2020 provide a celiac-relevant mouse model in which IL-15 expression in both intestinal epithelium and lamina propria was required for villous atrophy after gluten feeding; this supports compartment-specific investigation, not a proven safe delivery method.
 
 Sources:
-- Lodolce et al. 2000, PMID 10704459, DOI 10.1084/jem.191.5.771: https://pubmed.ncbi.nlm.nih.gov/10704459/
-- Becker et al. 2002, PMID 12070285, DOI 10.1084/jem.195.12.1541: https://pmc.ncbi.nlm.nih.gov/articles/PMC2193552/
+- Kennedy et al. 2000, PMID 10704459, DOI 10.1084/jem.191.5.771: https://pubmed.ncbi.nlm.nih.gov/10704459/
+- Becker et al. 2002, PMID 12070282, DOI 10.1084/jem.20020369: https://pmc.ncbi.nlm.nih.gov/articles/PMC2193552/
 - Abadie et al. 2020, DOI 10.1038/s41586-020-2003-8: https://pmc.ncbi.nlm.nih.gov/articles/PMC7047598/
 
 This adds a fourth axis to the proposed experimental framework: systemic immune competence. Any IL-15 pathway research should distinguish local target engagement and epithelial protection from effects on NK-cell function and memory CD8 maintenance. This is a preclinical research consideration, not a treatment recommendation.
