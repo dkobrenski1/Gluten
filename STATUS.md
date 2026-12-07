@@ -62,6 +62,10 @@ This is a provisional organizing model, not an established causal sequence.
 - Mouse genetic-deficiency studies show IL-15 is important for NK-cell biology, antiviral defense, and memory CD8 T-cell renewal. These findings do not quantify risks from transient or gut-restricted pharmacologic inhibition, but they make systemic blockade a significant design concern.
 - The next question is whether intestinal IL-15 signaling can be selectively modulated while preserving systemic immune functions. This remains an unproven engineering hypothesis.
 
+## Latest research update — IL-15 compartments and downstream pathways
+
+Added LIT-0029 (Di Sabatino et al. 2006) and LIT-0030 (Sarra et al. 2013), strengthening the human mechanistic evidence for epithelial IL-15-driven IEL cytotoxicity/survival and IL-15/Akt/STAT3/IL-21 inflammatory amplification. Created `research/il15-signaling-compartments-and-downstream-pathways.md`. The revised model separates epithelial IEL activation, IEL JAK3/STAT5 survival, lamina-propria Akt/STAT3/IL-21, impaired TGF-beta/Smad3 regulation, and systemic NK/memory-CD8 biology. Localized IL-15 modulation remains a hypothesis, not an established safe delivery strategy.
+
 ## Next three priorities
 
 1. **Bridge the IL-15 gap:** determine whether Porret-style engineered Tregs suppress gluten-specific effector cells under IL-15-conditioned conditions, using human celiac-derived cells or relevant tissue models.
