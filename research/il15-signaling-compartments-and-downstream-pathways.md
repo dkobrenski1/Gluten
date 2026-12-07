@@ -58,6 +58,17 @@ Two additional studies make the IL-15/Akt/STAT3/IL-21 finding more consequential
 
 Together with Sarra et al. 2013 (LIT-0030), these studies motivate a testable bridge hypothesis: IL-15 may amplify IL-21, and IL-21 may increase responder-cell resistance to eTreg suppression. This full causal chain has not been demonstrated in gluten-specific human mucosal cells or in the Porret engineered-Treg model. Measure both eTreg intrinsic fitness and responder-cell susceptibility; do not infer Treg failure from proliferation alone.
 
+
+
+### Conflicting evidence: IL-21 does not always disable mature Tregs
+
+The IL-21/Treg literature is not uniform and the distinction between Treg development and mature Treg suppressive function is essential.
+
+- Peluso et al. 2007 (LIT-0033; PMID 17202333) found IL-21 made human conventional CD4 responders resistant to suppression by CD4+CD25+ Tregs, without reducing Treg survival or FOXP3-positive frequency.
+- Battaglia et al. 2013 (LIT-0034; PMID 23278180) found IL-21 reduced Treg expansion during IL-2/TGF-beta-driven activation by favoring conventional-cell proliferation and STAT3-associated effects on Smad2/3. However, IL-21 did **not** reverse the suppressive activity of already-established Tregs against naive or memory CD4/CD8 responders in their assays.
+
+This is not necessarily a direct contradiction: the studies tested different contexts and endpoints. The robust conclusion is that IL-21 can shift the balance of T-cell responses and impair Treg development/expansion in some settings; whether it makes mature celiac-specific eTreg targets resistant to suppression is unresolved. Future experiments must separately measure (a) Treg induction/expansion, (b) mature eTreg intrinsic suppressive capacity, and (c) responder-cell susceptibility under matched IL-21 exposure.
+
 ## Implications for antigen-specific engineered Tregs
 
 Porret et al. (2025; LIT-0018) showed that antigen-specific engineered Tregs can suppress effector-cell proliferation and gut migration in an HLA-DQ2.5 transgenic mouse model, including bystander suppression across two tested epitopes. The study did not test whether this suppression persists when responder cells are conditioned by IL-15, whether epithelial injury is prevented, or whether systemic immune function is preserved.
@@ -107,6 +118,7 @@ All proposed combinations and compartment-selective approaches are research hypo
 - Sarra et al. 2013, Mucosal Immunology, PMID 22785229, DOI 10.1038/mi.2012.65: https://pubmed.ncbi.nlm.nih.gov/22785229/
 - Fina et al. 2008, Gut, PMID 17965065, DOI 10.1136/gut.2007.129882: https://pubmed.ncbi.nlm.nih.gov/17965065/
 - Peluso et al. 2007, J Immunol, PMID 17202333, DOI 10.4049/jimmunol.178.2.732: https://pubmed.ncbi.nlm.nih.gov/17202333/
+- Battaglia et al. 2013, Immunology, PMID 23278180, DOI 10.1111/imm.12061: https://pubmed.ncbi.nlm.nih.gov/23278180/
 - Benahmed et al. 2007, Gastroenterology, PMID 17324400: https://pubmed.ncbi.nlm.nih.gov/17324400/
 - Porret et al. 2025, Science Translational Medicine, PMID 40106579: https://pubmed.ncbi.nlm.nih.gov/40106579/
 - Kennedy et al. 2000, J Exp Med, PMID 10704459: https://pubmed.ncbi.nlm.nih.gov/10704459/
