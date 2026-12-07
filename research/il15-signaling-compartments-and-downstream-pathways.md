@@ -47,6 +47,17 @@ Potential research distinction:
 
 A future study should measure local target engagement and systemic immune competence independently. Tissue-restricted delivery, selective interruption of cell-cell trans-presentation, or cell-specific downstream modulation are hypotheses to test—not established options.
 
+
+
+## IL-21 as a potential bridge between IL-15 and responder resistance to Tregs
+
+Two additional studies make the IL-15/Akt/STAT3/IL-21 finding more consequential:
+
+- Fina et al. 2008 (LIT-0032; PMID 17965065) found increased IL-21 in untreated celiac mucosa. Neutralizing IL-21 reduced T-bet and IFN-gamma in untreated biopsy cultures and largely prevented gliadin-digest-induced T-bet/IFN-gamma in treated-patient biopsy cultures. This is celiac-specific human ex-vivo evidence that IL-21 contributes functionally to mucosal Th1 inflammation.
+- Peluso et al. 2007 (LIT-0033; PMID 17202333) found that IL-21 made human conventional CD4 responder cells resistant to Treg-mediated suppression without reducing Treg survival or FOXP3-positive frequency. This is not celiac-specific, but it supports the idea that regulatory cells can remain present while their targets become harder to suppress.
+
+Together with Sarra et al. 2013 (LIT-0030), these studies motivate a testable bridge hypothesis: IL-15 may amplify IL-21, and IL-21 may increase responder-cell resistance to eTreg suppression. This full causal chain has not been demonstrated in gluten-specific human mucosal cells or in the Porret engineered-Treg model. Measure both eTreg intrinsic fitness and responder-cell susceptibility; do not infer Treg failure from proliferation alone.
+
 ## Implications for antigen-specific engineered Tregs
 
 Porret et al. (2025; LIT-0018) showed that antigen-specific engineered Tregs can suppress effector-cell proliferation and gut migration in an HLA-DQ2.5 transgenic mouse model, including bystander suppression across two tested epitopes. The study did not test whether this suppression persists when responder cells are conditioned by IL-15, whether epithelial injury is prevented, or whether systemic immune function is preserved.
@@ -94,6 +105,8 @@ All proposed combinations and compartment-selective approaches are research hypo
 - Di Sabatino et al. 2006, Gut, PMID 16105889, PMCID PMC1856172: https://pubmed.ncbi.nlm.nih.gov/16105889/
 - Malamut et al. 2010, J Clin Invest, PMID 20440074: https://pubmed.ncbi.nlm.nih.gov/20440074/
 - Sarra et al. 2013, Mucosal Immunology, PMID 22785229, DOI 10.1038/mi.2012.65: https://pubmed.ncbi.nlm.nih.gov/22785229/
+- Fina et al. 2008, Gut, PMID 17965065, DOI 10.1136/gut.2007.129882: https://pubmed.ncbi.nlm.nih.gov/17965065/
+- Peluso et al. 2007, J Immunol, PMID 17202333, DOI 10.4049/jimmunol.178.2.732: https://pubmed.ncbi.nlm.nih.gov/17202333/
 - Benahmed et al. 2007, Gastroenterology, PMID 17324400: https://pubmed.ncbi.nlm.nih.gov/17324400/
 - Porret et al. 2025, Science Translational Medicine, PMID 40106579: https://pubmed.ncbi.nlm.nih.gov/40106579/
 - Kennedy et al. 2000, J Exp Med, PMID 10704459: https://pubmed.ncbi.nlm.nih.gov/10704459/
