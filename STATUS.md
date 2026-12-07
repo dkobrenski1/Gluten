@@ -13,7 +13,7 @@ Find and evaluate scientifically credible approaches that could ultimately resto
 | Workstream | Status | Intended outcome |
 |---|---|---|
 | Project definition | Started | Clear mission, scope, and success criteria |
-| Literature foundation | Not started | Curated, traceable body of research |
+| Literature foundation | Started | Initial 6-paper seed bibliography and curation protocol committed |
 | Disease-mechanism map | Not started | Connected map of relevant pathways and evidence |
 | Treatment landscape | Not started | Historical and current interventions, trial outcomes |
 | AI research assistant | Planned | Source-grounded search, extraction, and synthesis |
@@ -24,6 +24,7 @@ Find and evaluate scientifically credible approaches that could ultimately resto
 
 - Created the GitHub project repository.
 - Established the initial mission and research principles.
+- Added a literature curation protocol, topic taxonomy, and six carefully selected seed references.
 - Drafted the project plan, scientific workflow, and proposed technical architecture.
 - Defined the need to distinguish published evidence from AI interpretation and speculation.
 
