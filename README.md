@@ -20,7 +20,7 @@ The long-term aspiration is a functional cure: people with celiac disease could 
 
 ## Where to start
 
-- [Project status](STATUS.md) — one-page view of progress and next steps.
+- [Project status](STATUS.md) — one-page view of progress and next steps.\n- [Gluten antigen and HLA epitope coverage](research/gluten-antigen-hla-epitope-coverage.md) — genotype-specific target map and implications for tolerance design.
 - [Project plan](docs/PROJECT_PLAN.md) — proposed phases and deliverables.
 - [Project goals](docs/PROJECT_GOALS.md) — scope and definition of success.
 - [Research strategy](docs/RESEARCH_STRATEGY.md) — scientific questions and evidence workflow.
