@@ -13,7 +13,7 @@ Find and evaluate scientifically credible approaches that could ultimately resto
 | Workstream | Status | Intended outcome |
 |---|---|---|
 | Project definition | Established | Clear mission, scope, and success criteria |
-| Literature foundation | In progress | 28 seed records; structured evidence extraction |
+| Literature foundation | In progress | 34 seed records; structured evidence extraction |
 | Disease-mechanism map | In progress | Connect antigen-specific memory, regulation, and tissue effector amplification |
 | Treatment landscape | Started | Evaluate tolerance platforms and clinical evidence without overstating results |
 | AI research assistant | Planned | Source-grounded search, extraction, and synthesis |
@@ -27,7 +27,7 @@ Find and evaluate scientifically credible approaches that could ultimately resto
 - Added 28 seed literature records and structured evidence extraction.
 - Drafted syntheses on T-cell memory, tolerogenic APCs, HLA/epitope coverage, and regulatory-cell restoration.
 - Compared TAK-101 and KAN-101, including the non-significant KAN-101 phase 2a primary histology result.
-- Added evidence on persistent gluten-specific CD4 memory, antigen-specific Tregs, IL-15-mediated responder resistance, tissue-resident cytotoxic populations, and Tr1 cells.
+- Added evidence on persistent gluten-specific CD4 memory, antigen-specific Tregs, IL-15-mediated responder resistance, tissue-resident cytotoxic populations, Tr1 cells, epithelial IEL injury/survival, and IL-21 inflammatory amplification.
 - Added a 2025 preclinical engineered-Treg study showing bystander suppression across two DQ2.5 epitopes in a transgenic mouse model.
 - Added direct human celiac-tissue evidence that IL-15 impairs intestinal Treg suppression (Zanzi et al. 2011).
 - Added a non-celiac mouse proof-of-principle for persistence of antigen-specific Treg enrichment for at least three weeks after treatment cessation (Pham et al. 2021).
@@ -73,6 +73,9 @@ Added LIT-0032 (Fina et al. 2008) and LIT-0033 (Peluso et al. 2007). Celiac biop
 ## Latest update — IL-21 counterevidence
 
 Added LIT-0034 (Battaglia et al. 2013). It supports IL-21 effects on Treg development/expansion but found no reversal of mature Treg suppressive activity in its tested human-cell assays, contrasting with Peluso et al. 2007. The IL-21 bridge hypothesis is therefore narrowed: assess Treg development, mature eTreg function, and responder susceptibility as separate endpoints.
+
+- Added a compartment-aware IL-15 pathway synthesis, including epithelial IEL activation, JAK3/STAT5 survival, Akt/STAT3/IL-21 amplification, TGF-beta/Smad3 interference, and systemic immune trade-offs.
+- Added conflicting human-cell evidence on IL-21 and Treg suppression; separated Treg development, mature Treg function, and responder susceptibility as distinct experimental endpoints.
 
 ## Next three priorities
 
