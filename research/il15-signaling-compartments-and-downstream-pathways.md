@@ -24,7 +24,7 @@ Interpretation: strong human mechanistic support for an epithelial IL-15–IEL i
 
 ### JAK3/STAT5 and IEL survival
 
-Malamut et al. (2010; PMID 20440074; already catalogued as LIT-000? check exact existing record before assigning) found that IL-15-driven anti-apoptotic signals in freshly isolated human IELs and refractory-celiac IEL lines depended on IL-15Rbeta, JAK3, STAT5 and Bcl-2/Bcl-xL. Anti-IL-15 antibody reduced JAK3/STAT5 phosphorylation in patient biopsy organ culture. The paper also reports pathway differences across assay systems; do not overgeneralize one receptor or pathway component to every IL-15-responsive cell.
+Malamut et al. (2010; PMID 20440074; LIT-0031) found that IL-15-driven anti-apoptotic signals in freshly isolated human IELs and refractory-celiac IEL lines depended on IL-15Rbeta, JAK3, STAT5 and Bcl-2/Bcl-xL. Anti-IL-15 antibody reduced JAK3/STAT5 phosphorylation in patient biopsy organ culture. The paper also reports pathway differences across assay systems; do not overgeneralize one receptor or pathway component to every IL-15-responsive cell.
 
 ### Akt/STAT3 and IL-21 amplification
 
