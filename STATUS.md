@@ -13,7 +13,7 @@ Find and evaluate scientifically credible approaches that could ultimately resto
 | Workstream | Status | Intended outcome |
 |---|---|---|
 | Project definition | Established | Clear mission, scope, and success criteria |
-| Literature foundation | In progress | 26 seed records; structured evidence extraction |
+| Literature foundation | In progress | 28 seed records; structured evidence extraction |
 | Disease-mechanism map | In progress | Connect antigen-specific memory, regulation, and tissue effector amplification |
 | Treatment landscape | Started | Evaluate tolerance platforms and clinical evidence without overstating results |
 | AI research assistant | Planned | Source-grounded search, extraction, and synthesis |
@@ -24,7 +24,7 @@ Find and evaluate scientifically credible approaches that could ultimately resto
 
 - Created the GitHub project repository and research framework.
 - Established literature curation protocol and topic taxonomy.
-- Added 24 seed literature records and structured evidence extraction.
+- Added 28 seed literature records and structured evidence extraction.
 - Drafted syntheses on T-cell memory, tolerogenic APCs, HLA/epitope coverage, and regulatory-cell restoration.
 - Compared TAK-101 and KAN-101, including the non-significant KAN-101 phase 2a primary histology result.
 - Added evidence on persistent gluten-specific CD4 memory, antigen-specific Tregs, IL-15-mediated responder resistance, tissue-resident cytotoxic populations, and Tr1 cells.
@@ -34,6 +34,8 @@ Find and evaluate scientifically credible approaches that could ultimately resto
 - Added 2026 primary human-cell evidence that inflammatory cytokines can destabilize Tregs and that targeted IRF4 regulatory-element editing can preserve suppressive identity in vitro (Ho et al. 2026).
 - Added a 2025 ex-vivo human celiac biopsy study in which anti-IL-15 reduced epithelial injury-associated readouts (LIT-0025).
 - Added an adjacent 2013 human cancer-immunology study distinguishing intrinsic Treg failure from IL-15-driven effector-cell competitive advantage (LIT-0026).
+- Added two mouse studies showing systemic IL-15 deficiency can impair NK-cell biology, antiviral host defense, and long-term memory CD8 T-cell maintenance (LIT-0027–LIT-0028).
+- Added a synthesis distinguishing intestinal IL-15 target biology from systemic immune-defense trade-offs.
 
 ## Current working model
 
@@ -53,6 +55,12 @@ This is a provisional organizing model, not an established causal sequence.
 - **Measure durability directly.** A three-week persistence result in an OVA mouse model is a useful proof-of-principle, not evidence of durable celiac tolerance.
 - **Treat Treg lineage stability as an engineering requirement.** FOXP3/HELIOS identity, epigenetic state, and suppressive function should be measured over time and after inflammatory challenge.
 - **Do not conflate immune suppression with reprogramming or deletion** of pathogenic memory cells.
+
+## Current added synthesis
+
+- The celiac-relevant DQ8 model indicates that IL-15 in epithelial and lamina-propria compartments contributes differently to tissue injury; both compartments were required for villous atrophy in that model.
+- Mouse genetic-deficiency studies show IL-15 is important for NK-cell biology, antiviral defense, and memory CD8 T-cell renewal. These findings do not quantify risks from transient or gut-restricted pharmacologic inhibition, but they make systemic blockade a significant design concern.
+- The next question is whether intestinal IL-15 signaling can be selectively modulated while preserving systemic immune functions. This remains an unproven engineering hypothesis.
 
 ## Next three priorities
 
