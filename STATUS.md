@@ -2,7 +2,7 @@
 
 **Last updated:** 2026-12-07  
 **Overall status:** Active research foundation  
-**Current milestone:** Build a critical, source-grounded map of immune memory, tolerance mechanisms, and antigen/HLA coverage.
+**Current milestone:** Evaluate antigen-specific regulatory-cell strategies and their ability to control persistent gluten-reactive memory.
 
 ## Mission
 
@@ -13,7 +13,7 @@ Find and evaluate scientifically credible approaches that could ultimately resto
 | Workstream | Status | Intended outcome |
 |---|---|---|
 | Project definition | Established | Clear mission, scope, and success criteria |
-| Literature foundation | In progress | 17 seed records with corrected metadata; structured evidence extraction |
+| Literature foundation | In progress | 21 seed records with corrected metadata; structured evidence extraction |
 | Disease-mechanism map | In progress | Connect antigen-specific memory, regulation, and tissue effector amplification |
 | Treatment landscape | Started | Evaluate tolerance platforms and clinical evidence without overstating results |
 | AI research assistant | Planned | Source-grounded search, extraction, and synthesis |
@@ -29,7 +29,7 @@ Find and evaluate scientifically credible approaches that could ultimately resto
 - Added evidence on persistent gluten-specific CD4 memory, antigen-specific Tregs, IL-15-mediated responder resistance, and tissue-resident cytotoxic populations.
 - Compared TAK-101 and KAN-101, including important limitations and non-significant KAN-101 phase 2a primary histology results.
 - Added a preclinical mouse study showing potentially redundant tolerogenic roles for Kupffer cells and liver sinusoidal endothelial cells, explicitly distinguished from celiac clinical evidence.
-- Added a focused HLA/epitope coverage synthesis and four records (LIT-0014–LIT-0017): distinct DQ2.2 targets, fine specificity among DQ2.5 epitopes, five newly characterized wheat epitopes in selected clones, and multi-epitope DQ2.5 antibody blockade.
+- Added a focused HLA/epitope coverage synthesis and four records (LIT-0014–LIT-0017).\n- Added four records (LIT-0018–LIT-0021) and a new synthesis on engineered gluten-specific Tregs, natural Tr1 cells, and tolerogenic antigen processing. The 2025 engineered-Treg study demonstrated bystander suppression across two DQ2.5 epitopes in a transgenic mouse model.
 
 ## Current working model
 
@@ -47,7 +47,7 @@ This is a provisional organizing model, not an established causal sequence.
 - Sequence similarity between peptides does not establish T-cell cross-reactivity or cross-tolerance.
 - Broad antigen payloads (e.g., gliadin nanoparticles) may offer wider coverage in principle, but actual peptide processing and HLA presentation in humans need direct evidence.
 - Multi-epitope antibody blockade (DONQ52) is a useful comparator, but blockade is not the same as tolerogenic reprogramming and the study is not clinical efficacy evidence.
-- Linked/bystander suppression across distinct gluten epitopes remains an open question.
+- A 2025 preclinical study demonstrated bystander suppression across two DQ2.5 epitopes by engineered antigen-specific Tregs; breadth across other epitopes/HLA types and durability remain open.
 
 ## Next three priorities
 
@@ -72,4 +72,4 @@ This is a provisional organizing model, not an established causal sequence.
 - A prioritized list of unanswered questions.
 - A small set of falsifiable hypotheses, each with supporting evidence, counterevidence, and proposed tests.
 
-**Important:** No scientific discovery, treatment efficacy, or cure has been established by this project. This status page tracks research activity, not clinical progress.
+**Important:** No scientific discovery, treatment efficacy, or cure has been established by this project. This status page tracks research activity, not clinical progress.\n
