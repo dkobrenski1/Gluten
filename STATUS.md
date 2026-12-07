@@ -66,6 +66,10 @@ This is a provisional organizing model, not an established causal sequence.
 
 Added LIT-0029 (Di Sabatino et al. 2006) and LIT-0030 (Sarra et al. 2013), strengthening the human mechanistic evidence for epithelial IL-15-driven IEL cytotoxicity/survival and IL-15/Akt/STAT3/IL-21 inflammatory amplification. Created `research/il15-signaling-compartments-and-downstream-pathways.md`. The revised model separates epithelial IEL activation, IEL JAK3/STAT5 survival, lamina-propria Akt/STAT3/IL-21, impaired TGF-beta/Smad3 regulation, and systemic NK/memory-CD8 biology. Localized IL-15 modulation remains a hypothesis, not an established safe delivery strategy.
 
+## Latest update — IL-21 bridge hypothesis
+
+Added LIT-0032 (Fina et al. 2008) and LIT-0033 (Peluso et al. 2007). Celiac biopsy cultures show IL-21 contributes to T-bet/IFN-gamma signaling; separate human-cell assays show IL-21 can make conventional CD4 responders resistant to Treg suppression without reducing Treg survival/FOXP3. The proposed IL-15 → IL-21 → responder resistance to eTregs chain is a cross-study hypothesis, not yet directly tested in celiac engineered-Treg models.
+
 ## Next three priorities
 
 1. **Bridge the IL-15 gap:** determine whether Porret-style engineered Tregs suppress gluten-specific effector cells under IL-15-conditioned conditions, using human celiac-derived cells or relevant tissue models.
