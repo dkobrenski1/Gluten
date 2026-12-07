@@ -80,3 +80,16 @@ Primary sources:
 A promising therapy should not be judged only by reduced IFN-gamma or a short-term challenge endpoint. Stronger evidence would include durable antigen-specific non-responsiveness after treatment cessation, stable regulatory function, protection of intestinal histology, and follow-up long enough to distinguish temporary pharmacologic suppression from lasting immune reprogramming.
 
 No treatment recommendation or self-experimentation is implied.
+
+
+
+## Mechanistic caveats added after primary-study review
+
+- The TAK-101 APC mechanism (MARCO uptake, PD-L1, IL-10/TGF-beta, anergy and Treg/Tr1 induction) is explicitly a proposed mechanism derived from preclinical animal work. The clinical paper states that it could not directly assess tissue immune effects in treated humans.
+- KAN-101's KAN0009 alpha-gliadin peptide binds HLA-DQ2.5 but not HLA-DQ8, as stated in the NCT06001177 protocol. This is a meaningful HLA-coverage limitation of this particular construct.
+- Human mechanistic studies report that IL-15 can make conventional responder cells resistant to Treg suppression via PI3K, and can interfere with TGF-beta/Smad3 signaling through JNK/c-Jun. This gives a plausible explanation for why Treg number alone may not predict regulation in active tissue.
+
+Additional primary studies:
+- Hmida et al. 2012: https://pubmed.ncbi.nlm.nih.gov/22108452/
+- Ben Ahmed et al. 2009: https://pubmed.ncbi.nlm.nih.gov/19454671/
+- Benahmed et al. 2007: https://pubmed.ncbi.nlm.nih.gov/17324400/
