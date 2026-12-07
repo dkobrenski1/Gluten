@@ -2,18 +2,18 @@
 
 **Last updated:** 2026-12-07  
 **Overall status:** Active research foundation  
-**Current milestone:** Evaluate antigen-specific regulatory-cell strategies and their ability to control persistent gluten-reactive memory.
+**Current milestone:** Determine whether antigen-specific regulatory cells can remain stable and suppress gluten-reactive effectors in an inflammatory celiac intestinal environment.
 
 ## Mission
 
 Find and evaluate scientifically credible approaches that could ultimately restore durable gluten tolerance in celiac disease. This is an ambitious research goal, not a claim that a cure is near or established.
 
-## High-level progress
+## Progress at a glance
 
 | Workstream | Status | Intended outcome |
 |---|---|---|
 | Project definition | Established | Clear mission, scope, and success criteria |
-| Literature foundation | In progress | 21 seed records with corrected metadata; structured evidence extraction |
+| Literature foundation | In progress | 24 seed records; structured evidence extraction |
 | Disease-mechanism map | In progress | Connect antigen-specific memory, regulation, and tissue effector amplification |
 | Treatment landscape | Started | Evaluate tolerance platforms and clinical evidence without overstating results |
 | AI research assistant | Planned | Source-grounded search, extraction, and synthesis |
@@ -24,43 +24,46 @@ Find and evaluate scientifically credible approaches that could ultimately resto
 
 - Created the GitHub project repository and research framework.
 - Established literature curation protocol and topic taxonomy.
-- Added 17 seed literature records and structured evidence extraction.
-- Drafted immune-tolerance/T-cell-memory and tolerogenic-APC/IL-15 research syntheses.
-- Added evidence on persistent gluten-specific CD4 memory, antigen-specific Tregs, IL-15-mediated responder resistance, and tissue-resident cytotoxic populations.
-- Compared TAK-101 and KAN-101, including important limitations and non-significant KAN-101 phase 2a primary histology results.
-- Added a preclinical mouse study showing potentially redundant tolerogenic roles for Kupffer cells and liver sinusoidal endothelial cells, explicitly distinguished from celiac clinical evidence.
-- Added a focused HLA/epitope coverage synthesis and four records (LIT-0014–LIT-0017).\n- Added four records (LIT-0018–LIT-0021) and a new synthesis on engineered gluten-specific Tregs, natural Tr1 cells, and tolerogenic antigen processing. The 2025 engineered-Treg study demonstrated bystander suppression across two DQ2.5 epitopes in a transgenic mouse model.
+- Added 24 seed literature records and structured evidence extraction.
+- Drafted syntheses on T-cell memory, tolerogenic APCs, HLA/epitope coverage, and regulatory-cell restoration.
+- Compared TAK-101 and KAN-101, including the non-significant KAN-101 phase 2a primary histology result.
+- Added evidence on persistent gluten-specific CD4 memory, antigen-specific Tregs, IL-15-mediated responder resistance, tissue-resident cytotoxic populations, and Tr1 cells.
+- Added a 2025 preclinical engineered-Treg study showing bystander suppression across two DQ2.5 epitopes in a transgenic mouse model.
+- Added direct human celiac-tissue evidence that IL-15 impairs intestinal Treg suppression (Zanzi et al. 2011).
+- Added a non-celiac mouse proof-of-principle for persistence of antigen-specific Treg enrichment for at least three weeks after treatment cessation (Pham et al. 2021).
+- Added 2026 primary human-cell evidence that inflammatory cytokines can destabilize Tregs and that targeted IRF4 regulatory-element editing can preserve suppressive identity in vitro (Ho et al. 2026).
 
 ## Current working model
 
 1. Gluten-reactive CD4+ memory clonotypes can persist for years/decades and expand on re-exposure.
-2. Regulatory cells can be present and generated, while IL-15-associated responder-cell resistance and impaired TGF-beta/Smad3 signaling may weaken regulation in inflamed tissue.
-3. IL-15 and other tissue inflammatory signals may amplify intraepithelial effector-cell survival and cytotoxicity.
-4. Antigen-specific tolerance platforms show early human proof-of-concept signals, but durable tolerance is unproven; KAN-101 phase 2a did not meet its primary histology endpoint.
-5. Relevant antigen targets vary with HLA genotype and cereal source. DQ2.5 disease involves multiple distinct epitopes; DQ2.2-only disease can involve a distinct target repertoire; DQ8 has different peptide-binding/deamidation preferences.
+2. Regulatory cells can be present and generated, while IL-15-associated responder-cell resistance may weaken regulation in celiac intestinal tissue.
+3. Treg-based strategies face two distinct potential failure modes: responder cells may resist suppression, and regulatory cells themselves may lose lineage identity under inflammatory conditions.
+4. Antigen-specific Tregs can show bystander suppression in a DQ2.5 mouse model, but breadth, tissue function, durability, and human translation remain unknown.
+5. Antigen targets vary with HLA genotype and cereal source; coverage must be demonstrated rather than assumed.
+6. Tolerogenic platforms show early human proof-of-concept signals, but durable tolerance is unproven.
 
 This is a provisional organizing model, not an established causal sequence.
 
 ## Current research implications
 
-- Antigen breadth and HLA coverage must be measured, not assumed.
-- Sequence similarity between peptides does not establish T-cell cross-reactivity or cross-tolerance.
-- Broad antigen payloads (e.g., gliadin nanoparticles) may offer wider coverage in principle, but actual peptide processing and HLA presentation in humans need direct evidence.
-- Multi-epitope antibody blockade (DONQ52) is a useful comparator, but blockade is not the same as tolerogenic reprogramming and the study is not clinical efficacy evidence.
-- A 2025 preclinical study demonstrated bystander suppression across two DQ2.5 epitopes by engineered antigen-specific Tregs; breadth across other epitopes/HLA types and durability remain open.
+- **Separate responder resistance from Treg instability.** IL-15 studies in celiac tissue mainly implicate impaired suppression of responder cells; the 2026 IRF4 study concerns instability of Tregs under a different inflammatory cytokine cocktail.
+- **Do not assume engineered Tregs solve either problem.** The Porret 2025 study did not establish function in IL-15-conditioned celiac responders or long-term persistence in humans.
+- **Measure durability directly.** A three-week persistence result in an OVA mouse model is a useful proof-of-principle, not evidence of durable celiac tolerance.
+- **Treat Treg lineage stability as an engineering requirement.** FOXP3/HELIOS identity, epigenetic state, and suppressive function should be measured over time and after inflammatory challenge.
+- **Do not conflate immune suppression with reprogramming or deletion** of pathogenic memory cells.
 
 ## Next three priorities
 
-1. **Build a genotype-by-cereal epitope matrix:** map known targets across HLA-DQ2.5, DQ2.2, and DQ8 and wheat, barley, and rye.
-2. **Test the breadth assumption:** investigate whether linked/bystander suppression can extend tolerance across distinct epitopes, or whether separate epitopes must be included.
-3. **Complete primary-paper extraction:** full methods, cohorts, assays, endpoints, and limitations for core tolerance, memory, IL-15, and antigen-presentation studies.
+1. **Bridge the IL-15 gap:** determine whether Porret-style engineered Tregs suppress gluten-specific effector cells under IL-15-conditioned conditions, using human celiac-derived cells or relevant tissue models.
+2. **Assess durability and stability:** distinguish cell persistence, stable Treg identity, retained suppressive function, and actual protection from tissue injury after antigen withdrawal.
+3. **Expand antigen/HLA breadth:** map targets across DQ2.5, DQ2.2, DQ8 and wheat, barley, and rye; test whether bystander suppression generalizes.
 
 ## Key risks and guardrails
 
 - Require citations and verify claims against source documents.
-- Distinguish human clinical evidence from animal, in-vitro, ex-vivo, and theoretical work.
+- Distinguish human clinical evidence from human ex-vivo, in-vitro, animal, and theoretical evidence.
 - Verify trial status/results against registry records and primary publications.
-- Do not infer durable tolerance from short-term challenge biomarkers or histology.
+- Do not infer durable tolerance from short-term biomarkers or histology.
 - Distinguish antigen-specific memory CD4 cells from tissue-resident cytotoxic populations.
 - No gluten exposure, treatment changes, or self-experimentation is recommended by this project.
 
@@ -72,4 +75,4 @@ This is a provisional organizing model, not an established causal sequence.
 - A prioritized list of unanswered questions.
 - A small set of falsifiable hypotheses, each with supporting evidence, counterevidence, and proposed tests.
 
-**Important:** No scientific discovery, treatment efficacy, or cure has been established by this project. This status page tracks research activity, not clinical progress.\n
+**Important:** No scientific discovery, treatment efficacy, or cure has been established by this project. This status page tracks research activity, not clinical progress.
