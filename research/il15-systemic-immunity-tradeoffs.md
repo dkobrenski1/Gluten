@@ -22,14 +22,14 @@ Source: Abadie et al. 2020, *Nature* 578:600–604. DOI: 10.1038/s41586-020-2003
 
 Two classic mouse studies establish important physiological roles:
 
-- **Lodolce et al. 2000:** IL-15-deficient mice showed profound defects in NK-cell populations, reduced memory-phenotype CD8 T cells and selected IEL subsets. They failed to mount a protective response to vaccinia-virus challenge, despite appearing healthy under specific-pathogen-free housing. This indicates that ordinary low-pathogen housing can conceal host-defense defects.
+- **Kennedy et al. 2000:** IL-15-deficient mice showed profound defects in NK-cell populations, reduced memory-phenotype CD8 T cells and selected IEL subsets. They failed to mount a protective response to vaccinia-virus challenge, despite appearing healthy under specific-pathogen-free housing. This indicates that ordinary low-pathogen housing can conceal host-defense defects.
 - **Becker et al. 2002:** mice lacking IL-15 or IL-15Ralpha could generate primary virus-specific CD8 responses and clear acute LCMV infection, but virus-specific memory CD8 T cells gradually declined because proliferative renewal was impaired. IL-15 therefore contributes to maintenance of antiviral memory, not merely initial activation.
 
 These are constitutive genetic-deficiency models. They do **not** directly quantify the risks of a short course of an antibody, a partial inhibitor, or a gut-restricted intervention in humans. They do, however, make chronic systemic blockade a hypothesis requiring explicit immune-defense testing.
 
 Sources:
 - Lodolce et al. 2000, *Journal of Experimental Medicine* 191:771–780. DOI: 10.1084/jem.191.5.771. https://pubmed.ncbi.nlm.nih.gov/10704459/
-- Becker et al. 2002, *Journal of Experimental Medicine* 195:1541–1548. DOI: 10.1084/jem.195.12.1541. https://pmc.ncbi.nlm.nih.gov/articles/PMC2193552/
+- Becker et al. 2002, *Journal of Experimental Medicine* 195:1541–1548. DOI: 10.1084/jem.20020369. PMID: 12070282. https://pmc.ncbi.nlm.nih.gov/articles/PMC2193552/
 
 ## 3. The local-versus-systemic distinction
 
