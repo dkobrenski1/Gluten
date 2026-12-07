@@ -37,13 +37,24 @@ Primary source: https://pmc.ncbi.nlm.nih.gov/articles/PMC9053078/
 
 ### KAN-101
 
-KAN-101 links a deaminated gliadin peptide to a liver-targeting glycosylation signature, aiming to direct antigen to hepatic tolerance pathways. Its published phase 1 study enrolled 41 participants and reported an acceptable safety profile, with no grade 3–4 or serious adverse events in that study. The subsequent phase 2a study NCT06001177 enrolled 55 participants and completed in January 2025. Results were posted in October 2025; accessible results summaries report attenuation of gluten-challenge-induced histologic change in villus-height-to-crypt-depth ratio. Detailed numeric registry results need independent extraction before a quantitative interpretation.
+KAN-101 links a deaminated gliadin peptide to a liver-targeting glycosylation signature, aiming to direct antigen to hepatic tolerance pathways. Its published phase 1 study enrolled 41 participants and reported an acceptable safety profile, with no grade 3–4 or serious adverse events in that study. The subsequent phase 2a study NCT06001177 (KAN-101-03) enrolled and treated 55 participants; 50 were in the full analysis set (25 per arm), while only 25 were in the per-protocol set. Participants received three infusions, then a 14-day gluten challenge of 9 g gluten protein/day. The final abbreviated clinical study report synopsis reports:
+- Mean Vh:Cd ratio: 2.81 to 1.96 in the KAN-101 group and 2.87 to 2.25 in placebo.
+- Between-group least-squares mean difference: -0.26 (95% CI -0.63 to 0.11), p=0.1668.
+- IL-2 response comparison: p=0.0914.
+- IEL-density comparison: p=0.5277.
+- TEAEs occurred in 89.3% vs 81.5%; one SAE and one grade 3/4 TEAE were reported in the KAN-101 arm, versus none in placebo.
 
-**Evidence grade:** Phase 1 safety plus phase 2a human efficacy signal; durability and long-term clinical tolerance remain unproven.
+The study report concludes that there was no statistically significant difference between KAN-101 and placebo on Vh:Cd, IL-2, or IEL density. The observed mean Vh:Cd decline was larger in the KAN-101 arm. Therefore, this trial should be classified as **not demonstrating efficacy on its prespecified primary endpoint**, notwithstanding more positive wording in a secondary registry summary.
+
+A separate phase 1b/2 study, NCT05574010 (KAN-101-02; ACeD-it), enrolled 128 participants and is listed as terminated, with sponsor decision given as the reason. In its Part C biomarker cohort, the reported mean acute IL-2 response after gluten challenge was 13.2 (SD 31.7), 6.5 (10.3), and 10.5 (19.7) for the 0.6, 1.2, and 3.0 mg/kg KAN-101 groups, respectively, versus 119.1 (402.7) for placebo. These are descriptive results; the retrieved summary did not provide a clearly reported inferential comparison for this table. This is an interesting pharmacodynamic signal, but it is not equivalent to histologic protection or durable tolerance.
+
+**Evidence grade:** Phase 1 safety and mixed phase 2 evidence: an acute IL-2 biomarker signal in one study, but no statistically significant primary histology result in the separate phase 2a challenge study. Durability and long-term clinical tolerance remain unproven.
 
 Primary sources:
 - https://pubmed.ncbi.nlm.nih.gov/37329900/
 - https://clinicaltrials.gov/study/NCT06001177
+- https://clinicaltrials.gov/study/NCT05574010
+- Detailed KAN-101-03 clinical study report synopsis is indexed at https://trialwatch.app/trials/3118?run=1
 
 ## Comparative questions
 
@@ -51,13 +62,14 @@ Primary sources:
 |---|---|---|
 | Antigen format | Gliadin protein in PLGA nanoparticles | Deamidated gliadin peptide conjugated to liver-targeting glycosylation signature |
 | Targeting concept | Uptake by tolerogenic APCs, including liver/splenic populations | Liver-directed antigen delivery |
-| Human evidence found | Phase 2a randomized challenge study | Phase 1 safety; phase 2a challenge study with registry results |
-| Main limitation | Short challenge; histology comparison not statistically significant | Need full extraction of phase 2a registry results; durability unknown |
+| Human evidence found | Phase 2a randomized challenge study | Phase 1 safety; acute IL-2 biomarker signal in NCT05574010; no significant primary histology result in NCT06001177 |
+| Main limitation | Short challenge; histology comparison not statistically significant | Mixed results across studies; NCT06001177 primary endpoint negative; NCT05574010 listed as terminated; durability unknown |
 
 ## High-value research questions
 
 1. Does liver-directed presentation induce stable antigen-specific anergy, Tregs, Tr1 cells, or multiple mechanisms?
 2. Are the relevant antigen-presenting cells demonstrably tolerogenic in human participants, or is the mechanism inferred from preclinical models?
+3. Why did the KAN-101 program produce an acute IL-2 biomarker signal in NCT05574010 but fail to demonstrate significant histologic protection in NCT06001177?
 3. Does a tolerized CD4+ response also prevent activation of tissue-resident cytotoxic populations?
 4. Does IL-15-rich inflammation resist or reverse induced tolerance?
 5. Which immune and tissue biomarkers predict durable tolerance after treatment withdrawal?
