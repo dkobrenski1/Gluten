@@ -76,4 +76,5 @@ This is a provisional organizing model, not an established causal sequence.
 
 
 - Added three primary mechanistic studies on IL-15: effector-cell resistance to Treg suppression, PI3K signaling, and inhibition of TGF-beta/Smad3 signaling.
+- Added a preclinical mouse study showing potentially redundant tolerogenic roles for Kupffer cells and liver sinusoidal endothelial cells; explicitly distinguished this from celiac clinical evidence.
 - Added a focused research note on tolerogenic APC biology, IL-15-mediated regulatory escape, and HLA-restricted peptide coverage.
