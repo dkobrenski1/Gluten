@@ -131,3 +131,44 @@ The next research sprint should focus on the combined IL-15 responder-resistance
 - **Clinical efficacy or durable human tolerance:** not established by these studies.
 
 No treatment, dietary change, or gluten exposure is recommended. The project is for research and education only.
+
+
+## 8. New refinement: IL-15 may favor responders without disabling Tregs
+
+### Perna et al. 2013 — an important mechanistic distinction from cancer immunology
+
+In human Treg/effector-cell assays from an EBV/cancer immunology setting, IL-15 did not reverse the intrinsic suppressive capacity of Tregs. Tregs expanded in IL-15 retained suppressive activity when later tested without cytokine. Instead, IL-15 preferentially promoted effector-cell proliferation, effector function, and resistance to apoptosis relative to Tregs. This let effector cells resist the *net effect* of regulation without requiring Tregs themselves to become defective.
+
+This is not celiac evidence. It is a useful mechanistic analogy that prevents us from collapsing two different possibilities into one:
+- **Intrinsic Treg failure:** the regulatory cell itself loses identity or suppressive machinery.
+- **Responder competitive advantage:** the effector cell proliferates/survives strongly enough to overcome otherwise functional suppression.
+
+In celiac disease, Zanzi et al. and Hmida et al. support IL-15-associated impairment of regulation/responder resistance in patient-derived systems. The Perna study suggests one possible cellular explanation, but does not establish that the same exact balance operates in the celiac intestine.
+
+Source: Perna et al. 2013, *Clinical Cancer Research* 19:106–117. DOI: 10.1158/1078-0432.CCR-12-2143. PMID: 23149818. https://pubmed.ncbi.nlm.nih.gov/23149818/
+
+## 9. New human tissue evidence: IL-15 blockade reduces injury-associated readouts ex vivo
+
+Rotondi Aufiero et al. 2025 cultured jejunal biopsies from 10 untreated celiac patients for 24 hours with or without a neutralizing anti-IL-15 antibody. The antibody condition showed reduced epithelial perforin, Fas and HLA-E expression, fewer TUNEL-positive epithelial cells, and lower epithelial IFN-gamma expression in the tested samples. This adds a tissue-injury endpoint to the IL-15 story, beyond Treg/effector coculture assays.
+
+Interpretation limits are substantial: this was a short ex-vivo organ-culture experiment, not treatment of patients; sample size was 10, with the epithelial IFN-gamma qPCR subset n=5; and the experiment does not establish long-term healing, clinical benefit, or a combination with engineered Tregs. It does, however, suggest IL-15 may be a multi-node amplifier of epithelial injury, affecting cytotoxic effector behavior as well as regulatory balance.
+
+Source: Rotondi Aufiero et al. 2025, *Cells* 14:234. DOI: 10.3390/cells14030234. PMID: 39937025. https://pubmed.ncbi.nlm.nih.gov/39937025/
+
+## 10. Revised central experiment and readouts
+
+The central experiment should separate at least three axes rather than use a single suppression percentage:
+
+1. **Regulatory-cell fitness:** engineered Treg viability, expansion, FOXP3/HELIOS, TSDR methylation, and suppressive function after repeated stimulation.
+2. **Responder-cell competitive advantage:** gluten-specific effector proliferation, cell survival/apoptosis, cytokine production, and cytotoxic potential under IL-15 conditions.
+3. **Tissue outcome:** epithelial injury readouts in an appropriate human tissue model, including IFN-gamma, perforin, Fas/HLA-E-associated pathways, and epithelial apoptosis.
+
+A factorial design would compare conditions with and without IL-15, with and without antigen-specific eTregs, and with appropriate polyclonal-Treg/no-Treg controls. If IL-15 neutralization is included as a mechanistic comparator in a research model, it should be treated as a separate perturbation—not assumed to be a clinically viable combination. The key question is whether the engineered Tregs still add specific suppression when IL-15 is present, and whether that cellular effect translates into lower tissue injury readouts.
+
+**Important design caveat:** the Porret 2025 study demonstrated antigen-dependent suppression of effector proliferation and gut migration in its HLA-DQ2.5 transgenic mouse model, but its abstract does not establish testing under IL-15-conditioned responder conditions, durable post-withdrawal control, or protection from histologic intestinal injury. We should not imply those tests were done.
+
+## 11. Updated research judgment
+
+The evidence supports IL-15 as a plausible multi-level barrier: it is associated with responder resistance, can support effector-cell survival/cytotoxic programs, and anti-IL-15 antibody reduced injury-associated readouts in celiac biopsy organ culture. Separately, inflammatory cytokines can destabilize human Tregs in vitro. These are converging but not yet integrated findings.
+
+The highest-value gap is no longer just “does IL-15 affect suppression?” It is: **in a celiac-relevant human system, does antigen-specific engineered Treg activity remain effective when IL-15 simultaneously alters responder proliferation/survival and epithelial injury pathways?**
