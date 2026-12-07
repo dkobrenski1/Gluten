@@ -93,3 +93,92 @@ The CD4+ gluten-specific memory compartment and the intestinal CD8+/γδ memory-
 ## Safety and interpretation boundary
 
 This document is a research synthesis, not medical advice. It does not justify gluten exposure, changes to a gluten-free diet, or any experimental treatment. Any therapeutic proposal would require specialist scientific, clinical, and regulatory review.
+
+
+## Deeper mechanistic pass: memory, regulation, and tissue inflammation
+
+### A. Refined view of the persistent CD4+ memory result
+
+The Risnes study included blood and gut material from 21 patients overall, but the historical multi-decade comparison necessarily relied on a much smaller subset with archived samples. In the gluten-challenge component, pre-existing clonotypes made up a substantial fraction of the response. The paper also explicitly discusses the limits of repertoire sampling: an observed overlap is not a complete census of all clones. This supports persistence as a real phenomenon, while leaving open whether every persistent clonotype is equally pathogenic or functionally active.
+
+Primary source: [Risnes et al., JCI 2018](https://www.jci.org/articles/view/98819).
+
+### B. The Treg finding argues against a simple cell-count explanation
+
+Cook et al. reported that approximately 80% of circulating gluten-specific CD4+ cells identified ex vivo after oral wheat challenge had a FOXP3+CD39+ regulatory phenotype. Peripheral polyclonal Tregs from the patients showed normal suppressive function, while the gluten-specific Treg population showed reduced suppression after short in-vitro expansion.
+
+This is a particularly useful result because it complicates the simplistic hypothesis that celiac disease is caused by too few Tregs. The relevant issue could be antigen-specific suppressive function, stability, tissue localization, the inflammatory environment, or a limitation of the ex-vivo expansion assay. The study does not resolve which explanation is correct.
+
+Primary source: [Cook et al., JACI 2017](https://pubmed.ncbi.nlm.nih.gov/28283419/).
+
+### C. IL-15 as a tissue-level amplifier, not necessarily the memory origin
+
+A human tissue study of 46 people with uncomplicated celiac disease (25 untreated, 21 treated) and 22 controls found increased IL-15 expression in untreated enterocytes and lamina propria mononuclear cells. In experimental assays, IL-15 promoted intraepithelial lymphocyte proliferation, IFN-gamma/TNF production, perforin/granzyme-dependent cytotoxicity, and resistance to apoptosis.
+
+This supports a model in which the intestinal cytokine environment helps convert immune activation into epithelial injury and sustains cytotoxic lymphocytes. It does **not** show that IL-15 creates the gluten-specific CD4+ memory repertoire, nor does it establish that IL-15 blockade alone would create antigen-specific tolerance.
+
+Primary source: [Maiuri et al., Gastroenterology 2005, PMID 16105889](https://pubmed.ncbi.nlm.nih.gov/16105889/).
+
+### D. Coordinated activation of multiple T-cell compartments
+
+Han et al. (2013) found that gluten challenge induced not only gluten-specific CD4+ cells but also activated gut-homing CD8+ alpha-beta and gamma-delta T cells in peripheral blood. Their TCR repertoires were focused, suggesting antigen-driven selection. The authors proposed a model in which CD4+ cells may help license other effector populations, but this was a mechanistic interpretation rather than a definitive causal demonstration.
+
+This provides a bridge between the older challenge study and the later single-cell intestinal work by Kornberg et al. The exact relationships among circulating effector-memory cells, resident intraepithelial cells, and the clonotypes that persist during a gluten-free diet remain open questions.
+
+Primary source: [Han et al., PNAS 2013](https://pmc.ncbi.nlm.nih.gov/articles/PMC3740842/).
+
+## Antigen-specific tolerance platforms
+
+### TAK-101: antigen packaged for tolerogenic presentation
+
+TAK-101 packages gliadin in negatively charged PLGA nanoparticles. The proposed mechanism, based on preclinical work and the authors' model, is uptake by tolerogenic antigen-presenting cells (including liver and splenic populations), followed by presentation in a context that favors anergy and regulatory responses rather than inflammatory activation. The clinical phase 2a study had 33 completers: the change in gluten-stimulated IFN-gamma spot-forming cells was reduced by 88% versus placebo (P=.006). The between-group difference in villus-height-to-crypt-depth change was not statistically significant (P=.08).
+
+Interpretation: a human proof-of-concept signal for reducing antigen-specific immune activation. It is not proof of durable tolerance, and the proposed tolerogenic-cell mechanism was not directly established as the sole mechanism in trial participants.
+
+Sources: [Kelly et al., Gastroenterology 2021](https://pmc.ncbi.nlm.nih.gov/articles/PMC9053078/).
+
+### KAN-101: liver-directed presentation of a gluten peptide
+
+KAN-101 uses a deaminated gliadin peptide linked to a liver-targeting glycosylation signature. The design aims to route the antigen toward hepatic immune tolerance pathways. In the published phase 1 study, 41 people were enrolled; no grade 3–4 or serious adverse events were reported, and the study described an acceptable safety profile. This was a safety/tolerability study, not proof of efficacy or durable tolerance.
+
+A later phase 2a study, NCT06001177 (KAN-101-03), enrolled 55 participants and completed in January 2025. Trial-results information was posted in October 2025; the accessible summary reports attenuation of gluten-challenge-induced histologic change in the villus-height-to-crypt-depth ratio. The detailed numerical results and full publication should be retrieved and independently assessed before drawing a stronger conclusion. This is an important program to track, but a short controlled gluten challenge still cannot establish long-term gluten tolerance.
+
+Sources: [Murray et al., Lancet Gastroenterology & Hepatology 2023](https://pubmed.ncbi.nlm.nih.gov/37329900/); [NCT06001177 results summary](https://www.guidelinecentral.com/clinical-trial/?id=NCT06001177).
+
+## Updated synthesis
+
+The most defensible working model is now a **three-layer system**:
+
+1. **Antigen-specific memory:** gluten-reactive CD4+ clonotypes persist and can rapidly expand on re-exposure.
+2. **Regulatory failure or insufficiency in context:** antigen-specific Tregs are present, but their measured suppressive function may be impaired under at least one experimental condition.
+3. **Tissue effector amplification:** IL-15-rich inflammation and memory-like intraepithelial lymphocytes may enable cytotoxicity and epithelial injury.
+
+This is a useful organizing model, not a proven single causal chain. Each layer could be partly independent and may differ among patients.
+
+## Revised hypotheses and discriminating tests
+
+### H1 — Functional reprogramming of persistent gluten-specific memory
+
+**Hypothesis:** A durable tolerizing intervention may leave some gluten-specific clonotypes detectable but shift them into a stable non-inflammatory or regulatory state.
+
+**Discriminating test:** Longitudinally track the same antigen-specific TCR clonotypes before and after intervention, and test cytokine output, activation threshold, proliferation, and regulatory phenotype during repeated antigen stimulation. A reduced blood response alone is insufficient.
+
+### H2 — Tolerance requires antigen presentation in a regulatory context
+
+**Hypothesis:** Delivery of gluten antigen to tolerogenic APCs may be more effective than simply exposing the immune system to soluble antigen.
+
+**Discriminating test:** Compare antigen presentation by inflammatory versus tolerogenic APC states, then measure antigen-specific effector activation, anergy, and induction/maintenance of Tregs or Tr1 cells. Establish whether the response is antigen-specific rather than broadly immunosuppressive.
+
+### H3 — Memory control and tissue protection may require separate interventions
+
+**Hypothesis:** Silencing gluten-specific CD4 memory may reduce the upstream trigger, while persistent tissue-resident cytotoxic populations or IL-15-driven survival pathways may require additional control.
+
+**Discriminating test:** In matched tissue and blood samples, quantify antigen-specific CD4 clonotypes, intraepithelial CD8+/gamma-delta subsets, IL-15 pathway activity, and epithelial injury markers across gluten-free and challenge states.
+
+## Evidence gaps / cautions
+
+- The multi-decade Risnes comparison involved only a handful of individuals with historical samples; the full cohort size should not be confused with the long-term longitudinal subset.
+- The Cook Treg dysfunction result depends on a short in-vitro expansion assay; it is not evidence that all regulatory T cells are defective in vivo.
+- IL-15 evidence supports a tissue effector mechanism but does not establish it as the source of antigen-specific memory.
+- TAK-101 and KAN-101 have human trial signals, but neither result establishes lifelong tolerance or cure.
+- Clinical challenge studies are short-term experiments with defined endpoints; durable tolerance requires longer follow-up and robust immune, serologic, and histologic evidence.
