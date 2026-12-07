@@ -1,8 +1,8 @@
 # Project Status
 
 **Last updated:** 2026-12-07  
-**Overall status:** <span>Foundation / planning</span>  
-**Current milestone:** Define the research question and build a source-grounded research foundation.
+**Overall status:** Active research foundation  
+**Current milestone:** Build a critical, source-grounded map of immune memory and tolerance strategies.
 
 ## Mission
 
@@ -12,51 +12,55 @@ Find and evaluate scientifically credible approaches that could ultimately resto
 
 | Workstream | Status | Intended outcome |
 |---|---|---|
-| Project definition | Started | Clear mission, scope, and success criteria |
-| Literature foundation | In progress | 9 seed records; immune-tolerance/T-cell-memory synthesis drafted |
-| Disease-mechanism map | Started | Initial working model for gluten-specific memory, Tregs, and tissue-resident T cells |
-| Treatment landscape | Not started | Historical and current interventions, trial outcomes |
+| Project definition | Established | Clear mission, scope, and success criteria |
+| Literature foundation | In progress | 9 seed records with corrected metadata; evidence extraction started |
+| Disease-mechanism map | In progress | Three-layer model: antigen-specific memory, regulation, tissue effector amplification |
+| Treatment landscape | Started | TAK-101 and KAN-101 tolerance platforms added; clinical endpoints and caveats tracked |
 | AI research assistant | Planned | Source-grounded search, extraction, and synthesis |
-| Hypothesis development | Planned | Ranked, falsifiable research hypotheses |
+| Hypothesis development | Started | Three revised, falsifiable hypotheses with proposed discriminating tests |
 | Validation and expert review | Planned | Critical review and next-step recommendations |
 
 ## Completed
 
-- Created the GitHub project repository.
-- Established the initial mission and research principles.
-- Added a literature curation protocol and topic taxonomy.
-- Expanded the seed bibliography to nine records, including studies on T-cell memory, regulatory T cells, and intestinal memory T cells.
-- Added an initial evidence synthesis on immune tolerance and T-cell memory.
-- Drafted the project plan, scientific workflow, and proposed technical architecture.
-- Defined the need to distinguish published evidence from AI interpretation and speculation.
+- Created the GitHub project repository and initial research framework.
+- Established literature curation protocol and topic taxonomy.
+- Added nine seed papers; corrected LIT-0009 metadata (Han et al., PNAS 2013).
+- Drafted an initial immune-tolerance/T-cell-memory synthesis.
+- Added deeper evidence notes on persistent CD4 memory, antigen-specific Tregs, IL-15, intestinal T-cell populations, and antigen-specific tolerance platforms.
+- Added a structured evidence-extraction table with study populations, methods, observations, interpretations, limitations, and review status.
+- Identified the completed KAN-101 phase 2a study (NCT06001177; 55 participants; results posted 2025) as a high-priority result set to extract in detail.
 
 ## In progress
 
-- Full-text extraction and critical review of the immune-tolerance/T-cell-memory seed papers.
-- Tracing mechanisms and counterevidence from primary literature.
+- Full methods/results/limitations extraction for the core primary studies.
+- Detailed extraction of the KAN-101 phase 2a registry results.
+- Tracing tolerogenic antigen-presenting-cell mechanisms to primary preclinical studies.
+- Building counterevidence and patient-heterogeneity sections into the mechanism map.
+
+## Current working model
+
+1. Gluten-reactive CD4+ memory clonotypes can persist for years/decades and expand on re-exposure.
+2. Antigen-specific regulatory cells are present, but measured suppressive function may be abnormal under some assay conditions.
+3. IL-15 and other tissue inflammatory signals may amplify intraepithelial effector-cell survival and cytotoxicity.
+4. Antigen-specific tolerance platforms (TAK-101, KAN-101) provide human proof-of-concept signals, but durability remains unproven.
+
+This is a provisional organizing model, not an established causal sequence.
 
 ## Next three priorities
 
-1. **Complete the first focused review:** extract methods, populations, assays, findings, and limitations from the four core tolerance/memory papers.
-2. **Expand mechanistic evidence:** investigate Treg function, IL-15/inflammatory context, antigen-presenting-cell tolerogenic programming, and tissue-resident T-cell memory.
-3. **Compare tolerance strategies:** evaluate antigen-specific delivery approaches and define what would count as durable tolerance.
-
-## Initial research themes
-
-- Antigen-specific immune tolerance and gluten-reactive T-cell memory
-- Regulatory T cells and immune regulation
-- HLA-restricted antigen presentation and upstream disease mechanisms
-- Intestinal barrier, inflammation, and tissue repair
-- Microbiome interactions and disease modifiers
-- Combination strategies and lessons from other immune-mediated diseases
+1. **Extract the KAN-101 phase 2a results:** obtain official outcome tables, effect sizes, confidence intervals, adverse events, and subgroup data.
+2. **Complete primary-paper extraction:** full methods, cohorts, assays, endpoints, and limitations for Risnes, Cook, Kornberg, Han, and the IL-15 study.
+3. **Trace the tolerance mechanism:** compare liver-targeted antigen presentation, nanoparticle delivery, Treg/Tr1 induction, anergy, and tissue-resident memory control.
 
 ## Key risks and guardrails
 
-- **AI hallucination:** require citations and verify claims against source documents.
-- **Evidence gaps:** distinguish human clinical evidence from animal, in-vitro, and theoretical work.
-- **Stale trial information:** verify trial status and results against ClinicalTrials.gov, publications, and sponsor sources at the time of review.
-- **Overly broad scope:** prioritize questions with a plausible mechanism and a path to testing.
-- **Premature software build:** let the research workflow determine what software is actually needed.
+- Require citations and verify claims against source documents.
+- Distinguish human clinical evidence from animal, in-vitro, and theoretical work.
+- Verify trial status/results against registry records and primary publications.
+- Do not infer durable tolerance from short-term challenge biomarkers or histology.
+- Distinguish antigen-specific memory CD4 cells from tissue-resident cytotoxic populations.
+- Avoid premature software build; let the research workflow determine the tools needed.
+- No gluten exposure, treatment changes, or self-experimentation is recommended by this project.
 
 ## Milestone 1 exit criteria
 
@@ -66,4 +70,4 @@ Find and evaluate scientifically credible approaches that could ultimately resto
 - A prioritized list of unanswered questions.
 - A small set of falsifiable hypotheses, each with supporting evidence, counterevidence, and proposed tests.
 
-**Important:** No scientific discovery, treatment efficacy, or cure has been established by this project yet. This status page tracks project work, not clinical progress.
+**Important:** No scientific discovery, treatment efficacy, or cure has been established by this project. This status page tracks research activity, not clinical progress.
