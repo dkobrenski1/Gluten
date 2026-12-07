@@ -13,8 +13,8 @@ Find and evaluate scientifically credible approaches that could ultimately resto
 | Workstream | Status | Intended outcome |
 |---|---|---|
 | Project definition | Started | Clear mission, scope, and success criteria |
-| Literature foundation | Started | Initial 6-paper seed bibliography and curation protocol committed |
-| Disease-mechanism map | Not started | Connected map of relevant pathways and evidence |
+| Literature foundation | In progress | 9 seed records; immune-tolerance/T-cell-memory synthesis drafted |
+| Disease-mechanism map | Started | Initial working model for gluten-specific memory, Tregs, and tissue-resident T cells |
 | Treatment landscape | Not started | Historical and current interventions, trial outcomes |
 | AI research assistant | Planned | Source-grounded search, extraction, and synthesis |
 | Hypothesis development | Planned | Ranked, falsifiable research hypotheses |
@@ -24,20 +24,22 @@ Find and evaluate scientifically credible approaches that could ultimately resto
 
 - Created the GitHub project repository.
 - Established the initial mission and research principles.
-- Added a literature curation protocol, topic taxonomy, and six carefully selected seed references.
+- Added a literature curation protocol and topic taxonomy.
+- Expanded the seed bibliography to nine records, including studies on T-cell memory, regulatory T cells, and intestinal memory T cells.
+- Added an initial evidence synthesis on immune tolerance and T-cell memory.
 - Drafted the project plan, scientific workflow, and proposed technical architecture.
 - Defined the need to distinguish published evidence from AI interpretation and speculation.
 
 ## In progress
 
-- Confirming project scope and practical constraints.
-- Preparing the first literature and treatment-landscape review.
+- Full-text extraction and critical review of the immune-tolerance/T-cell-memory seed papers.
+- Tracing mechanisms and counterevidence from primary literature.
 
 ## Next three priorities
 
-1. **Build the evidence base:** collect and classify foundational reviews, key mechanistic studies, and clinical trial publications.
-2. **Map the biology:** connect gluten exposure, TG2-mediated deamidation, HLA-DQ2/DQ8 presentation, gluten-reactive T cells, downstream inflammation, and intestinal injury/repair.
-3. **Review therapeutic approaches:** document mechanisms, evidence, trial designs, outcomes, limitations, and unresolved questions.
+1. **Complete the first focused review:** extract methods, populations, assays, findings, and limitations from the four core tolerance/memory papers.
+2. **Expand mechanistic evidence:** investigate Treg function, IL-15/inflammatory context, antigen-presenting-cell tolerogenic programming, and tissue-resident T-cell memory.
+3. **Compare tolerance strategies:** evaluate antigen-specific delivery approaches and define what would count as durable tolerance.
 
 ## Initial research themes
 
