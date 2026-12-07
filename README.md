@@ -20,7 +20,9 @@ The long-term aspiration is a functional cure: people with celiac disease could 
 
 ## Where to start
 
-- [Project status](STATUS.md) — one-page view of progress and next steps.\n- [Gluten antigen and HLA epitope coverage](research/gluten-antigen-hla-epitope-coverage.md) — genotype-specific target map and implications for tolerance design.\n- [Regulatory-cell restoration and T-cell suppression](research/regulatory-cell-restoration-and-t-cell-suppression.md) — engineered Tregs, Tr1 cells, bystander suppression, and IL-15-related limitations.
+- [Project status](STATUS.md) — one-page view of progress and next steps.
+- [Gluten antigen and HLA epitope coverage](research/gluten-antigen-hla-epitope-coverage.md) — genotype-specific target map and implications for tolerance design.\n- [Regulatory-cell restoration and T-cell suppression](research/regulatory-cell-restoration-and-t-cell-suppression.md) — engineered Tregs, Tr1 cells, bystander suppression, and IL-15-related limitations.
+- [IL-15 barrier and Treg stability](research/il15-barrier-and-treg-stability.md) — separates responder-cell resistance, regulatory-cell instability, and durability evidence.
 - [Project plan](docs/PROJECT_PLAN.md) — proposed phases and deliverables.
 - [Project goals](docs/PROJECT_GOALS.md) — scope and definition of success.
 - [Research strategy](docs/RESEARCH_STRATEGY.md) — scientific questions and evidence workflow.
