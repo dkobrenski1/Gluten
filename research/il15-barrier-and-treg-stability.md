@@ -1,0 +1,133 @@
+# IL-15 Barrier and Regulatory T-Cell Stability
+
+**Research update:** 2026-12-07  
+**Scope:** Evidence that could determine whether antigen-specific Treg therapy can function durably in celiac disease.
+
+## Executive summary
+
+The research now points to two distinct vulnerabilities in a Treg-based strategy:
+
+1. **Responder-cell resistance:** IL-15 can make conventional effector T cells harder for Tregs to suppress. This has been shown in human-cell experiments and, importantly, in celiac intestinal tissue-derived cocultures.
+2. **Regulatory-cell instability:** Tregs themselves can lose FOXP3-associated identity and suppressive function under inflammatory conditions. A 2026 study in primary human Tregs identified an IRF4 regulatory element whose CRISPR excision protected cells in an in-vitro inflammatory model.
+
+These are separate mechanisms. A therapy could engineer highly antigen-specific Tregs and still fail if the target effector cells resist suppression; alternatively, the Tregs could lose their own suppressive identity. Neither problem has yet been tested adequately in the Porret celiac engineered-Treg model.
+
+A third issue is durability. A non-celiac mouse study showed antigen-specific Treg enrichment persisting at least three weeks after treatment cessation and through one acute virus-driven inflammatory challenge. This is encouraging proof-of-principle, but it is not evidence of long-term tolerance or celiac protection.
+
+## 1. IL-15 can undermine suppression in celiac tissue
+
+### Zanzi et al. 2011 — direct celiac tissue evidence
+
+Zanzi and colleagues examined duodenal biopsies from untreated celiac patients, treated patients, and controls. They found increased CD4+CD25+FOXP3+ cells in active celiac mucosa. In autologous coculture, mucosal CD4+CD25+ cells were suppressive, but IL-15 impaired that activity. Cells from celiac patients appeared more sensitive to IL-15, possibly associated with increased IL-15 receptor expression.
+
+Interpretation:
+- The finding is not that celiac patients lack regulatory cells.
+- Instead, regulatory cells can be present and suppressive under assay conditions, while the local cytokine environment weakens their effect.
+- The study used polyclonal stimulation and naturally occurring mucosal Tregs, not Porret-style engineered gluten-specific Tregs.
+
+Source: Zanzi et al. 2011, *The American Journal of Gastroenterology* 106:1308–1317. DOI: 10.1038/ajg.2011.80. PMID: 21468011. https://pubmed.ncbi.nlm.nih.gov/21468011/
+
+### Ben Ahmed et al. 2009 — responder-cell mechanism
+
+In human-cell experiments, IL-15 did not simply block de-novo Treg generation. In the presence of TGF-beta, it could promote acquisition of regulatory function by stimulated CD4 cells. In contrast, IL-15 made conventional CD4 and CD8 responder cells resistant to suppression by Tregs; PI3K activation was implicated, and the effect did not depend on rescuing responders from apoptosis.
+
+This duality matters: IL-15 can support one aspect of regulatory-cell generation while undermining the ability of existing Tregs to control responder cells.
+
+Source: Ben Ahmed et al. 2009, *The Journal of Immunology* 182:6763–6770. DOI: 10.4049/jimmunol.0801792. PMID: 19454671. https://pubmed.ncbi.nlm.nih.gov/19454671/
+
+### Hmida et al. 2012 — clinical association
+
+Hmida and colleagues reported that effector T cells from active celiac disease could be resistant to Treg suppression. Resistance was observed in intestinal intraepithelial lymphocytes in tested patients, and resistance of lamina propria/peripheral cells was associated with villous atrophy and higher serum IL-15. This supports the broader disease relevance of responder resistance, while remaining an observational/mechanistic study rather than proof that IL-15 is the sole cause.
+
+Source: Hmida et al. 2012. PMID: 22108452. https://pubmed.ncbi.nlm.nih.gov/22108452/
+
+## 2. Tregs themselves can become unstable
+
+### Ho et al. 2026 — primary human Treg engineering
+
+Ho and colleagues repeatedly stimulated primary human Tregs in vitro in the presence of IL-6, IL-1beta and IL-23. Under these conditions, cells progressively lost FOXP3 and HELIOS, downregulated suppressive markers, showed reduced suppression, and acquired inflammatory cytokine production.
+
+The team identified increased accessibility at a distal regulatory element near IRF4. CRISPR-Cas9 excision of this element protected FOXP3/HELIOS identity and suppressive function in vitro under the tested inflammatory conditions.
+
+Why it matters:
+- Treg identity and function are engineering constraints, not assumptions.
+- Genetic strategies to stabilize Treg identity may be worth studying in future antigen-specific cell platforms.
+- The tested cytokine mixture did **not** include IL-15. This paper therefore does not show that IRF4 editing solves IL-15-mediated responder resistance.
+- The work was not celiac-specific and did not test gluten-specific engineered Tregs in vivo.
+
+Source: Ho et al. 2026, *Nature Immunology* 27:2143–2155. DOI: 10.1038/s41590-026-02655-8. PMID: 42768223. https://pubmed.ncbi.nlm.nih.gov/42768223/
+
+## 3. What durability evidence actually exists?
+
+### Pham et al. 2021 — antigen-specific Treg enrichment in mice
+
+In an OVA-specific mouse model, repeated treatment combining a Treg-selective Fc-IL-2 mutein with antigen-targeted immunotherapy increased the proportion of antigen-specific Tregs by roughly three- to five-fold. The increase persisted for at least three weeks after treatment cessation. The enriched population also remained relatively represented during an acute OVA-expressing viral challenge.
+
+Important limitations:
+- This was an OVA model, not celiac disease.
+- The readout was enrichment/frequency of antigen-specific Tregs, not long-term protection from celiac intestinal injury.
+- Follow-up after treatment cessation was measured in weeks, not years.
+- It does not establish stable tolerance in humans.
+
+The study gives a useful experimental precedent for measuring persistence after withdrawal and under inflammatory challenge, but the bar for a celiac therapy is much higher.
+
+Source: Pham et al. 2021, *ImmunoHorizons* 5:782–791. DOI: 10.4049/immunohorizons.2100051. PMID: 34583939. https://pmc.ncbi.nlm.nih.gov/articles/PMC11034776/
+
+## 4. Integrating the findings with Porret et al. 2025
+
+Porret et al. showed that human Tregs engineered with gluten-specific HLA-DQ2.5 TCRs could suppress effector responses to the same and a second gluten epitope in an HLA-DQ2.5 transgenic mouse model. That is a meaningful proof-of-principle for antigen-triggered bystander suppression.
+
+However, the combined evidence suggests the following untested chain:
+
+1. The engineered Treg reaches the relevant intestinal or draining-lymphoid compartment.
+2. It encounters its cognate gluten peptide-HLA complex and activates.
+3. It remains a stable FOXP3+ suppressive cell.
+4. Nearby gluten-reactive effector cells remain susceptible to suppression despite IL-15 and other inflammatory signals.
+5. Suppression persists after the therapeutic cells and/or tolerizing antigen are no longer being actively supplied.
+6. The result is durable protection from intestinal disease activity, not merely a short-term change in a cellular assay.
+
+Each step needs separate evidence. Success at step 2 does not prove steps 3–6.
+
+## 5. Updated hypotheses
+
+| ID | Hypothesis | Current evidence | Key missing test |
+|---|---|---|---|
+| H13 | Antigen-specific Treg/Tr1 therapy may be insufficient if IL-15 makes intestinal responder cells resistant to suppression. | Human celiac tissue and human-cell studies support the mechanism; not tested with engineered celiac Tregs. | Test engineered Treg suppression against IL-15-conditioned gluten-reactive responders. |
+| H17 | Durable Treg therapy requires both stable regulatory-cell identity and responder-cell susceptibility to suppression. | Two distinct mechanisms are documented in separate human-cell studies. | Test both variables in the same celiac-relevant model. |
+| H18 | Antigen-specific Treg populations can persist after treatment withdrawal and inflammatory challenge. | Demonstrated for at least three weeks in a non-celiac mouse model. | Establish longer persistence, stable lineage/function, and celiac-relevant protection. |
+| H19 | Engineering Treg lineage stability may improve the reliability of antigen-specific Treg therapy. | 2026 primary human Treg in-vitro study supports IRF4-element editing under IL-6/IL-1beta/IL-23 exposure. | Determine whether such stabilization is compatible with gluten-specific TCR engineering and normal regulatory function. |
+
+## 6. Highest-value conceptual experiments
+
+These are research-design questions, not instructions for self-experimentation or clinical treatment.
+
+1. **Responder resistance matrix:** compare suppression of gluten-specific responder cells with and without IL-15 conditioning; measure proliferation, cytokines, and cytotoxic readouts separately.
+2. **Treg stability under challenge:** track FOXP3, HELIOS, TSDR methylation, suppressive phenotype, and inflammatory cytokine production after repeated stimulation.
+3. **Combined failure-mode assay:** test stable engineered Tregs against IL-15-conditioned responders. This is the critical integration experiment.
+4. **Antigen withdrawal:** remove continued antigen stimulation after initial regulatory-cell activation and measure persistence, lineage identity, and functional suppression over time.
+5. **Tissue context:** repeat in relevant human intestinal tissue models or patient-derived systems, with appropriate controls for tissue access and viability.
+6. **Breadth:** evaluate multiple gluten epitopes and HLA backgrounds rather than assuming a DQ2.5 two-epitope result generalizes.
+
+## 7. Overall assessment
+
+The strongest current conclusion is not that engineered Tregs will fail, nor that they will work. It is that **antigen specificity alone is insufficient evidence of therapeutic adequacy**.
+
+A credible celiac Treg strategy would need to demonstrate:
+- appropriate gluten/HLA recognition,
+- bystander suppression across a sufficiently broad target repertoire,
+- resistance to loss of regulatory identity,
+- activity despite the IL-15-rich celiac tissue environment,
+- persistence and function after treatment withdrawal,
+- and protection against disease-relevant tissue injury.
+
+The next research sprint should focus on the combined IL-15 responder-resistance and engineered-Treg suppression experiment. It is the most direct bridge between the promising Porret result and the known celiac intestinal immune environment.
+
+## Evidence classification
+
+- **Human celiac tissue/ex-vivo:** Zanzi et al. 2011; Hmida et al. 2012.
+- **Human-cell mechanistic:** Ben Ahmed et al. 2009; Ho et al. 2026.
+- **Non-celiac animal proof-of-principle:** Pham et al. 2021.
+- **Celiac-relevant preclinical engineered-cell study:** Porret et al. 2025.
+- **Clinical efficacy or durable human tolerance:** not established by these studies.
+
+No treatment, dietary change, or gluten exposure is recommended. The project is for research and education only.
