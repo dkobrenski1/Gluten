@@ -13,7 +13,7 @@ Find and evaluate scientifically credible approaches that could ultimately resto
 | Workstream | Status | Intended outcome |
 |---|---|---|
 | Project definition | Established | Clear mission, scope, and success criteria |
-| Literature foundation | In progress | 24 seed records; structured evidence extraction |
+| Literature foundation | In progress | 26 seed records; structured evidence extraction |
 | Disease-mechanism map | In progress | Connect antigen-specific memory, regulation, and tissue effector amplification |
 | Treatment landscape | Started | Evaluate tolerance platforms and clinical evidence without overstating results |
 | AI research assistant | Planned | Source-grounded search, extraction, and synthesis |
@@ -32,6 +32,8 @@ Find and evaluate scientifically credible approaches that could ultimately resto
 - Added direct human celiac-tissue evidence that IL-15 impairs intestinal Treg suppression (Zanzi et al. 2011).
 - Added a non-celiac mouse proof-of-principle for persistence of antigen-specific Treg enrichment for at least three weeks after treatment cessation (Pham et al. 2021).
 - Added 2026 primary human-cell evidence that inflammatory cytokines can destabilize Tregs and that targeted IRF4 regulatory-element editing can preserve suppressive identity in vitro (Ho et al. 2026).
+- Added a 2025 ex-vivo human celiac biopsy study in which anti-IL-15 reduced epithelial injury-associated readouts (LIT-0025).
+- Added an adjacent 2013 human cancer-immunology study distinguishing intrinsic Treg failure from IL-15-driven effector-cell competitive advantage (LIT-0026).
 
 ## Current working model
 
@@ -56,7 +58,7 @@ This is a provisional organizing model, not an established causal sequence.
 
 1. **Bridge the IL-15 gap:** determine whether Porret-style engineered Tregs suppress gluten-specific effector cells under IL-15-conditioned conditions, using human celiac-derived cells or relevant tissue models.
 2. **Assess durability and stability:** distinguish cell persistence, stable Treg identity, retained suppressive function, and actual protection from tissue injury after antigen withdrawal.
-3. **Expand antigen/HLA breadth:** map targets across DQ2.5, DQ2.2, DQ8 and wheat, barley, and rye; test whether bystander suppression generalizes.
+3. **Measure tissue-level effects:** determine whether eTreg-mediated suppression under IL-15 conditions translates into reduced epithelial injury, while separating responder growth/survival from Treg potency.
 
 ## Key risks and guardrails
 
