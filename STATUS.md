@@ -70,6 +70,10 @@ Added LIT-0029 (Di Sabatino et al. 2006) and LIT-0030 (Sarra et al. 2013), stren
 
 Added LIT-0032 (Fina et al. 2008) and LIT-0033 (Peluso et al. 2007). Celiac biopsy cultures show IL-21 contributes to T-bet/IFN-gamma signaling; separate human-cell assays show IL-21 can make conventional CD4 responders resistant to Treg suppression without reducing Treg survival/FOXP3. The proposed IL-15 → IL-21 → responder resistance to eTregs chain is a cross-study hypothesis, not yet directly tested in celiac engineered-Treg models.
 
+## Latest update — IL-21 counterevidence
+
+Added LIT-0034 (Battaglia et al. 2013). It supports IL-21 effects on Treg development/expansion but found no reversal of mature Treg suppressive activity in its tested human-cell assays, contrasting with Peluso et al. 2007. The IL-21 bridge hypothesis is therefore narrowed: assess Treg development, mature eTreg function, and responder susceptibility as separate endpoints.
+
 ## Next three priorities
 
 1. **Bridge the IL-15 gap:** determine whether Porret-style engineered Tregs suppress gluten-specific effector cells under IL-15-conditioned conditions, using human celiac-derived cells or relevant tissue models.
