@@ -42,7 +42,7 @@ Find and evaluate scientifically credible approaches that could ultimately resto
 ## Current working model
 
 1. Gluten-reactive CD4+ memory clonotypes can persist for years/decades and expand on re-exposure.
-2. Antigen-specific regulatory cells are present, but measured suppressive function may be abnormal under some assay conditions.
+2. Regulatory cells can be present and generated, while IL-15-associated responder-cell resistance and impaired TGF-beta/Smad3 signaling may weaken regulation in inflamed tissue.
 3. IL-15 and other tissue inflammatory signals may amplify intraepithelial effector-cell survival and cytotoxicity.
 4. Antigen-specific tolerance platforms provide human proof-of-concept signals, but the KAN-101 evidence is mixed: one trial shows a descriptive acute IL-2 signal while another did not meet its primary histology endpoint. Durability remains unproven.
 
@@ -51,8 +51,8 @@ This is a provisional organizing model, not an established causal sequence.
 ## Next three priorities
 
 1. **Reconcile KAN-101 trial results:** compare the NCT05574010 biomarker findings with the NCT06001177 primary histology results and determine why the phase 1b/2 study was terminated.
-2. **Complete primary-paper extraction:** full methods, cohorts, assays, endpoints, and limitations for Risnes, Cook, Kornberg, Han, and the IL-15 study.
-3. **Trace the tolerance mechanism:** compare liver-targeted antigen presentation, nanoparticle delivery, Treg/Tr1 induction, anergy, and tissue-resident memory control.
+2. **Complete primary-paper extraction:** full methods, cohorts, assays, endpoints, and limitations for Risnes, Cook, Kornberg, Han, Hmida, Ben Ahmed, and Benahmed.
+3. **Trace the tolerance mechanism:** compare liver-targeted antigen presentation, nanoparticle delivery, Treg/Tr1 induction, anergy, HLA coverage, and IL-15-mediated regulatory escape.
 
 ## Key risks and guardrails
 
@@ -73,3 +73,7 @@ This is a provisional organizing model, not an established causal sequence.
 - A small set of falsifiable hypotheses, each with supporting evidence, counterevidence, and proposed tests.
 
 **Important:** No scientific discovery, treatment efficacy, or cure has been established by this project. This status page tracks research activity, not clinical progress.
+
+
+- Added three primary mechanistic studies on IL-15: effector-cell resistance to Treg suppression, PI3K signaling, and inhibition of TGF-beta/Smad3 signaling.
+- Added a focused research note on tolerogenic APC biology, IL-15-mediated regulatory escape, and HLA-restricted peptide coverage.
