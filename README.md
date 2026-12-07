@@ -1,0 +1,41 @@
+# Gluten Research Project
+
+An AI-assisted research project exploring scientifically credible paths toward restoring gluten tolerance in people with celiac disease.
+
+## Mission
+
+Systematically organize and analyze the celiac disease research landscape, identify important unanswered questions, and develop evidence-grounded hypotheses that could contribute to durable restoration of gluten tolerance.
+
+The long-term aspiration is a functional cure: people with celiac disease could safely tolerate gluten without ongoing disease activity. This is an ambitious research goal, not an established capability or a promise that this project will discover a cure.
+
+## Project principles
+
+1. **Evidence before excitement.** Every scientific claim should be traceable to a primary source where possible.
+2. **Separate evidence from interpretation.** Label established findings, emerging evidence, hypotheses, and speculation distinctly.
+3. **Track negative results.** Failed trials and contradictory findings are valuable evidence.
+4. **Think mechanistically.** Connect candidate interventions to the biology they are intended to change.
+5. **Be clinically realistic.** Consider safety, durability, patient heterogeneity, endpoints, and translation to humans.
+6. **Use AI as an assistant, not an authority.** AI-generated summaries and hypotheses require source verification and expert review.
+7. **Protect people.** This is research and education, not medical advice or a substitute for clinical care.
+
+## Where to start
+
+- [Project status](STATUS.md) — one-page view of progress and next steps.
+- [Project plan](docs/PROJECT_PLAN.md) — proposed phases and deliverables.
+- [Project goals](docs/PROJECT_GOALS.md) — scope and definition of success.
+- [Research strategy](docs/RESEARCH_STRATEGY.md) — scientific questions and evidence workflow.
+- [AI architecture](docs/AI_ARCHITECTURE.md) — proposed technical approach.
+- [Decision log](docs/DECISIONS.md) — assumptions and open decisions.
+- [Data guide](data/README.md) — data organization and provenance.
+
+## Initial focus
+
+Start with a rigorous map of celiac disease biology and the treatment landscape before building a large software system. Prioritize gluten-specific immune recognition, HLA-DQ2/DQ8-restricted T-cell responses, immune tolerance, intestinal injury and repair, and the translation of candidate therapies into clinical evidence.
+
+## Status
+
+The project is in its foundation and research-scoping phase. See [STATUS.md](STATUS.md) for current progress.
+
+## Disclaimer
+
+This repository is for research and educational purposes only. It does not provide diagnosis or treatment recommendations. Do not change a prescribed gluten-free diet or medical treatment based on material in this repository. Any proposed intervention requires appropriate preclinical, clinical, regulatory, and expert evaluation.
