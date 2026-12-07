@@ -172,3 +172,19 @@ A factorial design would compare conditions with and without IL-15, with and wit
 The evidence supports IL-15 as a plausible multi-level barrier: it is associated with responder resistance, can support effector-cell survival/cytotoxic programs, and anti-IL-15 antibody reduced injury-associated readouts in celiac biopsy organ culture. Separately, inflammatory cytokines can destabilize human Tregs in vitro. These are converging but not yet integrated findings.
 
 The highest-value gap is no longer just “does IL-15 affect suppression?” It is: **in a celiac-relevant human system, does antigen-specific engineered Treg activity remain effective when IL-15 simultaneously alters responder proliferation/survival and epithelial injury pathways?**
+
+
+## 12. Systemic IL-15 trade-offs: NK cells and memory CD8 T cells
+
+IL-15 is not a disease-specific cytokine. Constitutive IL-15 deficiency in mice causes major defects in NK-cell populations and reduces memory-phenotype CD8 T cells and selected IEL populations. Lodolce et al. also found impaired protection against vaccinia-virus challenge, even though knockout mice appeared healthy under specific-pathogen-free housing. Becker et al. found that primary antiviral CD8 responses and acute LCMV clearance could occur without IL-15, but virus-specific memory CD8 T cells gradually declined because proliferative renewal was impaired.
+
+These knockout studies do not predict the magnitude of risk from transient pharmacologic inhibition or gut-restricted delivery. They do establish that sustained systemic IL-15 suppression could affect beneficial immune functions, and that absence of obvious illness under low-pathogen housing is not reassuring evidence of intact host defense.
+
+A key translational design constraint is therefore to distinguish intestinal epithelial and lamina-propria IL-15 from systemic IL-15-dependent NK and memory CD8 biology. Abadie et al. 2020 provide a celiac-relevant mouse model in which IL-15 expression in both intestinal epithelium and lamina propria was required for villous atrophy after gluten feeding; this supports compartment-specific investigation, not a proven safe delivery method.
+
+Sources:
+- Lodolce et al. 2000, PMID 10704459, DOI 10.1084/jem.191.5.771: https://pubmed.ncbi.nlm.nih.gov/10704459/
+- Becker et al. 2002, PMID 12070285, DOI 10.1084/jem.195.12.1541: https://pmc.ncbi.nlm.nih.gov/articles/PMC2193552/
+- Abadie et al. 2020, DOI 10.1038/s41586-020-2003-8: https://pmc.ncbi.nlm.nih.gov/articles/PMC7047598/
+
+This adds a fourth axis to the proposed experimental framework: systemic immune competence. Any IL-15 pathway research should distinguish local target engagement and epithelial protection from effects on NK-cell function and memory CD8 maintenance. This is a preclinical research consideration, not a treatment recommendation.
