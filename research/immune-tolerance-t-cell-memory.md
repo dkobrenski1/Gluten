@@ -186,3 +186,30 @@ This is a useful organizing model, not a proven single causal chain. Each layer 
 - IL-15 evidence supports a tissue effector mechanism but does not establish it as the source of antigen-specific memory.
 - TAK-101 and KAN-101 have human trial signals, but neither result establishes lifelong tolerance or cure.
 - Clinical challenge studies are short-term experiments with defined endpoints; durable tolerance requires longer follow-up and robust immune, serologic, and histologic evidence.
+
+
+
+## New mechanistic evidence: IL-15 can create resistance to regulation
+
+Three primary human mechanistic studies refine the Treg hypothesis.
+
+### Hmida et al. 2012 — responder cells resist Treg suppression
+The investigators isolated IELs and LPLs from duodenal biopsies and tested suppression by peripheral Tregs. In active celiac disease, intestinal lymphocyte proliferation and IFN-gamma production were less inhibited by Tregs than in controls (P<.01). IELs from the tested patients were unable to respond to Treg suppression. Resistance in LPLs and peripheral lymphocytes was associated with higher serum IL-15 in patients with villous atrophy.
+
+Source: https://pubmed.ncbi.nlm.nih.gov/22108452/
+
+### Ben Ahmed et al. 2009 — IL-15 acts through PI3K in responder cells
+In human lymphocyte assays, IL-15 did not block TGF-beta-associated generation of Tregs under the tested conditions. Instead, IL-15 impaired the ability of Tregs to suppress conventional CD4+ and CD8+ responder cells. This resistance was linked to PI3K activation and was not explained by prevention of responder-cell apoptosis.
+
+Source: https://pubmed.ncbi.nlm.nih.gov/19454671/
+
+### Benahmed et al. 2007 — IL-15 weakens TGF-beta/Smad3 regulation
+Using human T cells and intestinal biopsy/organ-culture methods, the investigators found that IL-15 impaired Smad3-dependent TGF-beta signaling through sustained JNK/c-Jun activation. Anti-IL-15 antibody or c-Jun antisense treatment restored TGF-beta/Smad-dependent transcription in active-disease biopsies ex vivo.
+
+Source: https://pubmed.ncbi.nlm.nih.gov/17324400/
+
+**Updated interpretation:** Treg quantity or intrinsic Treg function may not be the only problem. Inflammatory responder cells may become resistant to suppression, while IL-15 also weakens TGF-beta regulatory signaling. These are human mechanistic/ex-vivo findings, not clinical proof that IL-15 blockade is an effective celiac treatment.
+
+## New hypothesis: durable tolerance may require a permissive tissue environment
+
+A tolerizing therapy might reduce gluten-specific CD4 activation in blood but still fail to establish stable intestinal tolerance if IL-15-rich tissue conditions continue to activate or protect cytotoxic effector cells. Future studies should measure both antigen-specific T-cell state and tissue regulatory responsiveness, not just peripheral IFN-gamma or IL-2.
