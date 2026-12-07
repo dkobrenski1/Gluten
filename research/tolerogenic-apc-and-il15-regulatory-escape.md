@@ -119,3 +119,26 @@ This is a synthesis across different human cohorts and experimental systems, not
 - KAN-101's mechanism is described in the sponsor protocol and phase 1 publication; HLA-DQ2.5 restriction is a product-design limitation.
 - IL-15-mediated Treg resistance and TGF-beta pathway interference are supported by human cell/biopsy experiments, but not by trials proving clinical benefit from IL-15 blockade.
 - These mechanisms are not grounds for gluten exposure or treatment changes.
+
+
+## New primary preclinical evidence: liver APC redundancy
+
+Casey et al. (2022) examined antigen-conjugated PLGA nanoparticles in a mouse model of relapsing-remitting experimental autoimmune encephalomyelitis (EAE), not celiac disease. After intravenous delivery, particles accumulated mainly in the liver and associated with both Kupffer cells (KCs) and liver sinusoidal endothelial cells (LSECs). Both cell types showed PD-L1 expression and tolerogenic features; co-cultures indicated KC-associated IL-10/PGE2 and LSEC-associated PGE2 secretion.
+
+A key result: KCs were sufficient but not necessary for tolerance. Depleting KCs did not abolish the effect, consistent with redundant tolerogenic capacity from LSECs. The spleen was dispensable in this model.
+
+**Why this matters:** The simple story that MARCO-positive splenic macrophages are the single critical target is probably too narrow. Liver endothelial cells and macrophages may provide overlapping antigen-presentation/tolerance pathways.
+
+**Important platform distinction:** Casey et al. studied antigen-conjugated PLGA particles in EAE, whereas TAK-101 encapsulates gliadin in PLGA nanoparticles and is studied in celiac disease. The shared material/platform family is mechanistically informative, but these are not identical products or disease models.
+
+Primary source: https://pmc.ncbi.nlm.nih.gov/articles/PMC11225973/
+
+### Updated APC hypothesis
+
+**H7 — Durable antigen-specific tolerance may depend on redundant liver APC networks.**
+
+Hypothesis: Multiple hepatic APC populations (including KCs and LSECs) can contribute to tolerance induction, and redundancy may make the response more robust than targeting a single cell type.
+
+Discriminating test: Determine which hepatic APC subsets actually take up TAK-101-like gliadin-encapsulated particles, present relevant gliadin epitopes, and induce antigen-specific anergy/regulatory phenotypes. Separate uptake from productive antigen presentation and from functional tolerance.
+
+Falsifier: A single APC population is shown to be necessary and sufficient in a celiac-relevant model, with no compensatory contribution from other liver APC populations.
