@@ -28,12 +28,14 @@ Find and evaluate scientifically credible approaches that could ultimately resto
 - Drafted an initial immune-tolerance/T-cell-memory synthesis.
 - Added deeper evidence notes on persistent CD4 memory, antigen-specific Tregs, IL-15, intestinal T-cell populations, and antigen-specific tolerance platforms.
 - Added a structured evidence-extraction table with study populations, methods, observations, interpretations, limitations, and review status.
-- Identified the completed KAN-101 phase 2a study (NCT06001177; 55 participants; results posted 2025) as a high-priority result set to extract in detail.
+- Extracted the KAN-101-03 phase 2a results (NCT06001177): 55 treated, 50 in the full analysis set; the primary Vh:Cd endpoint was not statistically significant (LSM difference -0.26, 95% CI -0.63 to 0.11; p=0.1668).
+- Identified a separate KAN-101 phase 1b/2 study (NCT05574010; 128 enrolled; terminated, sponsor decision) with descriptive Part C IL-2 biomarker data that warrant separate interpretation.
+- Added explicit counterevidence and mixed-results classification for KAN-101; do not describe the phase 2a histology study as positive.
 
 ## In progress
 
 - Full methods/results/limitations extraction for the core primary studies.
-- Detailed extraction of the KAN-101 phase 2a registry results.
+- Cross-study interpretation of KAN-101: acute IL-2 biomarker signal in NCT05574010 versus non-significant histology and IL-2 endpoints in NCT06001177.
 - Tracing tolerogenic antigen-presenting-cell mechanisms to primary preclinical studies.
 - Building counterevidence and patient-heterogeneity sections into the mechanism map.
 
@@ -42,13 +44,13 @@ Find and evaluate scientifically credible approaches that could ultimately resto
 1. Gluten-reactive CD4+ memory clonotypes can persist for years/decades and expand on re-exposure.
 2. Antigen-specific regulatory cells are present, but measured suppressive function may be abnormal under some assay conditions.
 3. IL-15 and other tissue inflammatory signals may amplify intraepithelial effector-cell survival and cytotoxicity.
-4. Antigen-specific tolerance platforms (TAK-101, KAN-101) provide human proof-of-concept signals, but durability remains unproven.
+4. Antigen-specific tolerance platforms provide human proof-of-concept signals, but the KAN-101 evidence is mixed: one trial shows a descriptive acute IL-2 signal while another did not meet its primary histology endpoint. Durability remains unproven.
 
 This is a provisional organizing model, not an established causal sequence.
 
 ## Next three priorities
 
-1. **Extract the KAN-101 phase 2a results:** obtain official outcome tables, effect sizes, confidence intervals, adverse events, and subgroup data.
+1. **Reconcile KAN-101 trial results:** compare the NCT05574010 biomarker findings with the NCT06001177 primary histology results and determine why the phase 1b/2 study was terminated.
 2. **Complete primary-paper extraction:** full methods, cohorts, assays, endpoints, and limitations for Risnes, Cook, Kornberg, Han, and the IL-15 study.
 3. **Trace the tolerance mechanism:** compare liver-targeted antigen presentation, nanoparticle delivery, Treg/Tr1 induction, anergy, and tissue-resident memory control.
 
