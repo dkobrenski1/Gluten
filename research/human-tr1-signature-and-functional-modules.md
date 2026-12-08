@@ -60,3 +60,18 @@ Analytical safeguards:
 ## What this advances
 
 The paper gives us a concrete, reproducible reference architecture rather than a loose list of canonical markers. It also demonstrates that Tr1 biology is modular: perturbing MAF, BATF and IRF4 has distinct effects. The most important next step is to extract the exact supplement tables and then apply a donor-aware, multi-axis analysis to the gluten-dextramer dataset. No claim is made here that celiac gluten-specific cells have been reprogrammed or that durable tolerance has been achieved.
+
+
+## Additional validation context and limits (reviewed 2026-12-07)
+
+The Cepika et al. paper does not apply its 68-up/13-down signature only to its alloantigen-induced reference cells. It also applies the signature/ScType approach to published human solid-tumor CD4 datasets and to scATAC-seq data. The authors report Tr1-like clusters with expected markers and chromatin features across renal-cell carcinoma, colorectal cancer and triple-negative breast cancer datasets. This supports the idea that the signature captures a recurring human Tr1-associated program across more than one experimental context.
+
+However, this is not independent validation in celiac disease. Tumor-associated CD4 states can be strongly activated, cytotoxic and IFNG-positive, and the authors themselves note that Tr1-like states can overlap with other phenotypes. In the celiac comparison, a high score must therefore not be interpreted as proof of suppressive function or stable lineage.
+
+A useful caution from the paper's own in-vivo section: the candidate peripheral-blood cluster C8 expressed Tr1-associated genes together with GZMA, GZMB and IFNG, and also expressed CXCL13. The authors labelled it **Cytotoxic/Tr1**, explicitly allowing that it may contain a mixture of Tr1 and cytotoxic/Th1 cells. MAF expression was highest in C8 but was also present in effector clusters. This is direct support for keeping Tr1, cytotoxicity, IFN/inflammation and Tfh/Tph modules separate in any cross-study scoring.
+
+The expanded downregulated panel includes FOXP3 and IKZF2 as conventional Treg exclusion markers, as well as RORC/IL23R/CCR6, BCL6/CXCR5 and GATA3 to exclude Th17, Tfh and Th2 states. These should be treated as lineage-discrimination features within the authors' specific scoring method—not as universal biological requirements for every regulatory cell. In particular, a mixed tissue sample or transitional population could contain FOXP3/IKZF2-positive Tregs alongside Tr1 cells; a negative score for these genes does not establish suppressive activity.
+
+**Practical consequence:** before scoring Jones et al. gluten-specific CD4 cells, obtain the exact Table S12 membership and directionality from the supplementary data, reproduce the authors' signature construction as closely as possible, and report separate positive Tr1, negative lineage-exclusion, activation/IFNG, cytotoxicity and Tfh/Tph modules. Perform donor-level summaries (n=4), not cell-level inferential statistics. Treat any resulting state as a candidate transcriptional phenotype requiring functional confirmation.
+
+Source: Cepika et al., Sci Adv 2026;12(28):eaec6358, especially the Tr1 signature definition and peripheral-blood/tumor validation sections: https://pmc.ncbi.nlm.nih.gov/articles/PMC13353415/
