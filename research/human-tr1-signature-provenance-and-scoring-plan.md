@@ -179,3 +179,20 @@ Celiac-specific evidence provides a bridge but not the missing mechanism: Gianfr
 A 2024 mouse TFH-to-Tr1 study found Tr1-associated loci including Il10 were epigenetically poised in TFH precursors, suggesting chromatin competence can precede conversion. This is mouse mechanistic evidence, not proof in human celiac memory cells.
 
 Keep chromatin competence, IL-10R feedback, antigen/TCR triggering and tissue inflammatory context as separate but potentially interacting layers. See human-tr1-il10r-feedback-and-maintenance.md.
+
+
+## GEO accession audit and corrected dataset map (2026-12-08)
+
+A closer accession-level check resolves an ambiguity in the public records. The paper's data-availability statement explicitly names **GSE261033**, which is the scMultiome subseries (28 assay samples). NCBI also exposes the umbrella/superseries **GSE333877**, which groups three assay subseries:
+
+- **GSE333496** — bulk RNA-seq (11 samples; Tr1, non-Tr1 and comparator populations).
+- **GSE333876** — bulk ATAC-seq (33 samples; Tr1/control/effector material, generated across five healthy donor pairs).
+- **GSE261033** — scMultiome (28 assay samples; in-vitro differentiation time points plus selected healthy-donor and post-treatment patient samples).
+
+The umbrella record is associated with BioProject **PRJNA1473142**; the three subprojects include PRJNA1471185 (RNA-seq), PRJNA1473148 (ATAC-seq), and PRJNA1084855 (scMultiome). NCBI reports approximately 8.466 GB of GEO supplementary files for the umbrella project. This is a different measure from raw SRA read volume and should not be described as the size of one processed matrix.
+
+This distinction matters for provenance: the article's cited GSE261033 accession is not the whole study. For a source-faithful signature audit, use the umbrella and its subseries, but keep the assay types and biological donors separate. In particular, 11/33/28 are assay-sample counts, not independent donor counts; paired libraries and time points must not inflate biological n.
+
+The paper text confirms that Table S12 contains 68 common upregulated and 13 common downregulated genes, and that the expanded negative classifier additionally includes FOXP3, IKZF2, RORC, IL23R, CCR6, BCL6, CXCR5 and GATA3. The exact table rows remain unavailable to this project until the official supplement is successfully downloaded and parsed. The official PMC page links an 8.8 MB supplementary PDF and a 239.4 KB Data S1/S2 ZIP; browser retrieval currently encounters an access challenge. No exact gene membership, GEO matrix download or reanalysis is claimed.
+
+**Updated access priority:** obtain the compact processed GSE333496/GSE333876 files first (or their series matrices), then inspect the smaller selected GSE261033 cell-level files. Avoid downloading raw FASTQ/SRA data unless processed files prove inadequate.
