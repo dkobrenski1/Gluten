@@ -13,7 +13,7 @@ Find and evaluate scientifically credible approaches that could ultimately resto
 | Workstream | Status | Intended outcome |
 |---|---|---|
 | Project definition | Established | Clear mission, scope, and success criteria |
-| Literature foundation | In progress | 41 seed records; structured evidence extraction |
+| Literature foundation | In progress | 45 seed records; structured evidence extraction |
 | Disease-mechanism map | In progress | Connect antigen-specific memory, regulation, and tissue effector amplification |
 | Treatment landscape | Started | Evaluate tolerance platforms and clinical evidence without overstating results |
 | AI research assistant | Planned | Source-grounded search, extraction, and synthesis |
@@ -91,11 +91,15 @@ Added `research/antigen-presentation-niches-and-treg-trafficking.md`. The 2025 Y
 
 The celiac eTreg concept now has a more explicit product-development gap. Human cancer T-cell trials show that precision TCR replacement and multiplex CRISPR editing can be administered clinically, but translocations have been observed; a separate primary-cell study documents partial/whole chromosome loss and shows manufacturing conditions can reduce the problem. These are not estimates of risk for the Porret process: they justify product-specific genomic-integrity testing. The new synthesis proposes candidate quality attributes spanning identity, TSDR/FOXP3 stability, antigen specificity, potency, genomic integrity, cryopreservation and controllability. It is a research framework, not a regulatory specification.
 
+## Latest research update: transient intervention and infectious tolerance
+
+Added four seed records (LIT-0042–0045) covering IL-10-engineered tolerogenic dendritic cells, transient mRNA TCR engineering of Tregs, transient CAR-Treg tolerance in mice, and human in-vitro infectious tolerance. The new synthesis asks whether a temporary antigen-specific intervention can recruit endogenous Tr1/Treg and tolerogenic APC circuits that maintain regulation after the engineered signal disappears. This is a promising mechanistic hypothesis, not a demonstrated celiac therapy.
+
 ## Next three priorities
 
-1. **Bridge the IL-15 gap:** determine whether Porret-style engineered Tregs suppress gluten-specific effector cells under IL-15-conditioned conditions, using human celiac-derived cells or relevant tissue models.
-2. **Assess durability and stability:** distinguish cell persistence, stable Treg identity, retained suppressive function, and actual protection from tissue injury after antigen withdrawal.
-3. **Measure tissue-level effects:** determine whether eTreg-mediated suppression under IL-15 conditions translates into reduced epithelial injury, while separating responder growth/survival from Treg potency.
+1. **Test endogenous regulatory recruitment:** determine whether engineered tolerogenic DCs induce durable, gluten-specific Tr1/Treg populations from human celiac samples, and distinguish induced cells from transferred/engineered cells.
+2. **Bridge the IL-15 gap:** test whether induced Tr1/Treg networks suppress gluten-specific effectors under IL-15-conditioned conditions, using human celiac-derived cells or relevant tissue models.
+3. **Prove durability and tissue protection:** after withdrawal of the initiating signal, test pathogenic memory control, epithelial protection, HLA/epitope breadth, and preservation of unrelated immune responses.
 
 ## Key risks and guardrails
 
