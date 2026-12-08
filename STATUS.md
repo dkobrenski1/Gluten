@@ -311,3 +311,8 @@ The Jones et al. paper confirms that the Zenodo deposit contains processed singl
 ## Literature inventory count correction
 
 A direct count of record-ID rows in `literature/seed_literature.csv` finds 63 populated records, with the highest identifier LIT-0086. The identifier sequence contains gaps, so the highest ID must not be reported as the number of records. The earlier status statements describing 85 or 86 records were incorrect and have been corrected here. A separate CSV syntax/round-trip validation is still advisable before using the file as a programmatic database.
+
+
+## Latest research update — HLA confounding in naïve TCR repertoire analysis
+
+Added LIT-0087 (Officer et al. 2026) and `research/naive-airr-hla-confounding.md`. The study found that naïve CD4 TCR repertoire models could moderately classify celiac disease versus controls, but the signal was largely explained by HLA-DQ2.5 enrichment; TCR V-gene frequencies themselves predicted HLA-DQ2.5 status with high accuracy, and diagnosis classification disappeared after controlling for HLA. Naïve BCR repertoires did not classify disease in the tested datasets. This is not a tolerance study, but it reinforces a key analysis rule: HLA genotype, antigen specificity, donor identity and cell state must remain separate variables. The TCR/BCR cohort data are controlled-access EGA records, so they are not assumed to be available for direct reanalysis.
