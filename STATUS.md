@@ -13,7 +13,7 @@ Find and evaluate scientifically credible approaches that could ultimately resto
 | Workstream | Status | Intended outcome |
 |---|---|---|
 | Project definition | Established | Clear mission, scope, and success criteria |
-| Literature foundation | In progress | 71 seed records; structured evidence extraction |
+| Literature foundation | In progress | 77 seed records; structured evidence extraction |
 | Disease-mechanism map | In progress | Connect antigen-specific memory, regulation, and tissue effector amplification |
 | Treatment landscape | Started | Evaluate tolerance platforms and clinical evidence without overstating results |
 | AI research assistant | Planned | Source-grounded search, extraction, and synthesis |
@@ -161,4 +161,13 @@ A key interpretive guardrail has been added: older HLA-A2 gliadin-specific CD8 s
 
 ## Antigen-specificity synthesis — heterogeneous IEL model
 
-Added LIT-0072–0074. Picascia et al. (2017) expands evidence for gliadin-reactive CD8 responses restricted by HLA-A1/B8. Risnes et al. (2021) provides counterevidence to assuming all challenge-expanded CD8/gamma-delta IEL clonotypes directly recognize gluten: in five paired TCR-sequenced subjects, expanded/shared clonotypes were diverse without discernible common motifs. Kornberg et al. (2023) describes persistent natural-memory NKR+ IELs that can rapidly acquire cytotoxic natural-effector phenotypes in parallel with gluten-specific CD4 activation. The integrated model is heterogeneous: some class-I-restricted CD8 cells can recognize gliadin, while many IELs may be mobilized/reprogrammed as inflammatory bystanders. Direct TCR recognition and cytokine/NK-receptor licensing may coexist. Added H63–H65 and a cell identity→antigen→function→location experimental priority. Literature database now has 74 records.
+Added LIT-0072–0074. Picascia et al. (2017) expands evidence for gliadin-reactive CD8 responses restricted by HLA-A1/B8. Risnes et al. (2021) provides counterevidence to assuming all challenge-expanded CD8/gamma-delta IEL clonotypes directly recognize gluten: in five paired TCR-sequenced subjects, expanded/shared clonotypes were diverse without discernible common motifs. Kornberg et al. (2023) describes persistent natural-memory NKR+ IELs that can rapidly acquire cytotoxic natural-effector phenotypes in parallel with gluten-specific CD4 activation. The integrated model is heterogeneous: some class-I-restricted CD8 cells can recognize gliadin, while many IELs may be mobilized/reprogrammed as inflammatory bystanders. Direct TCR recognition and cytokine/NK-receptor licensing may coexist. Added H63–H65 and a cell identity→antigen→function→location experimental priority. Literature database now has 77 records.
+
+
+## Latest research update — durable regulatory memory and Tr1 reprogramming
+
+Added LIT-0075–0077 and `research/durable-reprogramming-of-gluten-specific-memory.md`. Passerini et al. (2024) adds human celiac evidence for gliadin-specific IL-10 responses, IL-10/TGF-beta-dependent restraint of intestinal gliadin-reactive T cells, DC-10 enrichment in potential-CD mucosa, and Tr1 accumulation on a gluten-free diet. Chen et al. (2021) demonstrates human alloantigen-specific Tr1 cell products can suppress through IL-10, CTLA-4 and PD-1/PD-L1 and remain detectable after transfer for up to one year. Solé and Santamaria (2021) review pMHCII nanoparticle models that reprogram antigen-experienced autoreactive CD4 cells into Tr1-like populations, with persistence after withdrawal in selected mouse systems.
+
+**Critical gap:** none of these demonstrates conversion of known pathogenic gluten-specific memory clonotypes into durable regulatory cells in human celiac disease. Hyporesponsiveness, exhaustion, selection of pre-existing Tr1 cells and true lineage/function conversion must be experimentally separated. The new note proposes a staged research program: baseline tetramer/TCR lineage mapping; tolerogenic induction; signal withdrawal and rest; antigen rechallenge under inflammatory conditions; functional suppression assays; epithelial/organoid protection; then HLA-appropriate in-vivo persistence studies.
+
+**Updated working priority:** test whether antigen-specific regulatory memory can be installed transiently and maintained endogenously, while retaining a parallel engineered-Tr1/eTreg comparator. Success requires persistent suppressive function and tissue protection, not marker expression alone. The literature database now has 77 records.
