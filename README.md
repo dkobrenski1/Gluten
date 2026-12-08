@@ -38,6 +38,7 @@ The long-term aspiration is a functional cure: people with celiac disease could 
 - [Decision log](docs/DECISIONS.md) — assumptions and open decisions.
 - [Data guide](data/README.md) — data organization and provenance.
 
+- [Human Tr1 reference and celiac Tfh-like comparison](research/human-tr1-reference-and-celiac-tfh-comparison.md) — defines a cautious multiomic comparison between human antigen-induced Tr1 cells and celiac mucosal Tfh-like CD4 states.
 - [Adaptive immunity and epithelial/IEL persistence](research/adaptive-immunity-and-epithelial-iel-persistence.md) — distinguishes gluten-dependent initiation, innate-like tissue injury, persistent immune remodeling, and rare refractory disease.
 
 ## Initial focus
