@@ -131,3 +131,43 @@ The 2026 HLA-E/HLA-B result should not be described as the first evidence that c
 The 2003/2008 HLA-A2 studies should not be read as showing that the entire expanded cytotoxic IEL compartment is gluten-specific. In the 2008 organ-culture experiments, many activated CD8+CD25+ cells were localized in the lamina propria/subepithelial region; epithelial infiltration and apoptosis-associated changes were measured separately. The work supports a mucosal class-I-restricted gliadin-specific CD8 response and a possible epithelial target interaction, but it does not establish that these peptide-specific cells are identical to the broader natural-memory/cytotoxic IEL populations characterized in later studies. The 2026 spatial paper likewise does not assign antigen specificity to the observed IEL TCRs.
 
 **H62 — gluten-specific class-I-restricted CD8 cells are a subset, not a synonym for all cytotoxic IELs.** A subset of mucosal CD8 T cells may recognize gliadin-derived peptides through class-I HLA, while other cytotoxic IEL populations may be activated by cytokine/stress signals or recognize different antigens. *Evidence:* moderate for the existence of the gliadin-specific subset; low for its frequency and relationship to the broader IEL repertoire. *Test:* paired single-cell TCR sequencing, peptide-HLA multimer screening, spatial localization, and functional reconstruction of clonotypes from the same tissue samples.
+
+
+## Reconciliation of competing IEL antigen-specificity models
+
+A broader comparison of primary studies changes the interpretation from “IELs are gluten-specific” versus “IELs are nonspecific” to a mixed, layered model.
+
+### Evidence that some class-I-restricted CD8 cells recognize gliadin
+
+- Gianfrani et al. (2003; LIT-0070) identified an HLA-A2-restricted A-gliadin epitope with CD8 IFN-gamma and cytotoxic responses.
+- Mazzarella et al. (2008; LIT-0071) showed ex-vivo peptide/HLA-A2-dependent CD8 activation and epithelial apoptosis-associated readouts in a subset of treated celiac samples.
+- Picascia et al. (2017; LIT-0072) identified additional gliadin peptides recognized by CD8 cells in HLA-A*01:01- and HLA-B*08:01-positive celiac patients. This broadens the HLA-I response beyond A2, but the readout was peripheral-blood peptide-specific IFN-gamma, not direct identification of enterocyte-contacting IEL clones.
+
+### Evidence that many disease-associated IELs may be mobilized as bystanders
+
+- Risnes et al. (2021; LIT-0073) studied 20 challenged patients and sequenced >2,500 single-cell TCRs from blood/gut in five. Challenge-associated CD8 alpha-beta and gamma-delta populations expanded and shared clonotypes between blood and gut, but the expanded/shared clonotypes did not show discernible TCR motif similarities. The authors proposed gluten-specific CD4 cells drive expansion of diverse IEL clonotypes that may not themselves be gluten-specific.
+- Kornberg et al. (2023; LIT-0074) identified natural-memory NKR+ IELs that persist during treated disease and can rapidly acquire cytotoxic natural-effector phenotypes after gluten ingestion, in parallel with gluten-specific CD4 activation. Natural-effector and natural-memory populations shared TCR repertoires. This supports state reprogramming of resident populations; it does not identify the cognate antigen for every clone.
+
+### Integrated interpretation
+
+The data are compatible with **heterogeneity**: a subset of mucosal/class-I-restricted CD8 cells can recognize gliadin, while a larger or overlapping natural-memory IEL compartment can be mobilized and reprogrammed by the inflammatory environment generated after gluten-specific CD4 activation. Direct TCR recognition, cytokine/NK-receptor licensing, and inflammation-driven differentiation are not mutually exclusive. TCR specificity may select, maintain, or position some IEL populations while NK receptors and cytokines lower the threshold for cytotoxic execution.
+
+The 2026 Johnson et al. study adds spatial evidence of TCR-HLA-E/HLA-B proximity in active villi, but it does not identify the peptides or establish that all interacting TCRs are gluten-specific. It should be interpreted against the 2021 and 2023 repertoire/state-transition studies, not in isolation.
+
+## Revised testable hypotheses
+
+- **H63 — IEL antigen specificity is heterogeneous.** A subset of celiac mucosal CD8 cells recognizes gliadin-derived class-I peptides, while many natural-memory/cytotoxic IEL clones are mobilized by inflammation and may recognize other self, microbial, or epithelial antigens. *Evidence:* moderate for existence of a gliadin-reactive subset; moderate for bystander mobilization; low for proportions and overlap. *Test:* paired single-cell TCR sequencing, peptide-HLA multimers, spatial mapping, and clone reconstruction in the same patient samples.
+- **H64 — gluten-specific CD4 activation is an upstream mobilizer of diverse IEL clones.** Blocking gluten-specific CD4 activation should reduce challenge-induced mobilization/reprogramming of multiple IEL clonotypes even when those clonotypes do not recognize gluten directly. *Evidence:* moderate observational human challenge data; causal intervention test absent.
+- **H65 — TCR recognition and NK-receptor/cytokine licensing have separable roles.** TCR signals may contribute to selection or local recognition, while IL-15 and activating NK receptors lower the threshold for cytotoxic execution. *Evidence:* moderate mechanistic convergence; specific contribution of epithelial HLA-E/B TCR contacts unresolved.
+
+## Updated experimental priority
+
+The highest-value experiment is not simply to sequence more IEL TCRs. It is to connect **identity → antigen → function → tissue location** in the same cells:
+
+1. Obtain paired active-disease and treated-tissue samples with matched blood where available.
+2. Perform single-cell RNA/CITE-seq plus paired alpha-beta/gamma-delta TCR sequencing, retaining cell-state and spatial metadata.
+3. Screen reconstructed TCRs against HLA-I peptide libraries spanning gliadin/gliadin fragments, microbial candidates, and epithelial self-peptides; include HLA-A, -B, and HLA-E where technically valid.
+4. Confirm candidate peptide-HLA binding and TCR signaling using Nur77/calcium/cytokine readouts, with HLA-blocking controls.
+5. Test cytotoxicity against autologous epithelial organoids and determine whether it requires cognate peptide-TCR recognition, IL-15/NK-receptor licensing, or both.
+
+The key readout is the fraction of cytotoxic tissue-damaging IEL clones whose killing is cognate-antigen dependent versus cytokine/NK-receptor enabled. Until that is measured, broad IEL suppression and clone-specific antigen tolerance remain distinct therapeutic concepts.
