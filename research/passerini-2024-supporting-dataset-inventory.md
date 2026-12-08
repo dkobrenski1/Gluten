@@ -80,3 +80,20 @@ The deposit may support descriptive reanalysis of published endpoints. It is unl
 
 ---
 **Evidence classification:** Dataset availability and file inventory verified from repository metadata. Raw values not yet accessed. No reanalysis performed.
+
+
+## API route investigation (2026-12-08)
+
+The repository's current API documentation identifies the platform as Digital Commons Data and records an API migration effective 1 October 2024: requests should use `https://api.data.mendeley.com`, not the legacy `api.mendeley.com`. The current API uses OpenID Connect/OAuth 2.0 authentication. Documented public-dataset routes include:
+
+- `GET /datasets/{id}?version=1` — dataset metadata;
+- `GET /datasets/{id}/files?version=1` — file inventory;
+- `GET /datasets/{id}/files/{file_id}?version=1` — file metadata;
+- `GET /datasets/{id}/files/{file_uuid}/file_downloaded?version=1` — redirect to a file download;
+- `GET /datasets/{id}/zip?version=1` and `/zip/file_downloaded?version=1` — ZIP metadata and download redirect.
+
+The same documentation identifies an open OAI-PMH endpoint at `https://data.mendeley.com/oai` that does not require authorization, intended for harvesting public repository records. OAI-PMH is a metadata-harvesting route; do not assume it exposes raw file bytes. The current API's dataset/file endpoints are documented with OAuth2 authorization, so metadata harvesting and raw-file retrieval may require different access paths.
+
+The API documentation is now verified, but live endpoint execution did not succeed through the available retrieval interface. No file UUIDs, download URLs, or raw file contents have been obtained. The next concrete attempt should be an OAI-PMH Identify/ListRecords request for the repository record, followed by checking whether the harvested metadata exposes stable file links. If not, an authorized API client or direct institutional repository support may be needed. Do not request or use an OAuth token from the user unless a secure, supported authentication workflow is available.
+
+Sources: https://ordr.hsr.it/api/docs/ ; https://data.mendeley.com/oai ; https://dev.mendeley.com/methods.
