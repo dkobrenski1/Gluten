@@ -344,3 +344,15 @@ Added LIT-0088 and research/tev53408-anti-il15-phase2a-results.md. The November 
 The Passerini et al. 2024 public supporting-data deposit has now been verified at the file-inventory level: 18 figure-linked CSVs and one RTF raw-data description are available under a CC BY 4.0 deposit. No raw values have yet been downloaded or analyzed. The next data step is to obtain and read the RTF dictionary before interpreting the figure files.
 
 The literature database now contains 80 populated records (highest ID LIT-0088).
+
+## Clinical translation update — ICDS 2026 trial readouts
+
+Added LIT-0089–0091 and research/clinical-trial-landscape-icds-2026.md. Three additional results sharpen the distinction between tissue protection and immune tolerance:
+
+- Ritlecitinib (JAK3/TEC inhibitor): in a 21-day 10 g/day gluten challenge, the abstract reports less Vh:Cd decline and no rise in IEL counts relative to placebo, but no significant patient-reported symptom difference.
+- FB102 (anti-CD122): sponsor-reported Phase 2 primary endpoint success in 126 adults during an eight-week gluten challenge (Vh:Cd, p=0.0176), with IEL, VCIEL and symptom measures directionally supportive. Detailed results are pending. CD122 is shared by IL-2 and IL-15 receptor signaling; the sponsor Treg-sparing claim needs independent validation.
+- ZED1227 (TG2 inhibitor): the 397-participant Phase 2b trial in symptomatic patients on a GFD missed its combined histology-plus-symptom primary endpoint. The 50 mg once-daily arm had a histologic signal, but symptom differences versus placebo were not significant.
+
+Together with TEV-53408, these data suggest several ways to interrupt the pathway from gluten recognition to mucosal injury. They do not show that gluten-specific memory has been tolerized or that protection persists after treatment ends. A recurring design lesson is that histologic benefit and patient-reported benefit can diverge, especially across challenge trials versus symptomatic GFD cohorts.
+
+The literature database now contains 83 populated records (highest ID LIT-0091).
