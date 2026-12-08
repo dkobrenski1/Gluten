@@ -263,3 +263,12 @@ A deeper read of Jones et al. 2026 clarifies that the study identifies CDR3 moti
 
 Added H80 to the hypothesis set and expanded the computational plan to analyze paired TCR/epitope recognition separately from cell-state scoring, using donor-aware statistics. The study also identifies classical FOXP3-associated Treg-like and EOMES/GZMK/GZMA cytotoxic CD4 populations across epitope groups; neither RNA-defined cluster alone proves durable suppressive function.
 
+
+
+## Latest mechanistic refinement — Tr1 cytotoxic suppression and state heterogeneity
+
+A closer read of Cepika et al. 2026 adds a major design constraint: bona fide human Tr1 cells can express IFN-gamma, perforin and granzymes, and their suppression can include killing myeloid antigen-presenting cells. The study confirmed granzyme B protein and cytotoxic-granule release in its antigen-induced Tr1 system. Cytotoxicity therefore cannot be treated as a blanket exclusion criterion. For celiac therapy, the critical distinction is target: APC-directed killing may reduce pathogenic antigen presentation, whereas epithelial injury would be harmful. The project now separates regulatory scoring, cytotoxic programs and target-resolved functional outcomes.
+
+The in-vitro Tr1 population also contained a resting-like Tr1-A and a more activated Tr1-B state; the latter showed higher LAG3, CTLA4, DUSP4/DUSP5 and JUNB. RNA-velocity suggested a resting-to-activated direction but did not prove lineage conversion. Bulk ATAC-seq identified 881 significantly accessible peaks in Tr1 cells versus controls, with AP-1, MAF, IRF and T-box motif enrichment and prominent IRF4/BHLHE40 footprints. Chromatin accessibility is supportive, not proof of durable identity.
+
+Created `research/cepika-human-tr1-mechanistic-refinements.md` and updated the Tr1 scoring plan and public dataset inventory. Exact Table S5/S12 gene lists remain unextracted; no classifier or celiac-data reanalysis is claimed.
