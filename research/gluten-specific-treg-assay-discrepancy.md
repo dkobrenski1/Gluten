@@ -67,3 +67,22 @@ In a matched post-challenge sample, run the OX40 activation-induced assay and DQ
 
 - Cook L et al. 2017. *Circulating gluten-specific FOXP3+CD39+ regulatory T cells have impaired suppressive function in patients with celiac disease.* J Allergy Clin Immunol. DOI: [10.1016/j.jaci.2017.02.015](https://doi.org/10.1016/j.jaci.2017.02.015). PMID: 28283419.
 - Jones CM et al. 2026. *Gliadin-specific CD4+ T cells exhibit functional diversity independent of TCR usage or epitope specificity.* Science Advances. DOI: [10.1126/sciadv.aei3175](https://doi.org/10.1126/sciadv.aei3175). PMID: 42826196. PMCID: PMC13632718.
+
+
+## Important refinement after checking the primary methods and follow-up study
+
+The discrepancy should not be explained by saying that CD39 is simply a nonspecific activation marker and that Cook's population was probably misclassified. That would overstate the evidence in the opposite direction.
+
+Cook et al. (2017) used a 44-hour activation-induced OX40 assay. In their assay, CD25+OX40+CD39+ cells were highly enriched for CD25-high/CD127-low/FOXP3+ Tregs; their follow-up paper reports >80% enrichment and that >85% of the DQ2.5-glia-α1/α2-specific CD25+OX40+CD39+ cells originated from the peripheral FOXP3+ Treg pool. The 2017 paper also reported FOXP3 TSDR demethylation comparable to conventional peripheral Tregs, although the TSDR comparison involved only three celiac samples. Therefore, the Cook finding has meaningful lineage-supporting evidence and should not be dismissed as CD39-only gating.
+
+At the same time, Jones et al. (2026) found ENTPD1/CD39 transcript among genes elevated in one conventional TH1-like cluster, described as including negative regulators. This demonstrates that ENTPD1 expression in a single-cell transcriptome is not by itself sufficient to label a cell as a Treg. It does **not** establish that the Jones effector cells satisfy Cook's CD25+OX40+CD39+ surface gate, nor does it invalidate the Cook assay's validation data.
+
+A 2020 follow-up by Cook et al. independently examined gluten-specific CD39+ regulatory cells from three celiac patients and found an oligoclonal TCR repertoire with public clonotypes. The authors again reported that the OX40/CD25/CD39 gate was >80% enriched for classical FOXP3+ Tregs and that >85% of gluten-specific gated cells originated from peripheral FOXP3+ Tregs. This strengthens the case that a real antigen-specific FOXP3+ regulatory population is being captured, while the small cohort and β-chain-only repertoire analysis limit generalization.
+
+**Revised interpretation:** The ~80% versus ~2% estimates remain unresolved, but the most defensible explanation is a combination of non-equivalent assay-defined populations, denominators, and measurement layers (activation-induced surface phenotype versus direct pMHC binding plus transcriptomic clustering). We do not yet know whether these assays sample the same cells with different sensitivity, whether some Cook-defined cells fall outside the Jones classical Treg cluster, or whether donor/cohort differences contribute. A matched-sample paired assay remains the decisive test.
+
+This correction supersedes any implication that CD39's presence in an effector-cell transcriptomic cluster alone explains the discrepancy.
+
+### Additional source
+
+- Cook L et al. 2020. *Circulating gluten-specific, but not CMV-specific, CD39+ regulatory T cells have an oligoclonal TCR repertoire.* Clinical & Translational Immunology 9:e1096. DOI: [10.1002/cti2.1096](https://doi.org/10.1002/cti2.1096). PMID: 31956412. PMCID: PMC6955237.
