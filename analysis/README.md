@@ -65,3 +65,12 @@ The planned comparison should:
 - Do not infer Tfh-to-Tr1 lineage conversion from cross-sectional transcriptomes.
 - Do not pool unrelated studies as if they were matched donors.
 - No patient gluten exposure or self-experimentation is part of this research workflow.
+
+
+## Signature interpretation and dataset caveats
+
+The Cepika signature is defined by 68 commonly up-regulated and 13 commonly down-regulated genes shared between single-cell and prior bulk RNA-seq comparisons (Table S12). The authors expand the negative list with eight canonical lineage-exclusion markers (FOXP3, IKZF2, RORC, IL23R, CCR6, BCL6, CXCR5, GATA3). Keep the positive signature, core down-regulated genes and added lineage-exclusion genes as separate score components. Exact gene membership and overlap must be extracted from the official supplement before implementing the published classifier.
+
+GSE261033's 28 samples combine in-vitro differentiation time points from two donors, two healthy-donor blood samples, and one patient sampled nine months after T-allo10 infusion plus allo-HSCT. The patient observation cannot isolate Tr1 persistence from transplantation, disease and treatment context. The authors explicitly annotate a candidate cluster Cytotoxic/Tr1 because it may mix Tr1 with cytotoxic/Th1 cells. Treat it as a candidate phenotype, not definitive ground truth.
+
+Functional perturbation supports modular rather than single-switch Tr1 biology: IRF4 KO reduced Tr1 frequency/phenotype and suppression (with reduced overall expansion); BATF KO reduced granzyme B without significantly reducing Tr1 differentiation; MAF KO reduced IL-10 but did not significantly change measured suppression; transient MAF CRISPRa increased IL-10 and Tr1 yield. This motivates separate regulatory, lineage-exclusion, activation/inflammation and cytotoxic modules in the celiac analysis.
