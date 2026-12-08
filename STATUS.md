@@ -331,3 +331,8 @@ The CSV contains 79 unique populated literature records, with identifiers LIT-00
 Added `research/human-tr1-signature-and-functional-modules.md` with the published 68-up/13-down Tr1 signature architecture, eight additional lineage-exclusion genes, the precise limitations of the GSE261033 in-vivo sample, and the distinct CRISPR phenotypes of IRF4, BATF and MAF. The in-vivo sample is one patient at nine months after both T-allo10 infusion and allo-HSCT; it cannot isolate persistence attributable to the infused cells. The authors themselves label the candidate cluster Cytotoxic/Tr1 because it may mix Tr1 with cytotoxic/Th1 cells.
 
 The planned celiac scoring framework now separates positive Tr1, core negative signature, added lineage exclusion, activation/inflammation and cytotoxicity. The exact Table S12 gene membership remains pending official supplement extraction; no classifier has yet been implemented.
+
+
+## Latest data-discovery update — Passerini et al. supporting dataset
+
+Identified a public supporting-data deposit indexed by the NLM Dataset Catalog for Passerini et al. 2024 (LIT-0086), dataset URI `nhzr85fts6` at https://ordr.hsr.it/datasets/nhzr85fts6. The catalog describes clinical and immunological data used in the paper and a `raw_data_description` file mapping raw values to figures/tables. Added it to the external dataset inventory as a high-priority human data target. File inventory, schema and raw data have not yet been retrieved or analyzed.
