@@ -30,6 +30,7 @@ The long-term aspiration is a functional cure: people with celiac disease could 
 - [eTreg manufacturability and genomic safety](research/etreg-manufacturability-and-genomic-safety.md) — examines TCR editing, genomic hazards, manufacturing choices, and proposed product-quality attributes.
 - [Temporary intervention and infectious tolerance](research/temporary-intervention-and-infectious-tolerance.md) — evaluates whether transient antigen-specific interventions could recruit endogenous regulatory networks and sustain tolerance.
 - [Regulatory control of gluten-specific memory](research/regulatory-control-of-gluten-specific-memory.md) — evaluates direct human evidence for Tr1/Treg suppression, persistent memory-cell quiescence, IL-15-conditioned resistance, and recent single-cell findings.
+- [Reprogramming gluten-specific T cells](research/reprogramming-gluten-specific-t-cells.md) — distinguishes anergy, exhaustion and Tr1 conversion; evaluates human celiac IL-10 hyporesponsiveness and pMHCII nanoparticle reprogramming in other autoimmune models.
 - [Project plan](docs/PROJECT_PLAN.md) — proposed phases and deliverables.
 - [Project goals](docs/PROJECT_GOALS.md) — scope and definition of success.
 - [Research strategy](docs/RESEARCH_STRATEGY.md) — scientific questions and evidence workflow.
