@@ -212,3 +212,17 @@ Recommended reference hierarchy now:
 5. Jones et al. 2026 — target celiac dataset, analyzed only after the signature and scoring rules are locked.
 
 The GSE333876 sample metadata identify five donor-matched Tr1, DN, Teff and parental CD4 groups, plus a separate longitudinal post-treatment cohort and healthy controls. The primary in-vitro contrast should therefore be paired by donor wherever the sample metadata support it. Do not treat the 33 ATAC libraries as 33 independent people.
+
+## Official Table S12 extraction completed (2026-12-08)
+
+The official supplement archive is now in the repository root: `sciadv.aec6358_data_s1_and_s2.zip`. I extracted `aec6358_data_s1.xlsx`, worksheet **Table S12**, and stored the exact gene membership/directions in `research/cepika-2026-table-s12-locked-signature.csv`. The accompanying extraction note is `research/cepika-2026-table-s12-extraction.md`.
+
+Verified source counts:
+- 68 core Tr1-upregulated genes.
+- 13 core Tr1-downregulated genes.
+- 8 added lineage-exclusion genes.
+- 21 unique genes in the expanded negative set; no overlap between the 13 and the 8.
+
+The Table S12 derivation is a cross-platform intersection: scMultiome Tr1-versus-other gene lists are intersected with the published bulk Tr1-versus-all RNA-seq comparison. This is the source-defined core signature. Keep its three components separate. The positive set includes `IFNG`, `IL21`, `CSF2`, `GZMA` and `CST7`; cytotoxic/interferon activity is therefore not a blanket exclusion. Score those programs separately and do not infer suppression from RNA expression.
+
+This update supersedes the earlier statements in this document that exact Table S12 rows had not been extracted. It does not mean the GEO contrasts have been independently reproduced, and it does not complete Table S5 extraction or Jones-data scoring. Table S5 (single-cell DEG object) and Table S12 (cross-platform core signature) must remain distinct.
