@@ -69,3 +69,14 @@ Do not call a cell Tr1 or Breg based only on a few markers. The public celiac da
 - GSE277276: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE277276
 - GSE261033: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE261033 (human Tr1 scMultiome reference)
 - GSE333877: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE333877 (umbrella/superseries; not an independent cohort)
+
+
+## Additional antigen-resolved gluten-specific CD4 dataset
+
+- **Jones et al. 2026, Zenodo DOI 10.5281/zenodo.20721145:** processed single-cell gene-expression and paired TCR data plus analysis code for 3,317 gluten-dextramer-positive CD4 cells from four HLA-DQ2.5+ celiac donors. Four immunodominant epitopes, donor hashtag identity and paired TCR alpha-beta are available. This is the highest-priority dataset for scoring the human Tr1 signature in cells with confirmed gluten peptide-HLA specificity.
+- **Raw reads:** NCBI SRA BioProject PRJNA1484625.
+- **Paper:** https://pmc.ncbi.nlm.nih.gov/articles/PMC13632718/
+- **Caveats:** four donors only; one donor contributed most cells; peripheral blood six days after challenge; DQ2.5 only; no functional suppression assay. Donor, not cell, is the biological replicate.
+- **Analysis distinction:** this study found little canonical Tfh signature in circulating gluten-specific cells. This does not refute tissue Tfh-like cells in GSE252545; the cohorts sample different compartments.
+
+See [antigen-resolved gluten-specific CD4 states](../research/antigen-resolved-gluten-specific-cd4-states.md) for the full synthesis and proposed comparison with GSE261033.
