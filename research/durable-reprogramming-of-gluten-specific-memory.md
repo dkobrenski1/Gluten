@@ -221,3 +221,14 @@ A durable tolerance strategy likely needs to control the first circuit and demon
 
 The experimental sequence should now include spatially informed co-cultures: gluten-specific CD4 cells, cognate B cells/APCs, epithelial organoids, myeloid cells and fibroblast/stromal components, with IELs introduced as a separate effector module. This is more informative than a CD4-only suppression assay.
 
+
+
+## 18. Antigen-resolved CD4 heterogeneity and the Tr1 comparison (LIT-0085)
+
+Jones et al. 2026 directly profiled 3,317 dextramer-sorted gluten-specific CD4 cells from four HLA-DQ2.5-positive celiac donors six days after wheat challenge. Most cells showed activated effector-memory Th1-like features, with smaller classical FOXP3+ Treg-like and EOMES/GZMK/GZMA cytotoxic populations. Epitope specificity and TCR clonotype did not rigidly determine transcriptional state; donor identity explained much of the variation. Canonical Tfh markers were largely absent from these circulating cells in this cohort.
+
+This does not contradict Tfh-like cells in intestinal tissue: the studies sampled different compartments and cell populations. Nor should the ~2% classical Treg-like cluster be equated with Tr1 cells or compared naively with earlier activation-assay estimates of up to 80% FOXP3+CD39+ cells. The definitions, gating, timing and denominators differ, and neither marker set alone proves suppressive function.
+
+**Updated priority:** score the published human Tr1 signature (Cepika et al. 2026; LIT-0078) directly in the processed Jones antigen-resolved single-cell dataset. Use matched activated Th1-like, classical Treg and cytotoxic comparators; donor-aware statistics; and sensitivity analyses removing generic activation/interferon/cytotoxic modules. This is the most direct available computational bridge between actual gluten specificity and a human Tr1 molecular reference.
+
+**Hypotheses H77–H79:** donor/tissue context contributes substantially to antigen-specific cell state; a Tr1-like minority may be detectable within confirmed gluten-specific CD4 cells; and circulating gluten-specific Th1-like cells may be compartmentally distinct from tissue Tfh-like cells. These remain hypotheses until analysis and functional validation.
