@@ -52,4 +52,5 @@ The project is in its foundation and research-scoping phase. See [STATUS.md](STA
 
 This repository is for research and educational purposes only. It does not provide diagnosis or treatment recommendations. Do not change a prescribed gluten-free diet or medical treatment based on material in this repository. Any proposed intervention requires appropriate preclinical, clinical, regulatory, and expert evaluation.
 
+- [Enterocyte antigen presentation and cytotoxic IEL feedback](research/enterocyte-antigen-presentation-and-iel-feedback.md) — evaluates new human-tissue evidence for HLA-E/HLA-B interactions with IEL TCRs, epithelial HLA-II presentation to gluten-specific CD4 cells, and a proposed IFN-gamma feedback circuit.
 - [IL-15 blockade clinical translation](research/il15-blockade-clinical-translation.md) — reviews phase 2a/2b anti-IL-15 trials, the negative PRV-015 primary endpoint, cytokine redundancy, tissue target-engagement hypotheses, and the next-generation TEV-53408 trial.
