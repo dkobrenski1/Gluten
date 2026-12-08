@@ -2,7 +2,7 @@
 
 **Last updated:** 2026-12-07  
 **Overall status:** Active research foundation  
-**Current milestone:** Determine whether antigen-specific regulatory cells can remain stable and suppress gluten-reactive effectors in an inflammatory celiac intestinal environment.
+**Current milestone:** Establish a reproducible cross-study comparison of human Tr1 identity and celiac Tfh-like CD4 states, then prioritize functional tests of antigen-specific reprogramming.
 
 ## Mission
 
@@ -192,3 +192,12 @@ Added LIT-0081–0084 and extended the durable-reprogramming note. Mayassi et al
 Created `data/EXTERNAL_DATASETS.md` to turn the literature findings into a reproducible analysis plan. Four public GEO series are prioritized: GSE252762 (Kornberg et al.; IEL single-cell/TCR/CITE-seq), GSE252545 (FitzPatrick et al.; single-cell and spatial atlas), GSE277276 (Richards et al.; large stromal/epithelial single-cell dataset), and GSE315138 (new 2026 active-versus-control scRNA-seq series, provisionally catalogued pending publication/metadata verification).
 
 The first computational goal is not to train a predictive model. It is to reproduce published cell-state findings, harmonize donor-level cell annotations across studies, and test whether candidate Tfh-like/regulatory CD4, B-cell, IEL, epithelial and fibroblast signatures replicate independently. The plan explicitly guards against cell-level pseudoreplication and against claiming antigen specificity, suppressive function or causal cell conversion from scRNA-seq alone.
+
+
+## New research update — human Tr1 reference dataset and analysis design
+
+Cepika et al. (2026; LIT-0078) now provides a directly usable human Tr1 multiomic reference, including transcriptomic and chromatin-accessibility data, TCR profiling and CRISPR functional-genomics evidence. IRF4, BATF and MAF contribute to human Tr1 differentiation, phenotype and function. The study also explicitly warns that Tr1 signatures overlap activated TH1, Tfh, Tph and other CD4 states; predicted Tr1-like tissue clusters require functional validation.
+
+Added `research/human-tr1-reference-and-celiac-tfh-comparison.md` and expanded the public-data roadmap. The direct GEO reference is GSE261033; GSE333877 is the umbrella/superseries and must not be counted as an independent cohort. The comparison will test whether a subset of celiac Tfh-like CD4 cells shares a multi-gene Tr1 program, using matched activated-CD4 comparators, donor-level statistics, chromatin evidence where available, and spatial context from the celiac atlas.
+
+**Interpretation boundary:** signature overlap can prioritize a candidate state, but cannot prove gluten specificity, lineage conversion, suppressive function, or durable tolerance. No reanalysis of raw data is claimed yet.
