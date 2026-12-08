@@ -8,6 +8,8 @@ Cepika et al. (2026; LIT-0078) provide a human Tr1 reference built from antigen-
 
 The study reports Tr1-associated expression/accessibility involving genes including **IL10, CTLA4, LAG3, PDCD1, CXCR6, MAF, IRF4, RBPJ, ZEB2, TOX2 and BHLHE40**, alongside cytotoxic/effector-associated features such as granzymes and CCL5. This is not a simple anti-inflammatory marker set. Tr1 identity is a coordinated, context-dependent program with both regulatory and effector-like components.
 
+**Important sample-design caveat:** GEO lists 28 samples in GSE261033, but these are not 28 independent human donors. The single-cell multiome subset includes paired gene-expression/ATAC libraries from two healthy donors and one patient sampled nine months after T-allo10 infusion and allo-HSCT, plus in-vitro differentiation time points (days 0, 3, 6 and 9) largely represented by technical/biological replicate libraries. The broader paper includes additional donor-derived assays and functional-genomics experiments, but the celiac cross-study comparison must treat the multiome reference as a small, specialized reference—not a population-scale atlas.
+
 The authors explicitly note that Tr1 signatures overlap TH1, Tfh, Tph and other activated CD4 states, and that predicted tissue Tr1 clusters require careful annotation and functional validation. This caveat is central to the celiac comparison: a high score is a candidate Tr1-like transcriptional state, not proof of suppression.
 
 ## Relevant public reference data
