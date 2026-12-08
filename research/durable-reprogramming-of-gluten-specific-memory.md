@@ -1,0 +1,141 @@
+# Durable reprogramming of gluten-specific memory into regulatory cells
+
+**Research question:** Can antigen-experienced gluten-specific CD4+ memory cells be redirected into a stable, antigen-specific regulatory state that continues to suppress disease-relevant responses after the tolerizing intervention is withdrawn?
+
+**Bottom line:** This is biologically plausible, but not demonstrated in celiac disease. Human celiac tissue contains gliadin-specific Tr1 cells and IL-10-associated regulatory activity. Human Tr1 cell products can persist after transfer in an unrelated transplant setting. Antigen-specific pMHCII nanomedicines can reprogram autoreactive CD4 cells into Tr1-like regulatory cells in selected mouse autoimmune models, with persistence reported after treatment withdrawal. The missing bridge is direct lineage-resolved conversion of human gluten-specific memory clones into durable, functional Tr1 cells.
+
+## 1. Evidence ladder
+
+### Direct human celiac evidence
+
+- **Gianfrani et al. 2006 (LIT-0019):** DQ2-restricted gliadin-specific Tr1 clones were isolated from intestinal mucosa of treated celiac patients. They were anergic, produced IL-10 and IFN-gamma with little/no IL-2 or IL-4, and suppressed pathogenic gliadin-reactive Th0 clones in vitro. This establishes that a gluten-specific regulatory phenotype exists in human celiac tissue. It does not establish conversion from a known pathogenic memory clone, frequency sufficient for protection, or durable in-vivo function.
+- **Passerini et al. 2024 (LIT-0075):** Human cohorts spanning potential, active and treated celiac disease showed gliadin-specific IL-10 responses, increased IFN-gamma from intestinal gliadin-reactive T-cell lines after IL-10/TGF-beta pathway blockade, DC-10 enrichment in potential-CD mucosa, and accumulation of Tr1 cells in treated mucosa. This supports an endogenous regulatory network. It is not a prospective causal demonstration that DC-10 prevent progression, nor does it show that pathogenic memory clones convert into Tr1.
+- **Salvati et al. 2005 (already in the literature set):** IL-10 exposure induced long-lasting hyporesponsiveness in mucosal gliadin-specific T-cell lines ex vivo. This is compatible with anergy or altered responsiveness; without lineage-resolved tracking and functional suppression after withdrawal, it is not proof of Tr1 conversion.
+
+### Human translational evidence outside celiac disease
+
+- **Chen et al. 2021 (LIT-0076):** Human alloantigen-specific Tr1-enriched products generated using tolerogenic DC-10 had antigen-specific suppressive activity involving IL-10, CTLA-4 and PD-1/PD-L1. Transferred Tr1 clonotypes remained detectable in recipients for up to one year. This shows human Tr1 manufacturing and persistence are feasible. It is not proof that celiac-specific memory cells can be reprogrammed in situ, and peripheral detection does not establish intestinal protection.
+
+### Preclinical reprogramming evidence
+
+- **Solé and Santamaria 2021 (LIT-0077):** Reviews pMHCII nanoparticle work in which antigen-experienced autoreactive CD4 cells are redirected toward Tr1-like states in non-celiac autoimmune models. Some induced regulatory populations persist for months after treatment withdrawal and can recruit broader regulatory networks. These are compelling proof-of-principle models, not human celiac evidence. The review itself emphasizes uncertainty about whether Tr1-like cells are one stable lineage or multiple states sharing suppressive properties.
+
+## 2. Tr1 versus FOXP3-positive Treg: which is the more plausible target?
+
+Do not choose one lineage in advance. The celiac-specific human evidence currently gives Tr1 a strong rationale: gliadin-specific Tr1 clones have been isolated from gut tissue, and IL-10-associated regulation is detectable in potential and treated disease. A Tr1-like response may be particularly relevant for antigen-experienced helper cells that already have a memory/TFH/Th1 history.
+
+FOXP3-positive Tregs remain a parallel strategy. Their development and stability can be assessed through FOXP3 expression, suppressive function, and epigenetic state including FOXP3 TSDR demethylation. But transient FOXP3 expression or TSDR status alone does not prove durable suppressive function. Conversely, Tr1 identity should not be assigned from IL-10, CD49b or LAG-3 alone.
+
+**Working design choice:** use Tr1 as the lead reprogramming hypothesis, retain FOXP3+ Treg as a comparator, and allow mixed regulatory states to emerge from unbiased single-cell profiling. Define success functionally.
+
+## 3. What constitutes durable reprogramming?
+
+Four states must be distinguished:
+
+1. **Anergy/hyporesponsiveness:** the cell responds less to stimulation. It may recover when inflammatory context or costimulation changes.
+2. **Exhaustion/dysfunction:** reduced effector output associated with chronic stimulation and inhibitory programs; not necessarily regulatory or suppressive.
+3. **Regulatory conversion:** the same antigen-specific clone acquires reproducible suppressive function, not merely lower IFN-gamma.
+4. **Durable regulatory memory:** after the inducing antigen/APC/cytokine conditions are removed, the clone retains antigen-triggered suppression through rest, expansion and repeated challenge.
+
+A convincing result requires lineage tracking. A population-level increase in Tr1 markers could reflect selective expansion of rare pre-existing Tr1 cells rather than conversion of pathogenic memory cells.
+
+## 4. Mechanistic modules to test
+
+- **Antigen recognition:** cognate peptide-HLA-II recognition must remain sufficiently specific. DQ2.5, DQ2.2 and DQ8 cannot be assumed interchangeable.
+- **Tolerogenic APC context:** DC-10-like IL-10-producing APCs and pMHCII platforms are candidates. The critical question is whether they reprogram already antigen-experienced gluten-specific memory, not just naïve precursors.
+- **Transcriptional program:** IL-27/IL-10 signaling through STAT1/STAT3, with c-Maf, AHR, Egr-2, Blimp-1 and BATF/IRF1 as candidate regulators. These factors are context-dependent; none is a stand-alone Tr1 identity marker.
+- **Suppressive mechanisms:** IL-10 is important but may not be sufficient. CTLA-4 and PD-1/PD-L1 contributed to human alloantigen-specific Tr1 suppression. Test IL-10, CTLA-4 and PD-1 pathways separately and in combination.
+- **Inflammatory resistance:** IL-15-conditioned celiac responder cells can resist Treg suppression. Reprogrammed cells must be tested against responders in the inflammatory state relevant to celiac tissue, not only under permissive culture conditions.
+- **Persistence:** survival and function after withdrawal are separate endpoints. Circulating persistence does not prove gut homing, tissue access, or local protection.
+
+## 5. Proposed preclinical sequence
+
+This is a research design, not a clinical protocol.
+
+### Stage A — establish the starting cells and identity
+
+- Obtain ethically sourced, HLA-typed human samples with appropriate consent and oversight.
+- Isolate gluten-specific CD4 cells using validated peptide-HLA-II multimers/tetramers for multiple epitopes and HLA backgrounds.
+- Separate antigen-experienced memory subsets and characterize baseline state with paired single-cell RNA/TCR sequencing, surface proteins, cytokines and chromatin accessibility.
+- Track individual TCR clonotypes so later regulatory cells can be distinguished from pre-existing regulatory contaminants.
+
+### Stage B — test conversion rather than selection
+
+Compare tolerogenic pMHCII/APC conditions with matched inflammatory or non-tolerogenic controls. Include IL-10/DC-10-like and IL-27-associated conditions as mechanistic arms, not assumed optimal recipes.
+
+Track the same clonotypes before, during and after induction. Measure:
+- IL-10, IFN-gamma, IL-2, IL-4, IL-17 and IL-21 output;
+- FOXP3, CD49b, LAG-3, CTLA-4, PD-1 and relevant transcriptional programs;
+- proliferation, survival and antigen-specific anergy;
+- suppressive function against fresh autologous gluten-reactive responder cells.
+
+A conversion claim requires evidence that initially inflammatory/memory clonotypes themselves acquire regulatory function.
+
+### Stage C — withdrawal and rechallenge
+
+Remove the tolerizing APC/cytokine/particle signal, allow a defined rest period, then repeat antigen-specific stimulation under both resting and inflammatory conditions.
+
+Primary readouts:
+- retained suppressive potency;
+- stable clonotype identity and regulatory program;
+- absence of rebound into pathogenic IFN-gamma/IL-21-dominant effector function;
+- preserved responses to unrelated control antigens.
+
+This stage is the decisive test. A marker-positive population measured only at the end of induction is not enough.
+
+### Stage D — test tissue protection and mechanism
+
+Use human intestinal organoid/epithelial co-culture systems with appropriate antigen-presenting and effector-cell components. Ask whether reprogrammed cells reduce epithelial injury and downstream cytotoxic IEL activation, not merely cytokine secretion in a peripheral assay.
+
+Use pathway-blocking experiments to determine whether suppression depends on IL-10, CTLA-4, PD-1/PD-L1, TGF-beta or other mechanisms. Distinguish direct suppression of gluten-specific CD4 responders from downstream effects on epithelial/IEL circuits.
+
+### Stage E — in-vivo translation
+
+Only after reproducible human-cell conversion and tissue protection should a suitable HLA-restricted model be used to test biodistribution, lymphoid versus intestinal localization, persistence after withdrawal, and preservation of unrelated immune defense. Existing DQ2 transgenic models do not cover all human HLA/epitope diversity.
+
+## 6. HLA and epitope coverage
+
+The lead human celiac Tr1 evidence is DQ2-restricted. A therapy based on one DQ2.5 epitope cannot be presumed to cover DQ2.2 or DQ8. Nor does one regulatory specificity automatically suppress every epitope-specific effector. Porret et al. 2025 provides a useful DQ2.5 mouse-model example of bystander suppression across two epitopes, but this needs broader epitope panels and independent replication.
+
+Create a coverage matrix with rows for HLA genotype and columns for validated gluten peptide-HLA targets, starting memory clonotypes, induced regulatory clonotypes, and functional suppression of each responder population.
+
+## 7. Infectious tolerance: promising but not yet a celiac fact
+
+The pMHCII nanoparticle literature describes induced Tr1-like cells recruiting broader regulatory networks, sometimes called infectious tolerance. Porret et al. shows antigen-triggered eTregs can suppress responses to a second DQ2.5 epitope in a mouse model. These observations support local bystander suppression, but do not prove self-propagating infectious tolerance in human celiac disease.
+
+The key experiment is serial transfer or sequential co-culture: can the first antigen-specific regulatory population induce secondary regulatory cells with new specificities, and do those secondary cells retain suppression after the original inducing population is removed? This should be distinguished from simple cytokine-mediated bystander suppression.
+
+## 8. Falsifiable hypotheses added
+
+- **H66 — celiac regulatory substrate:** human celiac mucosa contains gluten-specific IL-10-associated regulatory cells and tolerogenic APCs that could be expanded or reinforced. Confidence: moderate; human observational and ex-vivo support, but causality and protective sufficiency are unresolved.
+- **H67 — memory conversion is possible but unproven:** antigen-experienced gluten-specific CD4 memory clones can be converted into stable Tr1-like suppressors by antigen-specific tolerogenic presentation. Confidence: low for celiac; supported by adjacent autoimmune mouse models, not direct celiac conversion evidence.
+- **H68 — regulatory persistence can outlast induction:** a transient tolerogenic signal may establish a regulatory state that persists after withdrawal. Confidence: moderate in selected mouse models and adjacent human Tr1 cell-transfer settings; low for endogenous gluten-specific memory conversion.
+- **H69 — inflammatory context sets the functional ceiling:** IL-15-conditioned responder resistance may prevent apparently successful Tr1/Treg induction from protecting celiac tissue. Confidence: moderate, based on human celiac responder-cell studies; direct tests with reprogrammed gluten-specific memory cells are missing.
+
+## 9. Go/no-go criteria
+
+Do not advance a candidate merely because IL-10 or CD49b/LAG-3 increases.
+
+**Go** only if the same initially pathogenic gluten-specific clonotypes:
+1. acquire reproducible suppressive function;
+2. retain that function after withdrawal and restimulation;
+3. suppress multiple relevant responder clones without broad nonspecific immunosuppression;
+4. remain functional under celiac-relevant inflammatory conditions;
+5. reduce epithelial injury in a human tissue model;
+6. preserve unrelated immune responses.
+
+**No-go or redesign** if apparent benefit is explained by selective expansion of pre-existing regulatory cells, transient anergy, loss of all T-cell responsiveness, or suppression that collapses under IL-15-conditioned inflammation.
+
+## 10. Current conclusion and next research frontier
+
+The most attractive near-term hypothesis is not necessarily deletion of pathogenic memory. It is **antigen-specific regulatory memory**: preserve the ability to recognize gluten but change what that recognition does.
+
+The decisive missing experiment is lineage-resolved conversion of human gluten-specific memory CD4 clones into stable Tr1-like suppressors, followed by withdrawal, inflammatory rechallenge and intestinal tissue-protection testing. Until that is shown, durable celiac tolerance through Tr1 reprogramming remains a plausible research direction, not an established therapeutic capability.
+
+### Primary sources and key reviews
+
+- Gianfrani et al. 2006, human gliadin-specific mucosal Tr1 clones: https://pubmed.ncbi.nlm.nih.gov/16951383/
+- Passerini et al. 2024, human IL-10 regulatory networks in celiac disease: https://pmc.ncbi.nlm.nih.gov/articles/PMC10905269/
+- Chen et al. 2021, human alloantigen-specific Tr1 function and persistence: https://pmc.ncbi.nlm.nih.gov/articles/PMC9451143/
+- Solé & Santamaria 2021, pMHCII-mediated Tr1 reprogramming review: https://pubmed.ncbi.nlm.nih.gov/34335585/
+- Porret et al. 2025, engineered gluten-specific Tregs and bystander suppression: https://pubmed.ncbi.nlm.nih.gov/40106579/
