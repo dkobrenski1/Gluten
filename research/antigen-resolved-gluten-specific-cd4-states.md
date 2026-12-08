@@ -73,3 +73,30 @@ Use the processed data and code from the Jones study (Zenodo DOI 10.5281/zenodo.
 - Raw reads: https://www.ncbi.nlm.nih.gov/sra/?term=PRJNA1484625
 - Cepika et al. 2026 human Tr1 multiome: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE261033
 - FitzPatrick et al. 2025 celiac spatial atlas: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE252545
+
+## Further refinement — antigen recognition motifs and cell-state plasticity
+
+A closer reading of the full 2026 paper adds an important second axis to the analysis. Jones et al. identify CDR3 sequence motifs associated with recognition of each of the four DQ2.5-restricted epitopes and cross-reactivity. These motifs are informative about **what a T cell recognizes**. However, the authors found that TCR-defined clusters mapped across multiple gene-expression clusters and did not preferentially associate with a particular transcriptional state. In this cohort, antigen-recognition specificity and effector/regulatory state were therefore partly separable.
+
+This strengthens the rationale for a two-axis model:
+- **Recognition axis:** paired TCRαβ sequence, validated peptide-HLA binding, epitope specificity and cross-reactivity.
+- **State/function axis:** Th1-like, classical Treg-like, cytotoxic or candidate Tr1-like program, plus direct functional phenotype.
+
+Do not infer a cell's regulatory potential from its TCR motif, or infer antigen specificity from its transcriptional cluster. For therapeutic engineering, this suggests that antigen targeting and regulatory programming are distinct design problems: a defined TCR may provide specificity, but does not by itself ensure a stable regulatory phenotype.
+
+The study also confirms that the classical FOXP3-associated Treg-like cluster (cluster 6) was found across donors and multiple epitope specificities, while the small cytotoxic cluster (cluster 7) was enriched for EOMES, GZMK, GZMA, CCL4 and NKG7. The Treg-like cluster had FOXP3, IL2RA, IKZF2, TIGIT and low IL7R. Neither cluster was functionally validated as a durable regulatory lineage by the single-cell data alone. The 6.9% Treg-like fraction in one donor and its lower IFN-gamma/milder symptom pattern remains exploratory and underpowered.
+
+### Additional hypothesis
+
+**H80 — Antigen recognition and regulatory state are separable engineering axes.** In gluten-specific CD4 cells, TCR sequence motifs predict peptide-HLA recognition/cross-reactivity more strongly than they predict transcriptional state. A tolerance platform may therefore need to combine a validated antigen-recognition module with an independently controlled and stabilized regulatory program. Confidence: moderate for the observed four-donor blood dataset; broader generality and therapeutic implications remain unproven.
+
+### Updated computational requirements
+
+When the Zenodo data become available:
+1. Reproduce epitope/TCR motif assignments and author cell-state clusters separately.
+2. Quantify the association between TCR motif/epitope and transcriptional state using donor-aware models.
+3. Avoid cell-level significance tests that treat thousands of cells as independent.
+4. Check whether any candidate Tr1-like score is associated with specific TCR motifs after accounting for donor and activation state.
+5. Preserve cross-reactive α1a/ω1 cells as a distinct antigen-recognition category rather than forcing each cell into one epitope label.
+6. Treat the single rare α2/ω2 cross-reactive clone as an observation, not a stable frequency estimate.
+
