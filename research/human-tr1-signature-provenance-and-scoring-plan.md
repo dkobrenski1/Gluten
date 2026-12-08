@@ -149,3 +149,11 @@ The in-vitro Tr1 population also separated into resting-like Tr1-A and more acti
 Orthogonal chromatin evidence is available: 881 significantly accessible peaks in Tr1 versus control populations, with AP-1, MAF, IRF and T-box motif enrichment and prominent IRF4/BHLHE40 footprints. Use chromatin concordance as supporting evidence, not proof of stable lineage or function.
 
 Functional validation priorities now explicitly separate (a) suppression of gluten-reactive CD4 cells, (b) APC-directed cytotoxicity, and (c) epithelial injury. A Tr1-like product should not be considered therapeutically suitable without demonstrating the desired target/outcome profile.
+
+## Functional regulator modules — do not collapse into one master-regulator score
+
+Human CRISPR perturbation data from Cepika et al. 2026 indicate distinct roles: IRF4 knockout reduced Tr1 frequency, LAG3/CTLA-4 and responder-T-cell suppression (with reduced overall culture expansion); BATF knockout reduced granzyme B but did not significantly reduce Tr1 differentiation; MAF knockout reduced IL-10 but did not significantly alter Tr1 frequency or the suppression assay used. Transient MAF CRISPRa increased IL-10 and Tr1 yield in vitro. These findings come from an alloantigen/DC-10 culture model, not gluten-specific celiac cells.
+
+BHLHE40 illustrates why expression is not necessity: despite enrichment in Tr1 profiles, earlier human experiments found BHLHE40 can repress IL-10 and increase IFN-gamma, and is dispensable for in-vitro Tr1 differentiation. Overexpression could induce CD49b/LAG3 while promoting IFN-gamma. Therefore keep separate candidate modules for IRF4-associated differentiation/fitness and checkpoint phenotype, BATF-associated cytotoxic/activation features, MAF/IL-10 output, and BHLHE40-associated cytokine balance. Do not treat TF mRNA abundance as a direct measure of TF activity, necessity or durable function.
+
+See human-tr1-functional-regulator-division-of-labor.md.
