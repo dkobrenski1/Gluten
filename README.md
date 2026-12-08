@@ -56,3 +56,5 @@ This repository is for research and educational purposes only. It does not provi
 - [IL-15 blockade clinical translation](research/il15-blockade-clinical-translation.md) — reviews phase 2a/2b anti-IL-15 trials, the negative PRV-015 primary endpoint, cytokine redundancy, tissue target-engagement hypotheses, and the next-generation TEV-53408 trial.
 
 - [Durable reprogramming of gluten-specific memory](research/durable-reprogramming-of-gluten-specific-memory.md) — distinguishes celiac-specific human regulatory evidence from adjacent Tr1 reprogramming models and defines lineage-tracking, withdrawal, rechallenge, and tissue-protection experiments.
+
+- [Durable reprogramming of gluten-specific memory](research/durable-reprogramming-of-gluten-specific-memory.md) — includes Tfh-to-Tr1 conversion, candidate Tr1–Breg networks, and the distinction between antigen-specific tolerance and persistent tissue remodeling.
