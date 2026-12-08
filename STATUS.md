@@ -201,3 +201,14 @@ Cepika et al. (2026; LIT-0078) now provides a directly usable human Tr1 multiomi
 Added `research/human-tr1-reference-and-celiac-tfh-comparison.md` and expanded the public-data roadmap. The direct GEO reference is GSE261033; GSE333877 is the umbrella/superseries and must not be counted as an independent cohort. The comparison will test whether a subset of celiac Tfh-like CD4 cells shares a multi-gene Tr1 program, using matched activated-CD4 comparators, donor-level statistics, chromatin evidence where available, and spatial context from the celiac atlas.
 
 **Interpretation boundary:** signature overlap can prioritize a candidate state, but cannot prove gluten specificity, lineage conversion, suppressive function, or durable tolerance. No reanalysis of raw data is claimed yet.
+
+
+## New research update — antigen-resolved gluten-specific CD4 states
+
+Added LIT-0085 (Jones et al. 2026, Science Advances), a particularly valuable human study: 3,317 gluten-dextramer-positive CD4 cells from four DQ2.5+ celiac donors, with paired TCR alpha-beta, epitope identity and single-cell gene expression. The study found predominantly activated Th1-like cells, a small classical FOXP3+ Treg-like cluster (~2%), and a cytotoxic CD4 subset. Cell state was not rigidly determined by epitope specificity or TCR clonotype; donor identity explained substantial variation. Canonical Tfh markers were largely absent from circulating gluten-specific cells in this cohort.
+
+Created research/antigen-resolved-gluten-specific-cd4-states.md and added the processed-data Zenodo DOI and raw SRA BioProject PRJNA1484625 to the dataset inventory. This creates a direct computational experiment: score the Cepika human Tr1 multiomic signature in confirmed gluten-specific cells, with donor-aware statistics and matched activated Th1, classical Treg and cytotoxic comparators.
+
+**Important distinction:** the lack of circulating Tfh signature does not negate Tfh-like cells in intestinal spatial data; these are different compartments. The ~2% FOXP3+ Treg-like population is not automatically functional or Tr1, and cannot be compared directly with prior activation-assay percentages without harmonized definitions. No reanalysis has yet been run.
+
+Literature database now contains 85 records. Next milestone: obtain the processed Zenodo dataset and inspect its data structure, then build a reproducible analysis notebook/script.
