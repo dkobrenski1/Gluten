@@ -381,3 +381,10 @@ Added a celiac-specific safety refinement to `research/human-tr1-signature-and-f
 ## Latest data-access update — Passerini API route mapped (2026-12-08)
 
 Expanded `research/passerini-2024-supporting-dataset-inventory.md` with the repository's current Digital Commons Data API routes. The API documentation records a migration to `api.data.mendeley.com` on 1 October 2024 and OpenID Connect/OAuth 2.0 authentication; it also provides an open OAI-PMH metadata-harvesting endpoint at `https://data.mendeley.com/oai`. The OAI route is a metadata path, not confirmed raw-file access. Live endpoint execution did not succeed in the available retrieval environment, so no file UUIDs, raw download URLs or data contents are claimed. The next attempt is to inspect the OAI-PMH record and determine whether it exposes stable file links; otherwise an authenticated API workflow or repository support may be required.
+
+
+## Latest research update — Cepika Tr1 GEO accession audit (2026-12-08)
+
+Resolved the Tr1 reference data hierarchy at accession level. The paper explicitly cites GSE261033 (scMultiome, 28 assay samples), while the broader umbrella is GSE333877 and groups GSE333496 bulk RNA-seq (11 samples), GSE333876 bulk ATAC-seq (33 samples), and GSE261033 scMultiome. The umbrella is associated with BioProject PRJNA1473142; its assay subprojects include PRJNA1471185, PRJNA1473148 and PRJNA1084855. NCBI reports ~8.466 GB of GEO supplementary files across the umbrella. These are assay-sample counts, not biological donor counts. This clarifies that the paper-cited GSE261033 is not the entire dataset.
+
+The article text verifies the 68-up/13-down core signature and names eight added lineage-exclusion genes, but the exact Table S12 rows remain unextracted. The official supplementary PDF and Data S1/S2 ZIP are linked from PMC but browser retrieval currently encounters an access challenge. No gene list has been reconstructed and no GEO data have been downloaded or reanalyzed. The next practical target is processed bulk RNA/ATAC data, not raw sequencing reads.
