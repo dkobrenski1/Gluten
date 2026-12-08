@@ -24,7 +24,7 @@ Find and evaluate scientifically credible approaches that could ultimately resto
 
 - Created the GitHub project repository and research framework.
 - Established literature curation protocol and topic taxonomy.
-- Built the initial literature set and structured evidence extraction; it now contains 37 seed records.
+- Built the initial literature set and structured evidence extraction; it now contains 56 seed records.
 - Drafted syntheses on T-cell memory, tolerogenic APCs, HLA/epitope coverage, and regulatory-cell restoration.
 - Compared TAK-101 and KAN-101, including the non-significant KAN-101 phase 2a primary histology result.
 - Added evidence on persistent gluten-specific CD4 memory, antigen-specific Tregs, IL-15-mediated responder resistance, tissue-resident cytotoxic populations, Tr1 cells, epithelial IEL injury/survival, and IL-21 inflammatory amplification.
