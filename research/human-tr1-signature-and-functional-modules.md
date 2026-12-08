@@ -75,3 +75,42 @@ The expanded downregulated panel includes FOXP3 and IKZF2 as conventional Treg e
 **Practical consequence:** before scoring Jones et al. gluten-specific CD4 cells, obtain the exact Table S12 membership and directionality from the supplementary data, reproduce the authors' signature construction as closely as possible, and report separate positive Tr1, negative lineage-exclusion, activation/IFNG, cytotoxicity and Tfh/Tph modules. Perform donor-level summaries (n=4), not cell-level inferential statistics. Treat any resulting state as a candidate transcriptional phenotype requiring functional confirmation.
 
 Source: Cepika et al., Sci Adv 2026;12(28):eaec6358, especially the Tr1 signature definition and peripheral-blood/tumor validation sections: https://pmc.ncbi.nlm.nih.gov/articles/PMC13353415/
+
+
+## Functional interpretation: Tr1 cytotoxicity is target-dependent, not synonymous with tissue damage
+
+The 2026 Cepika study explicitly describes human Tr1 suppression as involving IL-10, CTLA-4 and PD-1/PD-L1, and also notes that Tr1 cells can suppress effector T cells by killing myeloid antigen-presenting cells required for their activation. Its antigen-induced Tr1 cells express granzymes and can degranulate. Thus, granzyme expression can be part of a regulatory mechanism when the target is an antigen-presenting cell.
+
+This matters for celiac disease because a gluten-specific Tr1 cell might theoretically reduce pathogenic recall by acting on a cognate or nearby antigen-presenting cell, even if it expresses cytotoxic machinery. That would be mechanistically distinct from cytotoxic IEL-mediated epithelial injury. The cell type, target, antigen dependence, anatomical location and downstream tissue effect all need to be identified.
+
+The following distinctions should be preserved in future analysis:
+
+| Cell / mechanism | Potential target | Functional consequence to test |
+|---|---|---|
+| Tr1 regulatory cytotoxicity | Myeloid APC presenting cognate antigen | Reduced APC availability or costimulation; reduced activation of pathogenic gluten-specific CD4 cells |
+| Tr1 cytokine/checkpoint suppression | Effector T cells and APCs | Reduced proliferation, cytokine output or antigen presentation |
+| Cytotoxic IEL activity | Intestinal epithelial cells | Epithelial apoptosis/injury and villous damage |
+| Cytotoxic/Th1-like CD4 state | Variable; may include APCs or tissue targets | Must be established experimentally; transcriptomic labels alone are insufficient |
+
+**Celiac-specific evidence gap:** the Cepika data are alloantigen-specific, and the described APC-killing mechanism is not demonstrated for gluten-specific Tr1 cells in celiac mucosa. The hypothesis that gluten-specific Tr1 cells delete or disable gliadin-presenting APCs is plausible but currently unproven.
+
+### Experiments that would distinguish regulatory APC killing from epithelial injury
+
+1. Compare killing of HLA-DQ2.5/8+ myeloid APCs presenting cognate gliadin peptides versus irrelevant peptide, with antigen-free and HLA-blocked controls.
+2. Measure APC viability, HLA-DQ/peptide presentation, CD80/CD86, IL-10 and subsequent activation of fresh gluten-specific responder T cells.
+3. Separately measure epithelial-cell injury in organoid/epithelial co-cultures, with and without IELs, and distinguish granzyme-mediated killing from cytokine-mediated effects.
+4. Perturb granzyme/perforin pathways in Tr1 cells while independently measuring suppression through IL-10 and CTLA-4/PD-1 pathways. This can determine whether cytotoxicity is required for suppression or merely accompanies the phenotype.
+5. Test whether APC-targeted suppression persists after removal of IL-10/DC-10 conditioning and after inflammatory cytokine exposure.
+
+The aim is not to eliminate every cytotoxic feature from a candidate Tr1 product. It is to preserve regulatory functions while preventing unintended epithelial toxicity and maintaining antigen specificity.
+
+## Signature interpretation refinement
+
+Because bona fide human Tr1 cells can express GZMA, GZMB, GNLY and CCL5, these genes must not be used as blanket exclusion markers for Tr1 identity. Instead:
+- retain a positive Tr1 regulatory module (for example IL10, LAG3, CTLA4, FURIN, PDCD1, MAF, BHLHE40, CXCR6, subject to exact source-list verification);
+- score cytotoxic machinery separately;
+- score IFN/inflammatory activation separately;
+- score conventional lineage exclusion separately;
+- require orthogonal functional evidence before calling a population suppressive or epithelial-protective.
+
+Source: Cepika et al., Sci Adv 2026;12(28):eaec6358, particularly the introduction, Tr1 functional characterization, and signature discussion: https://pmc.ncbi.nlm.nih.gov/articles/PMC13353415/
