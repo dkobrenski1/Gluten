@@ -157,3 +157,8 @@ The repository page offers a Download All action and identifies the deposit as C
 - Dataset DOI: https://doi.org/10.17632/nhzr85fts6.1
 - Landing page / file inventory: https://ordr.hsr.it/datasets/nhzr85fts6/1
 - Article: https://pmc.ncbi.nlm.nih.gov/articles/PMC10905269/
+
+
+## Passerini et al. 2024 supporting dataset — file inventory verified
+
+The San Raffaele repository landing page and indexed record identify 18 figure-linked CSV files (Figures 1A–7B, with some panel gaps) plus `Raw data description.rtf`, under CC BY 4.0 (DOI 10.17632/nhzr85fts6.1). The RTF is essential for mapping raw values to figures/tables. The file inventory is documented in `research/passerini-2024-supporting-dataset-inventory.md`. The repository metadata is accessible, but the current retrieval environment did not expose downloadable file bytes; **no raw file has been downloaded or analyzed yet**. Do not claim a reanalysis. Next step is obtain the RTF first, then map units, sample identifiers, cohorts, pairing and missingness before reproducing any figure.
