@@ -11,9 +11,9 @@ This study provides a useful human celiac-disease comparison across three biolog
 ## Main findings
 
 - Gliadin-specific IFN-gamma-producing T cells were detected in patients with potential and active celiac disease, indicating that pathogenic antigen-specific responses can exist even when villous architecture is still normal.
-- Potential-celiac intestinal mucosa had a higher frequency of IL-10-producing DC-10 cells than active-celiac mucosa. The authors propose that these cells help restrain pathogenic responses and preserve mucosal architecture.
+- Potential-celiac intestinal mucosa had a higher frequency of IL-10-producing DC-10 cells than active-celiac mucosa (the direct mucosal comparison shown was small: potential-CD n=9 versus acute-CD n=8). In contrast, circulating DC-10 frequencies were comparable across potential-CD, acute-CD and healthy-control groups. The authors propose that the mucosal DC-10 enrichment may help restrain pathogenic responses and preserve mucosal architecture.
 - Blocking IL-10 and TGF-beta pathways increased IFN-gamma production by gliadin-stimulated intestinal T-cell lines from both potential- and active-celiac patients. This supports functional regulatory restraint in the tissue, but the combined blockade does not isolate the contribution of IL-10 alone.
-- Tr1 frequency was reported as broadly comparable among potential-celiac, active-celiac and non-celiac groups in one comparison. In gluten-free-diet patients, the proportion of Tr1 cells among memory CD4 cells was higher than in active disease.
+- Tr1 frequency was broadly comparable among potential-celiac, active-celiac and non-celiac groups in the untreated peripheral-blood comparison. In gluten-free-diet patients, the proportion of Tr1 cells among memory CD4 cells was higher than in active disease (the biopsy comparison involved relatively small subsets: GFD-CD n=5–9 versus acute-CD n=15–31).
 - Gluten-free-diet patients also showed reduced systemic inflammatory cytokines, while some altered intestinal immune populations persisted.
 
 ## The important tension: more Tr1 cells does not equal restored tolerance
