@@ -1,0 +1,117 @@
+# Enterocyte antigen presentation and the cytotoxic IEL feedback loop
+
+**Research question:** Are celiac intraepithelial cytotoxic T lymphocytes (IELs) activated only through cytokine/stress licensing, or can enterocytes also present antigen directly to them and sustain a local feed-forward circuit?
+
+## Executive synthesis
+
+Two recent primary studies make the epithelial layer look less like a passive target and more like an active participant in antigen presentation.
+
+1. Rahmani et al. (2024) showed that HLA-DQ2.5-expressing intestinal epithelial cells (IECs) can present gluten antigen and activate gluten-specific CD4+ T cells in organoid-monolayer co-cultures. Epithelial MHC class II was observed in active celiac biopsies and gluten-immunized DQ2.5 mice, and IFN-gamma increased epithelial MHC-II expression in the model.
+2. Johnson et al. (2026) reported that villous enterocytes in active celiac tissue express increased HLA-E and an IFN-gamma response, while intraepithelial alpha-beta and gamma-delta T cells show cytotoxic activation. Proximity-ligation assays detected TCR proximity to enterocyte HLA-E or HLA-B, and the authors propose direct class-I antigen recognition by IEL cytotoxic T cells.
+
+Together, these observations support a candidate circuit:
+
+- Gluten-specific CD4+ cells and local inflammation contribute to epithelial IFN-gamma exposure.
+- IFN-gamma changes epithelial antigen-presentation and chemokine programs.
+- Enterocytes may present peptides through HLA class II to gluten-specific CD4+ cells and through class I molecules (including HLA-E) to cytotoxic IELs.
+- Activated IELs produce IFN-gamma and cytotoxic mediators, potentially recruiting additional IELs and increasing epithelial susceptibility.
+
+This is a **working model**, not a demonstrated complete causal loop in patients. The new HLA-E/HLA-B study is especially interesting but small and does not prove that the interacting peptides are gluten-derived.
+
+## Study 1 — epithelial HLA class II can activate gluten-specific CD4+ T cells
+
+**Rahmani et al., Gastroenterology (2024)**  
+DOI: 10.1053/j.gastro.2024.07.008  
+PMID: 39128638
+
+### What was done
+
+The investigators examined epithelial MHC-II in active and treated celiac disease and used HLA-DQ2.5-expressing mouse-derived intestinal organoid monolayers in co-culture with CD4+ T cells. They tested gluten exposure, epithelial IFN-gamma stimulation, and gluten pre-digestion by elastase-producing *Pseudomonas aeruginosa*.
+
+### Main findings
+
+- Epithelial MHC-II was observed in active celiac disease and gluten-immunized DR3-DQ2.5 mice.
+- IFN-gamma increased MHC-II expression on the organoid monolayers.
+- Gluten exposure in co-culture increased CD4+ T-cell proliferation, activation markers, and IL-2, IFN-gamma, and IL-15 in supernatants.
+- Gluten pre-digested by elastase-producing *P. aeruginosa* enhanced CD4+ T-cell activation in this system.
+
+### Interpretation
+
+The epithelial layer may participate directly in gluten-specific CD4+ T-cell reactivation, rather than leaving all antigen presentation to professional antigen-presenting cells. IFN-gamma could therefore establish a positive feedback route: inflammation increases epithelial antigen-presentation capacity, which can further activate antigen-specific T cells.
+
+### Limits
+
+- Organoid co-culture and a transgenic mouse model are not equivalent to demonstrating the magnitude or necessity of this route in human disease.
+- The microbial elastase result is a mechanistic model finding; it does not establish that this organism or enzyme is a general driver in patients.
+- The work does not establish that epithelial antigen presentation is required for disease, nor that blocking it would be safe or effective.
+
+## Study 2 — cytotoxic IEL TCRs interact with enterocyte HLA-E and HLA-B
+
+**Johnson et al., PNAS (2026)**  
+DOI: 10.1073/pnas.2525433123  
+PMID: 41642982  
+PMCID: PMC12890992
+
+### What was done
+
+The group combined single-cell RNA sequencing, immunofluorescence, RNA in-situ hybridization, computational cell-interaction analysis, and proximity-ligation assays on celiac and control duodenal tissue.
+
+The single-cell discovery component included four active celiac biopsies and two controls. Additional archived biopsy sets were used for selected spatial/protein measurements.
+
+### Main findings
+
+- Villous enterocytes in celiac tissue showed an IFN-gamma response, including phospho-STAT1 and increased expression of chemokines such as CCL3, CCL4, CXCL10, and CXCL11.
+- Villous enterocytes expressed increased HLA-E; HLA-B was also present and in some analyses increased.
+- Both alpha-beta and gamma-delta intraepithelial T cells displayed activated cytotoxic features and were major local sources of IFN-gamma.
+- Proximity-ligation assays detected TCR interactions with enterocyte HLA-E or HLA-B in roughly one-third of CD3+ cells in the tested celiac samples, compared with fewer than 5% in controls.
+- TCR interactions with HLA-DR were rare. NKG2C-HLA-E interactions were also relatively uncommon, challenging the assumption that HLA-E acts mainly through NKG2C in this setting.
+- The authors propose that TCR recognition of peptide-HLA complexes on enterocytes may contribute to IEL activation and epithelial killing.
+
+### Why HLA-E matters
+
+HLA-E is a relatively non-polymorphic MHC class I molecule, best known for interactions with NK-cell receptors, but it can also present selected peptides to T cells. The authors discuss the possibility that certain gliadin-derived peptides stabilize HLA-E and could be presented to IEL TCRs.
+
+This raises a potential bridge between gluten exposure and cytotoxic epithelial injury: gluten-derived peptides might be involved not only in conventional HLA-DQ-restricted CD4+ activation but also in class-I-restricted recognition by epithelial cytotoxic T cells.
+
+### Critical limitations
+
+The authors explicitly state that their proximity-ligation assays do **not** establish that the molecular interactions are gliadin-peptide-dependent or that they cause TCR signaling. The single-cell discovery cohort was very small (four celiac donors and two controls), and the TCR antigen specificities were not identified. Proximity is not equivalent to functional antigen recognition or proof of killing.
+
+The hypothesis that enterocytes cross-present exogenous gluten peptides through HLA-B or HLA-E remains unresolved. This is a major mechanistic gap, not a settled result.
+
+## Integrated model: two epithelial antigen-presentation routes
+
+| Route | Candidate interaction | Potential consequence | Evidence status |
+|---|---|---|---|
+| Class II | Epithelial HLA-DQ2.5–gluten peptide to CD4+ TCR | Local gluten-specific CD4 activation | Human tissue observation plus organoid/mouse co-culture function |
+| Class I | Enterocyte HLA-B/HLA-E–peptide to cytotoxic IEL TCR | IEL activation and epithelial targeting | Human tissue receptor-ligand proximity; antigen identity and functional causality unproven |
+| Cytokine feedback | IEL IFN-gamma to enterocyte IFNGR/STAT1 | Chemokines, HLA expression, recruitment/activation loop | Human tissue association and organ-culture IFN-gamma response; full in-vivo causality unproven |
+
+## Implications for tolerance-oriented therapies
+
+1. **CD4-focused tolerance may not be the whole story.** Suppressing gluten-specific CD4 recall could reduce upstream help and inflammatory cytokines, but direct epithelial peptide presentation to cytotoxic IELs may provide an additional local activation route.
+2. **A tissue-protection endpoint should include IEL function.** A therapy should not be judged only by circulating gluten-specific CD4 biomarkers. Relevant tissue readouts include IEL TCR activation, IFN-gamma, granzyme/perforin, epithelial HLA-E/HLA-B, chemokines, and epithelial injury.
+3. **Epithelial antigen presentation becomes a candidate intervention node.** Modulating epithelial MHC-II or selected class-I interactions is conceptually attractive, but broad interference with epithelial antigen presentation could impair mucosal immune surveillance. No safe therapeutic window has been demonstrated.
+4. **IFN-gamma may be both an injury mediator and a circuit amplifier.** It can increase epithelial chemokine and HLA programs, potentially feeding back to recruit and activate T cells. This does not prove that systemic IFN-gamma blockade would be appropriate.
+5. **Do not collapse all IELs into one population.** Alpha-beta and gamma-delta cells, natural-memory IELs, and clonally expanded cytotoxic populations may have different antigen specificities and roles. RCD-II remains a distinct disease state and should not be used as a proxy for typical celiac disease.
+
+## Falsifiable hypotheses
+
+- **H58 — epithelial class-II presentation amplifies local gluten-specific CD4 recall.** In human celiac epithelial models, selective reduction of epithelial HLA-DQ2.5 presentation should reduce activation of cognate gluten-specific CD4 cells, independently of professional APC presentation. *Evidence:* moderate; human organoid co-culture plus active-tissue observations. *Gap:* necessity in intact human tissue and in vivo.
+- **H59 — a subset of cytotoxic IELs recognizes peptide-HLA complexes on enterocytes.** A subset of celiac IEL TCRs should respond functionally to defined enterocyte-presented peptide-HLA-B or peptide-HLA-E complexes. *Evidence:* preliminary human tissue proximity and TCR activation markers. *Gap:* identify the peptides, TCRs, HLA restrictions, and functional response.
+- **H60 — IEL-derived IFN-gamma creates a local recruitment/activation feedback loop.** Interrupting IFN-gamma signaling in epithelial cells should reduce epithelial chemokines and subsequent IEL recruitment/activation in an appropriate human tissue model. *Evidence:* moderate for the component links; not yet a complete causal demonstration.
+- **H61 — successful upstream tolerance may need to interrupt both helper-cell recall and downstream IEL licensing.** A gluten-specific regulatory intervention may reduce CD4-derived inflammatory help but leave some pre-activated or independently stimulated IEL cytotoxicity intact. *Evidence:* plausible integration of existing studies; direct test in celiac eTreg models is missing.
+
+## Highest-value next experiments / literature gaps
+
+1. Identify the peptide ligands presented by enterocyte HLA-E and HLA-B in celiac tissue, testing gluten-derived and non-gluten peptides separately.
+2. Pair single-cell TCR sequencing with functional reconstruction of IEL TCRs to establish antigen specificity and HLA restriction.
+3. Compare epithelial HLA-II and HLA-I presentation in organoid models with professional APCs present and absent.
+4. Test whether gluten-specific eTregs or Tr1 cells suppress the upstream CD4 response but fail to suppress cytotoxic IELs once epithelial IFN-gamma/HLA/chemokine programs are established.
+5. Compare active celiac, treated celiac with persistent IEL changes, and refractory disease to determine which parts of the circuit resolve and which persist.
+
+## Bottom line
+
+The most useful shift is from a linear model (gluten-specific CD4 cell → IL-15 → killer IEL → epithelial injury) to a **multi-cellular epithelial-immune feedback model**. The epithelial layer may present antigen to both helper and cytotoxic T-cell compartments and may amplify local recruitment through IFN-gamma-responsive chemokines. This is a strong new research direction, but the key HLA-E result remains an early human-tissue observation until peptide identity and functional TCR recognition are demonstrated.
+
+No treatment recommendation follows from these findings. The project continues to distinguish mechanistic hypotheses from demonstrated clinical efficacy.
