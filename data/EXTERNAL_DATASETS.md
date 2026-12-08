@@ -139,3 +139,21 @@ The NLM Dataset Catalog indexes a public supporting-data deposit for Passerini e
 - Dataset landing page: https://ordr.hsr.it/datasets/nhzr85fts6
 - Article: https://pmc.ncbi.nlm.nih.gov/articles/PMC10905269/
 
+## Passerini et al. 2024 supporting-data inventory retrieved
+
+The public San Raffaele Open Research Data Repository landing page exposes a complete figure-oriented file inventory under dataset DOI 10.17632/nhzr85fts6.1 (CC BY 4.0). It contains 18 CSV files plus one RTF data dictionary / raw-data description:
+
+- Figure 1A.csv, Figure 1B.csv, Figure 1C.csv, Figure 1D.csv
+- Figure 2A.csv, Figure 2B.csv, Figure 2C.csv
+- Figure 3A.csv, Figure 3C.csv, Figure 3E.csv
+- Figure 4B.csv, Figure 4C.csv
+- Figure 5A_5B.csv
+- Figure 6A.csv, Figure 6B.csv, Figure 6C.csv, Figure 6D.csv
+- Figure 7A.csv, Figure 7B.csv
+- Raw data description.rtf
+
+The repository page offers a Download All action and identifies the deposit as CC BY 4.0. The files are organized by manuscript figure rather than as one normalized patient-level table. The RTF data dictionary is essential: inspect it before interpreting columns, denominators, repeated measures, or group labels. The inventory is now verified, but the CSV contents and RTF have not yet been downloaded or analyzed. Next step is to retrieve the archive or individual files, inspect the data dictionary first, then build a figure-to-variable map and check whether participant-level linkage is possible. Do not describe this as a reanalysis until the data are actually processed.
+
+- Dataset DOI: https://doi.org/10.17632/nhzr85fts6.1
+- Landing page / file inventory: https://ordr.hsr.it/datasets/nhzr85fts6/1
+- Article: https://pmc.ncbi.nlm.nih.gov/articles/PMC10905269/
