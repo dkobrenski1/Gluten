@@ -120,3 +120,21 @@ The paper also shows why one cannot demand a fixed level of every canonical mark
 - Article text describing the ambiguous in-vivo cluster and signature: https://pmc.ncbi.nlm.nih.gov/articles/PMC13353415/
 - Related GEO umbrella record: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE333877
 
+## Refined use of the full Cepika GEO study (2026-12-07)
+
+The reference is not limited to the GSE261033 scMultiome subseries. Its umbrella GSE333877 contains:
+- GSE333496 bulk RNA-seq (11 samples), used as part of the cross-platform signature derivation;
+- GSE333876 bulk ATAC-seq (33 samples), including Tr1/non-Tr1/Teff comparisons from in-vitro T-allo10/T-allo products generated across five healthy donor pairs;
+- GSE261033 scMultiome (28 assay samples), including in-vivo samples and in-vitro differentiation time points.
+
+The five-donor bulk RNA/ATAC comparisons should be the first reference layer for donor-aware reproduction of the Tr1 program. The small in-vivo multiome samples should be treated as a separate external-context demonstration, not as the source of population-level reference distributions. The umbrella GSE333877 is not an independent cohort.
+
+Recommended order:
+1. Obtain exact official Table S5/Table S12 gene lists from the article's Data S1/S2 supplement.
+2. Reproduce the bulk RNA differential-expression direction and donor structure in GSE333496.
+3. Assess whether positive signature genes and relevant regulatory loci show coherent ATAC accessibility in GSE333876.
+4. Use GSE261033 to assess cell-level heterogeneity, RNA/ATAC concordance and candidate Tr1-like states.
+5. Lock scoring rules before evaluating the Jones antigen-resolved celiac dataset.
+
+ATAC accessibility is supportive regulatory-context evidence, not proof of gene expression, lineage stability or suppressive function. Donors—not cells, libraries or assay modalities—remain the biological units.
+
