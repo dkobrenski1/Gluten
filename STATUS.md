@@ -13,7 +13,7 @@ Find and evaluate scientifically credible approaches that could ultimately resto
 | Workstream | Status | Intended outcome |
 |---|---|---|
 | Project definition | Established | Clear mission, scope, and success criteria |
-| Literature foundation | In progress | 80 seed records; structured evidence extraction |
+| Literature foundation | In progress | 84 seed records; structured evidence extraction |
 | Disease-mechanism map | In progress | Connect antigen-specific memory, regulation, and tissue effector amplification |
 | Treatment landscape | Started | Evaluate tolerance platforms and clinical evidence without overstating results |
 | AI research assistant | Planned | Source-grounded search, extraction, and synthesis |
@@ -161,7 +161,7 @@ A key interpretive guardrail has been added: older HLA-A2 gliadin-specific CD8 s
 
 ## Antigen-specificity synthesis — heterogeneous IEL model
 
-Added LIT-0072–0074. Picascia et al. (2017) expands evidence for gliadin-reactive CD8 responses restricted by HLA-A1/B8. Risnes et al. (2021) provides counterevidence to assuming all challenge-expanded CD8/gamma-delta IEL clonotypes directly recognize gluten: in five paired TCR-sequenced subjects, expanded/shared clonotypes were diverse without discernible common motifs. Kornberg et al. (2023) describes persistent natural-memory NKR+ IELs that can rapidly acquire cytotoxic natural-effector phenotypes in parallel with gluten-specific CD4 activation. The integrated model is heterogeneous: some class-I-restricted CD8 cells can recognize gliadin, while many IELs may be mobilized/reprogrammed as inflammatory bystanders. Direct TCR recognition and cytokine/NK-receptor licensing may coexist. Added H63–H65 and a cell identity→antigen→function→location experimental priority. Literature database now has 80 records.
+Added LIT-0072–0074. Picascia et al. (2017) expands evidence for gliadin-reactive CD8 responses restricted by HLA-A1/B8. Risnes et al. (2021) provides counterevidence to assuming all challenge-expanded CD8/gamma-delta IEL clonotypes directly recognize gluten: in five paired TCR-sequenced subjects, expanded/shared clonotypes were diverse without discernible common motifs. Kornberg et al. (2023) describes persistent natural-memory NKR+ IELs that can rapidly acquire cytotoxic natural-effector phenotypes in parallel with gluten-specific CD4 activation. The integrated model is heterogeneous: some class-I-restricted CD8 cells can recognize gliadin, while many IELs may be mobilized/reprogrammed as inflammatory bystanders. Direct TCR recognition and cytokine/NK-receptor licensing may coexist. Added H63–H65 and a cell identity→antigen→function→location experimental priority. Literature database now has 84 records.
 
 
 ## Latest research update — durable regulatory memory and Tr1 reprogramming
@@ -178,3 +178,10 @@ Added LIT-0075–0077 and `research/durable-reprogramming-of-gluten-specific-mem
 Added LIT-0078–0080. Cepika et al. (2026) provides a human Tr1 multiomic/functional-genomics reference, identifying IRF4, BATF and MAF as important regulators while emphasizing overlap between Tr1 and other activated CD4 states. Clemente-Casares et al. (2016) demonstrates pMHCII-nanoparticle reprogramming of disease-primed autoreactive CD4 cells and recruitment of regulatory APC/B-cell networks in non-celiac autoimmune models. Umeshappa et al. (2019) adds a key durability caveat: in one liver-autoimmunity model, circulating cognate Tr1-like cells contracted substantially within 4–6 weeks after withdrawal, and intermittent retreatment restored them.
 
 The updated interpretation is that antigen-experienced-cell reprogramming is strongly supported preclinically, but durable persistence is model- and tissue-dependent. The proposed celiac experiments now require multiomic identity plus direct suppressive function, lineage tracking, withdrawal kinetics, tissue localization, and assessment of secondary regulatory networks. Literature database now has 80 records.
+
+
+## Latest research update — Tfh-to-Tr1 plasticity, B-cell regulatory networks, and tissue remodeling
+
+Added LIT-0081–0084 and extended the durable-reprogramming note. Mayassi et al. (2019) demonstrates durable remodeling of a defined BTNL3/BTNL8-reactive gamma-delta IEL compartment after gluten withdrawal. FitzPatrick et al. (2025) provides a large single-cell/spatial atlas showing persistent immune-epithelial changes in treated celiac disease and spatial Tfh-like CD4/B-cell lymphoid aggregates. Solé et al. (2023) provides preclinical evidence that antigen-experienced Tfh cells can convert into Tr1 cells through a PRDM1/BLIMP1-dependent program. Richards et al. (2025) identifies candidate myeloid–fibroblast–epithelial signaling circuits associated with epithelial reprogramming.
+
+**New synthesis:** the gluten-specific lymphoid circuit and the tissue effector/repair circuit should be treated as coupled but separable therapeutic compartments. A regulatory B-cell amplification loop is plausible from non-celiac pMHCII models but has not been demonstrated as a protective mechanism in human celiac disease. Likewise, persistent tissue remodeling does not automatically mean active disease or failed functional tolerance. The new endpoint hierarchy prioritizes protection from gluten-triggered epithelial injury with preserved unrelated immunity; normalization of every residual tissue signature is exploratory. Literature database now has 84 records.
