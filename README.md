@@ -28,6 +28,7 @@ The long-term aspiration is a functional cure: people with celiac disease could 
 - [Gut-homing and tissue-adapted Tregs](research/gut-homing-and-tissue-adapted-tregs.md) — evaluates intestinal trafficking, human gut Treg heterogeneity, and modular eTreg design.
 - [Antigen-presentation niches and Treg trafficking](research/antigen-presentation-niches-and-treg-trafficking.md) — maps the Peyer's patch/mesenteric lymph-node/intestinal circuit and separates lymphoid access, intestinal entry, and tissue retention.
 - [eTreg manufacturability and genomic safety](research/etreg-manufacturability-and-genomic-safety.md) — examines TCR editing, genomic hazards, manufacturing choices, and proposed product-quality attributes.
+- [Temporary intervention and infectious tolerance](research/temporary-intervention-and-infectious-tolerance.md) — evaluates whether transient antigen-specific interventions could recruit endogenous regulatory networks and sustain tolerance.
 - [Project plan](docs/PROJECT_PLAN.md) — proposed phases and deliverables.
 - [Project goals](docs/PROJECT_GOALS.md) — scope and definition of success.
 - [Research strategy](docs/RESEARCH_STRATEGY.md) — scientific questions and evidence workflow.
