@@ -212,3 +212,8 @@ Created research/antigen-resolved-gluten-specific-cd4-states.md and added the pr
 **Important distinction:** the lack of circulating Tfh signature does not negate Tfh-like cells in intestinal spatial data; these are different compartments. The ~2% FOXP3+ Treg-like population is not automatically functional or Tr1, and cannot be compared directly with prior activation-assay percentages without harmonized definitions. No reanalysis has yet been run.
 
 Literature database now contains 85 records. Next milestone: obtain the processed Zenodo dataset and inspect its data structure, then build a reproducible analysis notebook/script.
+
+
+## Computational infrastructure
+
+Added a metadata-first Zenodo inspection utility at analysis/inspect_zenodo_record.py, a minimal requirements file, and analysis/README.md. The utility lists deposited filenames, sizes and checksums before any download; downloads require an explicit flag and can be limited to selected exact file keys. This is intentionally a discovery step because the deposited file layout must be inspected before choosing a parser. The script has not been run against Zenodo in this environment, and no dataset has been downloaded or reanalyzed.
