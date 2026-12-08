@@ -122,3 +122,8 @@ Sources:
 
 The Jones et al. article confirms that processed single-cell GEX/TCR data and analysis code are deposited at Zenodo DOI 10.5281/zenodo.20721145, with raw reads at PRJNA1484625. The public article does not enumerate the Zenodo filenames in its data-availability statement. The record's file inventory has not yet been retrieved; inspect the Zenodo API/landing page or run the repository's metadata-first script before selecting a parser or downloading data. Do not assume a Seurat, AnnData, or 10x format until the files are listed.
 
+
+
+## Tr1 cytotoxicity refinement
+
+Cepika et al. 2026 report Tr1-associated granzyme B protein and cytotoxic granule release; Tr1 suppression can include killing myeloid APCs. Do not exclude Tr1 identity based on cytotoxic markers alone. In celiac translation, distinguish APC-directed suppressive killing from harmful epithelial injury. The in-vitro Tr1 population also included resting-like and activated subclusters; the activated state had higher LAG3, CTLA4, DUSP4/DUSP5 and JUNB. Bulk ATAC-seq found 881 significantly accessible peaks with AP-1, MAF, IRF and T-box motif enrichment. These are supportive reference features, not proof of durable identity or function. See `research/cepika-human-tr1-mechanistic-refinements.md`. Exact Table S5/S12 gene sets remain unextracted; no classifier or celiac reanalysis is claimed.
