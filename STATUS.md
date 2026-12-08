@@ -235,3 +235,8 @@ A closer reading of Cepika et al. 2026 distinguishes three analysis objects: (1)
 A second important refinement is that Tr1 cells are not simply non-cytotoxic. They can express IFNG and granzymes. In the paper's direct comparison, conventional TH1 cells were relatively enriched for GZMH, FCRL6, FGFBP2, NKG7 and PRF1, whereas Tr1 cells were relatively enriched for LAG3, LGMN, CTLA4, FURIN and MAF. IRF4, BATF, VDR and TOX2 also overlap with activated Treg-like states. The celiac analysis will therefore treat cytotoxicity and activation as graded modules, not binary exclusion rules.
 
 Updated `research/human-tr1-signature-provenance-and-scoring-plan.md` with these distinctions. The next step remains extraction of exact supplement tables and inspection of the Jones processed-data schema; no data have been downloaded or reanalyzed.
+
+
+## Additional reference-dataset caveat — GSE261033
+
+GEO's 28-sample count includes multiple assay modalities and in-vitro time points, not 28 independent donors. The key in-vivo peripheral-blood multiome reference is limited to two healthy donors and one patient nine months after T-allo10 infusion/allo-HSCT, with one healthy donor excluded as a flow-cytometry outlier. This is a mechanistic human Tr1 reference, not a population-scale atlas. The alloantigen/transplant context is not equivalent to gluten-specific memory or the celiac intestinal environment. These limits are now explicit in the Tr1 scoring specification.
