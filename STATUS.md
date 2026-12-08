@@ -13,7 +13,7 @@ Find and evaluate scientifically credible approaches that could ultimately resto
 | Workstream | Status | Intended outcome |
 |---|---|---|
 | Project definition | Established | Clear mission, scope, and success criteria |
-| Literature foundation | In progress | 37 seed records; structured evidence extraction |
+| Literature foundation | In progress | 41 seed records; structured evidence extraction |
 | Disease-mechanism map | In progress | Connect antigen-specific memory, regulation, and tissue effector amplification |
 | Treatment landscape | Started | Evaluate tolerance platforms and clinical evidence without overstating results |
 | AI research assistant | Planned | Source-grounded search, extraction, and synthesis |
@@ -38,6 +38,9 @@ Find and evaluate scientifically credible approaches that could ultimately resto
 - Added a synthesis distinguishing intestinal IL-15 target biology from systemic immune-defense trade-offs.
 - Added LIT-0037 (Yang et al. 2025, JCI Insight), identifying a TG2/LRP1 antigen-processing pathway in intestinal CD103+ dendritic cells and mouse migration to mesenteric lymph nodes, with supportive but limited human peripheral-blood findings.
 - Added a synthesis separating lymphoid-site antigen presentation, intestinal entry, and tissue retention as distinct eTreg design requirements.
+- Added LIT-0038–0040 covering clinical precision TCR replacement, first-in-human multiplex CRISPR T-cell experience, and CRISPR-associated chromosome loss.
+- Added LIT-0041, a 2025 review of Treg manufacturing, release testing and regulatory considerations.
+- Added a synthesis of eTreg manufacturability and genomic safety, including candidate critical quality attributes and staged preclinical evaluation.
 
 ## Current working model
 
@@ -83,6 +86,10 @@ Added LIT-0034 (Battaglia et al. 2013). It supports IL-21 effects on Treg develo
 ## Latest research update — antigen-presentation niches and Treg trafficking
 
 Added `research/antigen-presentation-niches-and-treg-trafficking.md`. The 2025 Yang et al. study maps a CD103+ DC TG2/LRP1 pathway in DQ2-transgenic mice, with antigen-loaded DC migration from lamina propria/Peyer's patches to mesenteric lymph nodes. Human peripheral-blood data support pathway relevance but do not prove this migration route in people. The design model now distinguishes lymphoid access, intestinal entry, and tissue retention; maximal tissue residency should not be assumed to be optimal.
+
+## Latest research update — eTreg manufacturability and genomic safety
+
+The celiac eTreg concept now has a more explicit product-development gap. Human cancer T-cell trials show that precision TCR replacement and multiplex CRISPR editing can be administered clinically, but translocations have been observed; a separate primary-cell study documents partial/whole chromosome loss and shows manufacturing conditions can reduce the problem. These are not estimates of risk for the Porret process: they justify product-specific genomic-integrity testing. The new synthesis proposes candidate quality attributes spanning identity, TSDR/FOXP3 stability, antigen specificity, potency, genomic integrity, cryopreservation and controllability. It is a research framework, not a regulatory specification.
 
 ## Next three priorities
 
