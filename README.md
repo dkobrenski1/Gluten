@@ -58,3 +58,5 @@ This repository is for research and educational purposes only. It does not provi
 - [Durable reprogramming of gluten-specific memory](research/durable-reprogramming-of-gluten-specific-memory.md) — distinguishes celiac-specific human regulatory evidence from adjacent Tr1 reprogramming models and defines lineage-tracking, withdrawal, rechallenge, and tissue-protection experiments.
 
 - [Durable reprogramming of gluten-specific memory](research/durable-reprogramming-of-gluten-specific-memory.md) — includes Tfh-to-Tr1 conversion, candidate Tr1–Breg networks, and the distinction between antigen-specific tolerance and persistent tissue remodeling.
+
+- [Public single-cell and spatial datasets](data/EXTERNAL_DATASETS.md) — GEO dataset inventory and a reproducible, donor-aware reanalysis roadmap for celiac immune and tissue-state hypotheses.
