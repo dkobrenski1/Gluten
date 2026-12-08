@@ -8,6 +8,18 @@ Compare the human Tr1 reference from Cepika et al. 2026 (GSE261033) with the ant
 
 The Jones dataset is especially useful because every analyzed CD4 cell was assigned gluten peptide-HLA dextramer specificity, paired TCRαβ and donor identity. The Tr1 reference provides an independent multiomic molecular signature. This comparison can identify candidate Tr1-like programs among confirmed gluten-reactive cells, but cannot prove suppressive function or lineage conversion.
 
+## Cepika human Tr1 reference: use the three assay layers in order
+
+The Tr1 reference is a GEO umbrella project, not one homogeneous cohort:
+- **GSE333496:** bulk RNA-seq, 11 assay samples; use this donor-paired in-vitro Tr1/control component to reproduce the expression contrasts and derive the source signature.
+- **GSE333876:** bulk ATAC-seq, 33 assay samples; use as an orthogonal regulatory layer. The associated BioProject describes T-allo10 and control T-allo populations from five healthy donor pairs.
+- **GSE261033:** scMultiome, 28 assay samples; use to examine cell-state heterogeneity and RNA/chromatin concordance, not as 28 independent donors.
+- **GSE333877:** umbrella/superseries only; do not count it as an additional cohort.
+
+Recommended order: (1) reproduce bulk RNA differential expression with donor-aware contrasts; (2) examine matched ATAC accessibility and motif evidence; (3) inspect single-cell heterogeneity; (4) lock the exact published gene sets; (5) score the Jones gluten-dextramer-positive cells. The Tr1 cells were induced in an alloantigen/DC-10 setting, so even a well-reproduced signature is a reference program, not proof that gluten-specific celiac cells can become suppressive Tr1 cells.
+
+The official Cepika supplement is linked from the article: PDF and Data S1/S2 ZIP. Exact Table S5/Table S12 gene lists have not yet been extracted; keep classifier implementation blocked until those lists, directions and overlaps are verified.
+
 ## Step 1: inspect the Zenodo deposit
 
 From the repository root:
