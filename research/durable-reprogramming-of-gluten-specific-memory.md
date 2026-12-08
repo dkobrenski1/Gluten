@@ -167,3 +167,57 @@ This changes the durability framing: do not assume one transient treatment will 
 - **H72 — persistence after withdrawal is context-dependent.** Some pMHCII models report prolonged persistence, while a liver-autoimmunity model showed substantial contraction within 4–6 weeks. Confidence: high that persistence varies by model; celiac-specific kinetics unknown.
 
 **Revised experimental priority:** measure not only whether a regulatory phenotype is induced, but whether its clone-specific suppressive function persists after withdrawal, whether regulatory cells occupy the right lymphoid and intestinal niches, and whether a secondary regulatory network remains when the original induced cells contract.
+
+
+## 14. The gluten-specific CD4 compartment may offer a Tfh-to-Tr1 conversion route
+
+A particularly relevant mechanistic bridge is Solé et al. 2023 (LIT-0083). In pMHCII nanoparticle-treated mouse models, antigen-specific Tfh and Tr1 populations shared nearly identical TCR clonotype compositions. Adoptive-transfer and conditional gene-deletion experiments supported a Tfh-to-Tr1 transition, with PRDM1/BLIMP1 required for the conversion. This matters because human celiac gluten-specific CD4 cells frequently show Tfh-like features, including CXCR5/PD-1/ICOS-related programs, IL-21 and B-cell-helper functions.
+
+**Hypothesis H73:** a fraction of gluten-specific Tfh-like memory CD4 cells may be convertible into Tr1-like regulatory cells through a tolerogenic antigen-presentation program involving a BCL6-to-PRDM1/BLIMP1 transition. Confidence: low for celiac disease; mechanistic precedent is strong in non-celiac mouse models, but human gluten-specific memory conversion has not been shown.
+
+A useful test is to sort human gluten-specific Tfh-like and non-Tfh memory subsets separately, track TCR clonotypes, and test whether each can acquire durable Tr1 suppressive function after tolerogenic stimulation and withdrawal. This avoids assuming that all gluten-specific memory cells share the same plasticity.
+
+## 15. Regulatory B cells: a plausible amplifier, not yet a demonstrated celiac therapy
+
+Clemente-Casares et al. 2016 (LIT-0079) showed in non-celiac autoimmune models that pMHCII-NP-induced Tr1-like cells can promote cognate regulatory B-cell differentiation while suppressing antigen-loaded APCs. This suggests a possible self-reinforcing circuit: antigen-specific Tr1 cells condition APCs and recruit regulatory B cells, which may broaden local immune restraint.
+
+Human celiac evidence is much more limited. The 2024 Passerini study (LIT-0075) identified IL-10-associated tolerogenic dendritic-cell signals and Tr1 activity, but does not establish that celiac B cells become suppressive Bregs or that they mediate protection. The 2025 spatial atlas (LIT-0082) shows B-cell/Tfh-like cell colocalization in celiac lymphoid aggregates, including treated tissue, but transcriptomic localization is not proof of Breg function.
+
+**Hypothesis H74:** if gluten-specific Tr1 cells can condition cognate B cells into suppressive regulatory B cells in the celiac intestinal/lymphoid niche, the resulting network may sustain local tolerance after the original Tr1 population contracts. Confidence: low; direct celiac evidence is absent.
+
+Required tests:
+- identify human B-cell subsets with IL-10/TGF-beta and regulatory functional outputs, not marker-only phenotyping;
+- establish whether their activity is gluten-antigen/HLA linked or nonspecific;
+- test suppression of gluten-specific CD4 activation and APC costimulation;
+- track whether Tr1-derived signals are necessary for their induction;
+- determine whether Breg activity persists after removal of Tr1 cells and antigen-presenting stimulus.
+
+## 16. The tissue scar is a separate target from antigen-specific memory
+
+Three celiac studies now support a layered model:
+- **Mayassi et al. 2019 (LIT-0081):** a defined BTNL3/BTNL8-reactive gamma-delta IEL subset was lost and did not reconstitute after gluten withdrawal, even when BTNL8 expression recovered.
+- **FitzPatrick et al. 2025 (LIT-0082):** epithelial, CD8 TRM and spatial lymphoid-aggregate changes persisted in treated disease; Tfh-like CD4 and B cells were spatially organized in lymphoid aggregates, while CD8 TRM2 cells localized near villus-tip enterocytes.
+- **Richards et al. 2025 (LIT-0084):** fibroblast and epithelial reprogramming in active disease may be supported by myeloid IL-1beta and lymphoid IFN-gamma signaling.
+
+These findings do not prove that all residual changes cause ongoing disease. Some may be harmless adaptations or repair states. Nor does persistent villous or immune remodeling necessarily mean gluten tolerance has failed. The key translational distinction is whether a residual state can be safely challenged without reactivating tissue injury.
+
+**Hypothesis H75:** durable functional tolerance may be achievable without restoring every altered IEL subset or normalizing every epithelial/stromal transcriptional signature. Confidence: moderate as a therapeutic principle; needs direct functional challenge evidence.
+
+**Hypothesis H76:** a subset of persistent epithelial/stromal/IEL changes may act as a permissive amplifier when gluten-specific CD4 recall returns. Confidence: low-to-moderate; biologically plausible, but causality and patient stratification remain unresolved.
+
+## 17. Revised model: two coupled but separable therapeutic compartments
+
+1. **Antigen-specific lymphoid circuit:** gluten peptide-HLA-DQ recognition, Tfh-like CD4 recall, B-cell help and antibody responses, and potential Tr1/Treg induction.
+2. **Tissue effector/repair circuit:** epithelial IFN-gamma and IL-15 responses, myeloid and fibroblast signaling, IEL licensing, epithelial progenitor reprogramming and tissue repair.
+
+A durable tolerance strategy likely needs to control the first circuit and demonstrate that the second no longer converts gluten recall into epithelial injury. It may not need to erase the tissue scar.
+
+### Revised preclinical endpoint hierarchy
+
+- **Primary:** no gluten-triggered epithelial injury in a validated human tissue model while unrelated immune responses remain intact.
+- **Mechanistic:** stable antigen-specific regulatory activity after withdrawal, plus suppression of helper-cell and APC activation.
+- **Tissue:** reduced pathogenic IEL activation and epithelial stress, with stromal/epithelial repair programs moving toward a stable non-injurious state.
+- **Exploratory:** recovery of depleted homeostatic IEL subsets and normalization of residual immune-epithelial spatial niches.
+
+The experimental sequence should now include spatially informed co-cultures: gluten-specific CD4 cells, cognate B cells/APCs, epithelial organoids, myeloid cells and fibroblast/stromal components, with IELs introduced as a separate effector module. This is more informative than a CD4-only suppression assay.
+
