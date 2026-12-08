@@ -135,3 +135,12 @@ Added four seed records (LIT-0042–0045) covering IL-10-engineered tolerogenic 
 - A small set of falsifiable hypotheses, each with supporting evidence, counterevidence, and proposed tests.
 
 **Important:** No scientific discovery, treatment efficacy, or cure has been established by this project. This status page tracks research activity, not clinical progress.
+
+
+## Latest research update — clinical translation of IL-15 blockade
+
+Added LIT-0063–0067 and `research/il15-blockade-clinical-translation.md`. The clinical record is now more decisive: AMG 714 missed its primary histology endpoint in a gluten-challenge phase 2a study and missed its primary aberrant-IEL endpoint in RCD-II; the larger 24-week PRV-015 PROACTIVE phase 2b study also missed its primary abdominal-symptom endpoint at all three doses. The PROACTIVE registry clarifies that 388 participants entered run-in but 226 were randomized. Secondary IEL trends were not statistically significant.
+
+This does not invalidate IL-15 biology. It downgrades the expectation that systemic IL-15-only neutralization is sufficient as a stand-alone celiac treatment. Human ex-vivo work with BNZ-2 supports cooperative IL-15/IL-21 activation of cytotoxic IELs and selective dual blockade while sparing IL-2, but this is not clinical efficacy. Teva's TEV-53408 is a newer anti-IL-15 phase 2a trial; results remain pending.
+
+**Revised priority:** investigate tissue target engagement and patient stratification, and compare IL-15-only versus IL-15/IL-21 modulation in human tissue models. Treat membrane-associated IL-15 access, cytokine redundancy and RCD-II clone-autonomous JAK/STAT signaling as testable explanations—not established causes of prior trial failure.
