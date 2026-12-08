@@ -47,3 +47,13 @@ Where possible, compare antigen-specific converted/expanded cells with independe
 
 - Cepika et al. 2026, *Science Advances*, DOI: 10.1126/sciadv.aec6358; PMCID: PMC13353415. https://pmc.ncbi.nlm.nih.gov/articles/PMC13353415/
 - Chen et al. 2021, “Alloantigen-specific type 1 regulatory T cells suppress through CTLA-4 and PD-1 pathways and persist long-term in patients.” *Science Translational Medicine* 13, eabf5264. https://doi.org/10.1126/scitranslmed.abf5264
+
+## IL-10R feedback adds a mechanistic maintenance layer
+
+Brockmann et al. 2017 found that IL-10R signaling was dispensable for initial Tr1 phenotype acquisition in mouse experiments but required to sustain IL-10 production and full in-vivo suppressive activity. Approximately 45% of transferred wild-type versus 10% of IL-10R-impaired Tr1 cells remained IL-10-positive five weeks later. IL-10R/p38 signaling maintained IL-10 production; IL-10R blockade also reduced IL-10 output from mature human Tr1 cells in vitro. Long-term disease-control evidence was in mice, not human celiac disease.
+
+This argues against equating long-lived cell detection or chromatin signature persistence with functional durability. A regulatory cell may persist while losing a key suppressive output. Measure cell persistence, chromatin/phenotype, IL-10R responsiveness, IL-10 production and suppressive function separately.
+
+Celiac bridge evidence: gliadin-specific Tr1 clones were isolated from treated celiac mucosa and suppressed pathogenic clones in vitro (Gianfrani et al. 2006); exogenous IL-10 induced long-term hyporesponsiveness in gliadin-specific mucosal lines ex vivo (Salvati et al. 2005). Neither study tested IL-10R-dependent maintenance in vivo.
+
+See human-tr1-il10r-feedback-and-maintenance.md.
