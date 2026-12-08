@@ -13,7 +13,7 @@ Find and evaluate scientifically credible approaches that could ultimately resto
 | Workstream | Status | Intended outcome |
 |---|---|---|
 | Project definition | Established | Clear mission, scope, and success criteria |
-| Literature foundation | In progress | 84 seed records; structured evidence extraction |
+| Literature foundation | In progress | 85 seed records; structured evidence extraction |
 | Disease-mechanism map | In progress | Connect antigen-specific memory, regulation, and tissue effector amplification |
 | Treatment landscape | Started | Evaluate tolerance platforms and clinical evidence without overstating results |
 | AI research assistant | Planned | Source-grounded search, extraction, and synthesis |
@@ -24,7 +24,7 @@ Find and evaluate scientifically credible approaches that could ultimately resto
 
 - Created the GitHub project repository and research framework.
 - Established literature curation protocol and topic taxonomy.
-- Built the initial literature set and structured evidence extraction; it now contains 71 seed records.
+- Built the initial literature set and structured evidence extraction; it now contains 85 seed records.
 - Drafted syntheses on T-cell memory, tolerogenic APCs, HLA/epitope coverage, and regulatory-cell restoration.
 - Compared TAK-101 and KAN-101, including the non-significant KAN-101 phase 2a primary histology result.
 - Added evidence on persistent gluten-specific CD4 memory, antigen-specific Tregs, IL-15-mediated responder resistance, tissue-resident cytotoxic populations, Tr1 cells, epithelial IEL injury/survival, and IL-21 inflammatory amplification.
@@ -217,3 +217,12 @@ Literature database now contains 85 records. Next milestone: obtain the processe
 ## Computational infrastructure
 
 Added a metadata-first Zenodo inspection utility at analysis/inspect_zenodo_record.py, a minimal requirements file, and analysis/README.md. The utility lists deposited filenames, sizes and checksums before any download; downloads require an explicit flag and can be limited to selected exact file keys. This is intentionally a discovery step because the deposited file layout must be inspected before choosing a parser. The script has not been run against Zenodo in this environment, and no dataset has been downloaded or reanalyzed.
+
+
+## Latest research update — human Tr1 signature specification
+
+Refined the Cepika et al. 2026 reference before coding the cross-study analysis. The paper reports 68 commonly up-regulated and 13 commonly down-regulated genes shared between its single-cell and bulk comparisons, then expands the negative classifier with eight canonical lineage-exclusion markers (FOXP3, IKZF2, RORC, IL23R, CCR6, BCL6, CXCR5 and GATA3). The exact Table S12 gene list still needs to be extracted; the project will not reconstruct it from partial marker descriptions.
+
+Created `research/human-tr1-signature-provenance-and-scoring-plan.md`. It specifies source provenance, separate positive/negative and biological component scores, activation/IFN/cytotoxic sensitivity analyses, donor-level replication, and orthogonal functional validation. This is a more defensible approach than treating IL10, LAG3, CTLA4 or transcription-factor expression as proof of Tr1 identity.
+
+**Correction to the preceding research note:** the core shared DEG count is 81 (68 + 13), not 73. The expanded classifier adds the eight named lineage-exclusion genes, subject to exact Table S12 verification. No data have yet been downloaded or scored.
