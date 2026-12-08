@@ -366,3 +366,8 @@ Added `research/clinical-protection-versus-antigen-specific-tolerance.md`. The 2
 ## Latest research update — Passerini supporting-data inventory
 
 Verified the Passerini et al. 2024 San Raffaele dataset metadata (DOI 10.17632/nhzr85fts6.1): 18 figure-linked CSV files and a `Raw data description.rtf` guide, CC BY 4.0. Created `research/passerini-2024-supporting-dataset-inventory.md` with the complete indexed file list and an extraction/reanalysis plan. Repository metadata is available, but raw bytes were not retrievable in this environment; no download or reanalysis is claimed. The literature database contains 83 populated records through LIT-0091.
+
+
+## Latest research update — Tr1 cytotoxicity is target-dependent
+
+Refined `research/human-tr1-signature-and-functional-modules.md` using the full Cepika et al. 2026 article. Human Tr1 cells can express granzymes and degranulate; the authors describe suppression that can include killing myeloid APCs required for effector T-cell activation. Therefore cytotoxic transcripts are not blanket evidence against Tr1 identity. The project now separates Tr1 regulatory function, cytotoxic machinery, IFN/inflammatory activation and epithelial injury. A celiac-specific hypothesis is that gluten-specific Tr1 cells could suppress pathogenic recall by targeting gliadin-presenting APCs, but this has not been demonstrated in celiac mucosa. Future experiments must distinguish APC-directed regulatory cytotoxicity from IEL-mediated epithelial injury.
