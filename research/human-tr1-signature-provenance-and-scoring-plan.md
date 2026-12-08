@@ -196,3 +196,19 @@ This distinction matters for provenance: the article's cited GSE261033 accession
 The paper text confirms that Table S12 contains 68 common upregulated and 13 common downregulated genes, and that the expanded negative classifier additionally includes FOXP3, IKZF2, RORC, IL23R, CCR6, BCL6, CXCR5 and GATA3. The exact table rows remain unavailable to this project until the official supplement is successfully downloaded and parsed. The official PMC page links an 8.8 MB supplementary PDF and a 239.4 KB Data S1/S2 ZIP; browser retrieval currently encounters an access challenge. No exact gene membership, GEO matrix download or reanalysis is claimed.
 
 **Updated access priority:** obtain the compact processed GSE333496/GSE333876 files first (or their series matrices), then inspect the smaller selected GSE261033 cell-level files. Avoid downloading raw FASTQ/SRA data unless processed files prove inadequate.
+
+
+## Independent human Tr1 reference for signature stress-testing (2026-12-08)
+
+A useful independent GEO reference is **GSE169761**, “Gene expression of type 1 regulatory T (Tr1) cells” (Uyeda et al.; PMID 34305917). It contains bulk RNA-seq from ex-vivo sorted peripheral-blood CD4 memory cells from three healthy donors: CD49b+LAG3+ Tr1 cells versus CD49b−LAG3− non-Tr1 memory cells. This dataset is distinct from Cepika et al.'s alloantigen-induced T-allo10 model and offers a small external test of whether candidate signature components generalize to ex-vivo human Tr1 cells.
+
+It is not a perfect gold standard: the cells were operationally defined partly by the CD49b/LAG3 phenotype, the cohort is only three healthy donors, and the contrast is not antigen-specific celiac tissue. Use it as a **secondary, independent reference**, not to train or tune the Cepika-derived signature. A robust analysis should report which genes/modules reproduce in GSE169761, which are specific to the alloantigen-induced culture context, and whether the positive/negative signature balance survives.
+
+Recommended reference hierarchy now:
+1. Cepika GSE333496 bulk RNA-seq — primary source for reproducing the published cross-platform expression signature.
+2. Cepika GSE333876 bulk ATAC-seq — orthogonal chromatin support, with donor-paired contrasts.
+3. Cepika GSE261033 scMultiome — cell-state heterogeneity and RNA/ATAC concordance, with small in-vivo n.
+4. Uyeda GSE169761 — independent ex-vivo human Tr1 generalization check.
+5. Jones et al. 2026 — target celiac dataset, analyzed only after the signature and scoring rules are locked.
+
+The GSE333876 sample metadata identify five donor-matched Tr1, DN, Teff and parental CD4 groups, plus a separate longitudinal post-treatment cohort and healthy controls. The primary in-vitro contrast should therefore be paired by donor wherever the sample metadata support it. Do not treat the 33 ATAC libraries as 33 independent people.
