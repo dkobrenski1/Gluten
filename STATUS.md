@@ -24,7 +24,7 @@ Find and evaluate scientifically credible approaches that could ultimately resto
 
 - Created the GitHub project repository and research framework.
 - Established literature curation protocol and topic taxonomy.
-- Added 28 seed literature records and structured evidence extraction.
+- Built the initial literature set and structured evidence extraction; it now contains 37 seed records.
 - Drafted syntheses on T-cell memory, tolerogenic APCs, HLA/epitope coverage, and regulatory-cell restoration.
 - Compared TAK-101 and KAN-101, including the non-significant KAN-101 phase 2a primary histology result.
 - Added evidence on persistent gluten-specific CD4 memory, antigen-specific Tregs, IL-15-mediated responder resistance, tissue-resident cytotoxic populations, Tr1 cells, epithelial IEL injury/survival, and IL-21 inflammatory amplification.
@@ -82,7 +82,7 @@ Added LIT-0034 (Battaglia et al. 2013). It supports IL-21 effects on Treg develo
 
 ## Latest research update — antigen-presentation niches and Treg trafficking
 
-Added `research/antigen-presentation-niches-and-tissue-trafficking.md`? No: the canonical file is `research/antigen-presentation-niches-and-treg-trafficking.md`. The 2025 Yang et al. study maps a CD103+ DC TG2/LRP1 pathway in DQ2-transgenic mice, with antigen-loaded DC migration from lamina propria/Peyer's patches to mesenteric lymph nodes. Human peripheral-blood data support pathway relevance but do not prove this migration route in people. The design model now distinguishes lymphoid access, intestinal entry, and tissue retention; maximal tissue residency should not be assumed to be optimal.
+Added `research/antigen-presentation-niches-and-treg-trafficking.md`. The 2025 Yang et al. study maps a CD103+ DC TG2/LRP1 pathway in DQ2-transgenic mice, with antigen-loaded DC migration from lamina propria/Peyer's patches to mesenteric lymph nodes. Human peripheral-blood data support pathway relevance but do not prove this migration route in people. The design model now distinguishes lymphoid access, intestinal entry, and tissue retention; maximal tissue residency should not be assumed to be optimal.
 
 ## Next three priorities
 
