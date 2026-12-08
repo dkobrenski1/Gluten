@@ -272,3 +272,9 @@ A closer read of Cepika et al. 2026 adds a major design constraint: bona fide hu
 The in-vitro Tr1 population also contained a resting-like Tr1-A and a more activated Tr1-B state; the latter showed higher LAG3, CTLA4, DUSP4/DUSP5 and JUNB. RNA-velocity suggested a resting-to-activated direction but did not prove lineage conversion. Bulk ATAC-seq identified 881 significantly accessible peaks in Tr1 cells versus controls, with AP-1, MAF, IRF and T-box motif enrichment and prominent IRF4/BHLHE40 footprints. Chromatin accessibility is supportive, not proof of durable identity.
 
 Created `research/cepika-human-tr1-mechanistic-refinements.md` and updated the Tr1 scoring plan and public dataset inventory. Exact Table S5/S12 gene lists remain unextracted; no classifier or celiac-data reanalysis is claimed.
+
+## Functional division of labor among Tr1 regulators
+
+Cepika et al. 2026 human CRISPR experiments show that IRF4, BATF and MAF have distinct, non-interchangeable effects. IRF4 knockout reduced Tr1 frequency, LAG3/CTLA-4 and responder-T-cell suppression (with reduced overall culture expansion also noted). BATF knockout impaired granzyme B but did not significantly reduce Tr1 differentiation. MAF knockout reduced IL-10 but did not significantly change Tr1 frequency or the suppression assay used. Transient MAF CRISPRa increased IL-10 and Tr1 yield in vitro. These are alloantigen/DC-10 culture results, not celiac-specific evidence or proof of durable tolerance.
+
+A key counterexample to marker-driven engineering: BHLHE40 is enriched in the Tr1 reference, but earlier human work found it can repress IL-10 and increase IFN-gamma; it was dispensable for Tr1 differentiation. The project now treats transcription-factor expression, activity, necessity and functional outcome as separate concepts. See research/human-tr1-functional-regulator-division-of-labor.md.
