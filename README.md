@@ -61,4 +61,6 @@ This repository is for research and educational purposes only. It does not provi
 
 - [Durable reprogramming of gluten-specific memory](research/durable-reprogramming-of-gluten-specific-memory.md) — includes Tfh-to-Tr1 conversion, candidate Tr1–Breg networks, and the distinction between antigen-specific tolerance and persistent tissue remodeling.
 
+- [Reproducible analysis utilities](analysis/README.md) — metadata-first Zenodo inspection/download script and planned donor-aware Tr1-signature comparison.
+- [Antigen-resolved gluten-specific CD4 states](research/antigen-resolved-gluten-specific-cd4-states.md) — direct single-cell/TCR evidence from confirmed gluten-specific cells.
 - [Public single-cell and spatial datasets](data/EXTERNAL_DATASETS.md) — GEO dataset inventory and a reproducible, donor-aware reanalysis roadmap for celiac immune and tissue-state hypotheses.
