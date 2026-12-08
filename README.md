@@ -64,3 +64,5 @@ This repository is for research and educational purposes only. It does not provi
 - [Reproducible analysis utilities](analysis/README.md) — metadata-first Zenodo inspection/download script and planned donor-aware Tr1-signature comparison.
 - [Antigen-resolved gluten-specific CD4 states](research/antigen-resolved-gluten-specific-cd4-states.md) — direct single-cell/TCR evidence from confirmed gluten-specific cells.
 - [Public single-cell and spatial datasets](data/EXTERNAL_DATASETS.md) — GEO dataset inventory and a reproducible, donor-aware reanalysis roadmap for celiac immune and tissue-state hypotheses.
+
+- [Human Tr1 signature provenance and scoring plan](research/human-tr1-signature-provenance-and-scoring-plan.md) — records the exact published signature structure and a staged, donor-aware analysis plan with activation and cytotoxicity controls.
