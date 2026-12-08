@@ -66,3 +66,5 @@ This repository is for research and educational purposes only. It does not provi
 - [Public single-cell and spatial datasets](data/EXTERNAL_DATASETS.md) — GEO dataset inventory and a reproducible, donor-aware reanalysis roadmap for celiac immune and tissue-state hypotheses.
 
 - [Human Tr1 signature provenance and scoring plan](research/human-tr1-signature-provenance-and-scoring-plan.md) — records the exact published signature structure and a staged, donor-aware analysis plan with activation and cytotoxicity controls.
+
+- [IL-10 regulatory networks across celiac stages](research/il10-regulatory-networks-across-celiac-stages.md) — compares potential, active and treated celiac disease; examines DC-10, Tr1 and the critical distinction between regulatory-cell presence and durable tolerance.
