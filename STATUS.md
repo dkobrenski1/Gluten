@@ -13,7 +13,7 @@ Find and evaluate scientifically credible approaches that could ultimately resto
 | Workstream | Status | Intended outcome |
 |---|---|---|
 | Project definition | Established | Clear mission, scope, and success criteria |
-| Literature foundation | In progress | 36 seed records; structured evidence extraction |
+| Literature foundation | In progress | 37 seed records; structured evidence extraction |
 | Disease-mechanism map | In progress | Connect antigen-specific memory, regulation, and tissue effector amplification |
 | Treatment landscape | Started | Evaluate tolerance platforms and clinical evidence without overstating results |
 | AI research assistant | Planned | Source-grounded search, extraction, and synthesis |
@@ -36,6 +36,8 @@ Find and evaluate scientifically credible approaches that could ultimately resto
 - Added an adjacent 2013 human cancer-immunology study distinguishing intrinsic Treg failure from IL-15-driven effector-cell competitive advantage (LIT-0026).
 - Added two mouse studies showing systemic IL-15 deficiency can impair NK-cell biology, antiviral host defense, and long-term memory CD8 T-cell maintenance (LIT-0027–LIT-0028).
 - Added a synthesis distinguishing intestinal IL-15 target biology from systemic immune-defense trade-offs.
+- Added LIT-0037 (Yang et al. 2025, JCI Insight), identifying a TG2/LRP1 antigen-processing pathway in intestinal CD103+ dendritic cells and mouse migration to mesenteric lymph nodes, with supportive but limited human peripheral-blood findings.
+- Added a synthesis separating lymphoid-site antigen presentation, intestinal entry, and tissue retention as distinct eTreg design requirements.
 
 ## Current working model
 
@@ -77,6 +79,10 @@ Added LIT-0034 (Battaglia et al. 2013). It supports IL-21 effects on Treg develo
 - Added gut-homing and tissue-adapted Treg research, including human small-intestinal Treg heterogeneity and the potential modular combination of gut-homing programming with gluten-specific TCR editing.
 - Added a compartment-aware IL-15 pathway synthesis, including epithelial IEL activation, JAK3/STAT5 survival, Akt/STAT3/IL-21 amplification, TGF-beta/Smad3 interference, and systemic immune trade-offs.
 - Added conflicting human-cell evidence on IL-21 and Treg suppression; separated Treg development, mature Treg function, and responder susceptibility as distinct experimental endpoints.
+
+## Latest research update — antigen-presentation niches and Treg trafficking
+
+Added `research/antigen-presentation-niches-and-tissue-trafficking.md`? No: the canonical file is `research/antigen-presentation-niches-and-treg-trafficking.md`. The 2025 Yang et al. study maps a CD103+ DC TG2/LRP1 pathway in DQ2-transgenic mice, with antigen-loaded DC migration from lamina propria/Peyer's patches to mesenteric lymph nodes. Human peripheral-blood data support pathway relevance but do not prove this migration route in people. The design model now distinguishes lymphoid access, intestinal entry, and tissue retention; maximal tissue residency should not be assumed to be optimal.
 
 ## Next three priorities
 
