@@ -361,3 +361,8 @@ The literature database now contains 83 populated records (highest ID LIT-0091).
 ## Latest research update — clinical protection versus antigen-specific tolerance
 
 Added `research/clinical-protection-versus-antigen-specific-tolerance.md`. The 2026 TEV-53408, ritlecitinib and FB102 challenge-trial readouts support short-term tissue protection through different intervention points, but do not establish durable antigen-specific tolerance. Their challenge regimens and populations differ substantially, so effect sizes cannot be ranked across trials. The new note separates tissue protection, reduced gluten-specific recall, active regulation, lineage stability, durability and preserved unrelated immunity. It also identifies direct pharmacodynamic tests needed to validate FB102's proposed Treg-sparing CD122 mechanism. The literature database currently contains 83 populated records through LIT-0091.
+
+
+## Latest research update — Passerini supporting-data inventory
+
+Verified the Passerini et al. 2024 San Raffaele dataset metadata (DOI 10.17632/nhzr85fts6.1): 18 figure-linked CSV files and a `Raw data description.rtf` guide, CC BY 4.0. Created `research/passerini-2024-supporting-dataset-inventory.md` with the complete indexed file list and an extraction/reanalysis plan. Repository metadata is available, but raw bytes were not retrievable in this environment; no download or reanalysis is claimed. The literature database contains 83 populated records through LIT-0091.
