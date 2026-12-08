@@ -157,3 +157,13 @@ Human CRISPR perturbation data from Cepika et al. 2026 indicate distinct roles: 
 BHLHE40 illustrates why expression is not necessity: despite enrichment in Tr1 profiles, earlier human experiments found BHLHE40 can repress IL-10 and increase IFN-gamma, and is dispensable for in-vitro Tr1 differentiation. Overexpression could induce CD49b/LAG3 while promoting IFN-gamma. Therefore keep separate candidate modules for IRF4-associated differentiation/fitness and checkpoint phenotype, BATF-associated cytotoxic/activation features, MAF/IL-10 output, and BHLHE40-associated cytokine balance. Do not treat TF mRNA abundance as a direct measure of TF activity, necessity or durable function.
 
 See human-tr1-functional-regulator-division-of-labor.md.
+
+## Durability evidence and endpoint separation
+
+Human alloantigen-specific T-allo10 Tr1-enriched products have persistence evidence: Cepika et al. 2026 analyzed patient CD4 cells at days 35, 90 and 300 after T-allo10 infusion plus allo-HSCT. ATAC motif-based digital cytometry correlated with flow cytometry and supported earlier TCR-clonotype tracking up to 300 days. A separate nine-month single-cell sample from one treated patient contained a Tr1-signature-enriched cluster. This is evidence of cell/molecular persistence in a transplant setting, not proof of durable functional celiac tolerance. The single-cell cluster was labelled Cytotoxic/Tr1 because it may include conventional cytotoxic/Th1 cells.
+
+Keep four endpoints distinct: (1) transferred-cell/clonotype persistence, (2) persistence of a Tr1-associated molecular/chromatin program, (3) persistent suppressive function, and (4) durable host tolerance after intervention/supporting conditions are withdrawn. Current human data support the first two more directly than the latter two.
+
+Cepika et al. also note that ex-vivo circulating Tr1 cells express lower levels of many TCR-inducible cytokines, chemokines and coinhibitory molecules than in-vitro-induced Tr1 cells; CTLA-4 is relatively higher than in non-Tr1 memory CD4 cells but lower than in strongly activated in-vitro Tr1 cells. Score broad lineage programs separately from activation state; low inducible-marker expression in a resting cell is not sufficient to exclude regulatory memory.
+
+See human-tr1-persistence-and-durability-evidence.md.
