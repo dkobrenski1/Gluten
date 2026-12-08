@@ -38,6 +38,8 @@ The long-term aspiration is a functional cure: people with celiac disease could 
 - [Decision log](docs/DECISIONS.md) — assumptions and open decisions.
 - [Data guide](data/README.md) — data organization and provenance.
 
+- [Adaptive immunity and epithelial/IEL persistence](research/adaptive-immunity-and-epithelial-iel-persistence.md) — distinguishes gluten-dependent initiation, innate-like tissue injury, persistent immune remodeling, and rare refractory disease.
+
 ## Initial focus
 
 Start with a rigorous map of celiac disease biology and the treatment landscape before building a large software system. Prioritize gluten-specific immune recognition, HLA-DQ2/DQ8-restricted T-cell responses, immune tolerance, intestinal injury and repair, and the translation of candidate therapies into clinical evidence.
