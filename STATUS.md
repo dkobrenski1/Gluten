@@ -324,3 +324,10 @@ The count correction above now includes LIT-0087; the literature CSV contains 79
 ## Final literature row-count verification
 
 The CSV contains 79 unique populated literature records, with identifiers LIT-0001 through LIT-0087 except LIT-0014–LIT-0021. Earlier 63/64 counts resulted from counting only unquoted ID fields; the file uses both quoted and unquoted ID styles. The corrected count includes both. The CSV should still receive a formal parser round-trip check before downstream automated ingestion.
+
+
+## Latest research update — Tr1 signature and functional modules
+
+Added `research/human-tr1-signature-and-functional-modules.md` with the published 68-up/13-down Tr1 signature architecture, eight additional lineage-exclusion genes, the precise limitations of the GSE261033 in-vivo sample, and the distinct CRISPR phenotypes of IRF4, BATF and MAF. The in-vivo sample is one patient at nine months after both T-allo10 infusion and allo-HSCT; it cannot isolate persistence attributable to the infused cells. The authors themselves label the candidate cluster Cytotoxic/Tr1 because it may mix Tr1 with cytotoxic/Th1 cells.
+
+The planned celiac scoring framework now separates positive Tr1, core negative signature, added lineage exclusion, activation/inflammation and cytotoxicity. The exact Table S12 gene membership remains pending official supplement extraction; no classifier has yet been implemented.
