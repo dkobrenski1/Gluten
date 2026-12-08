@@ -11,7 +11,7 @@ This is an inventory and analysis plan, not a claim that the datasets have alrea
 | [GSE252762](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE252762) | Kornberg et al. 2023, natural-memory to cytotoxic IEL reprogramming | scRNA-seq, scTCR-seq, CITE-seq; active, treated, potential celiac, controls; five-person gluten-challenge blood subset | Which memory IEL clonotypes persist on GFD and acquire cytotoxic/NKR programs after challenge? Which CD4 activation states co-vary? | Challenge paired TCR subset is small; TCR does not identify cognate antigen; not designed to resolve gluten-specific CD4-to-Tr1 conversion. |
 | [GSE252545](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE252545) | FitzPatrick et al. 2025, immune-epithelial ecosystem | scRNA-seq and Visium spatial transcriptomics; active, treated and controls | Are Tfh-like CD4, B cells, Tregs and plasma cells organized into reproducible niches? Do CD8 TRM2/epithelial interactions persist in treated tissue? | Spatial spots are mixtures; inferred ligand-receptor links are hypotheses; cell identity and functional direction require validation. |
 | [GSE277276](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE277276) | Richards et al. 2025, stromal support of epithelial reprogramming | Large scRNA-seq dataset: 203,555 cells from active celiac and controls | Which fibroblast states associate with epithelial progenitor shifts? Are IL-1β/IFN-γ-linked stromal circuits reproducible? | Active disease versus controls; cross-sectional; cell-cell interaction inference does not prove causality or post-treatment persistence. |
-| [GSE315138](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE315138) | 2026 GEO series: single-cell RNA sequencing of active celiac and normal duodenal biopsies | scRNA-seq; active disease and controls; public GEO series | Independent replication of cell-state and pathway signatures | GEO series is newly public and no peer-reviewed publication was identified in the initial search; treat as provisional until sample metadata and publication status are verified. |
+| [GSE261033](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE261033) | Cepika et al. 2026, human antigen-induced Tr1 reference | scRNA/scATAC multiome, TCR and linked bulk/functional-genomics datasets; alloantigen-induced Tr1 and controls | Build a human Tr1 reference signature and test candidate Tr1-like programs in celiac CD4 cells | Alloantigen rather than gluten-specific model; limited donor numbers; activation-state overlap; not a celiac cohort. GSE333877 is the umbrella series, not an independent cohort. |
 
 ## Recommended analysis sequence
 
@@ -38,7 +38,7 @@ Do not call a cell Tr1 or Breg based only on a few markers. The public celiac da
 
 ### 3. Test the central hypotheses
 
-**H73 / Tfh-to-Tr1:** Determine whether celiac Tfh-like CD4 signatures overlap published human Tr1 signatures. This is a prioritization exercise only: cross-sectional transcriptomic similarity cannot prove conversion or shared TCR clonotypes.
+**H73 / Tfh-to-Tr1:** Compare celiac Tfh-like CD4 states with the published human Tr1 multiomic reference (GSE261033; Cepika et al. 2026). This is a prioritization exercise only: cross-sectional transcriptomic similarity cannot prove conversion or shared TCR clonotypes. See [human Tr1 reference atlas and celiac comparison](../research/human-tr1-reference-and-celiac-tfh-comparison.md).
 
 **H74 / Tr1-to-Breg network:** Look for spatial co-occurrence of candidate IL-10-associated CD4 states and B-cell states in lymphoid aggregates. Do not label B cells as regulatory without a validated functional signature.
 
@@ -67,4 +67,5 @@ Do not call a cell Tr1 or Breg based only on a few markers. The public celiac da
 - GSE252762: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE252762
 - GSE252545: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE252545
 - GSE277276: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE277276
-- GSE315138: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE315138
+- GSE261033: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE261033 (human Tr1 scMultiome reference)
+- GSE333877: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE333877 (umbrella/superseries; not an independent cohort)
