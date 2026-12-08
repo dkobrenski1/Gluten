@@ -13,7 +13,7 @@ Find and evaluate scientifically credible approaches that could ultimately resto
 | Workstream | Status | Intended outcome |
 |---|---|---|
 | Project definition | Established | Clear mission, scope, and success criteria |
-| Literature foundation | In progress | 53 seed records; structured evidence extraction |
+| Literature foundation | In progress | 56 seed records; structured evidence extraction |
 | Disease-mechanism map | In progress | Connect antigen-specific memory, regulation, and tissue effector amplification |
 | Treatment landscape | Started | Evaluate tolerance platforms and clinical evidence without overstating results |
 | AI research assistant | Planned | Source-grounded search, extraction, and synthesis |
@@ -90,6 +90,10 @@ Added `research/antigen-presentation-niches-and-treg-trafficking.md`. The 2025 Y
 ## Latest research update — eTreg manufacturability and genomic safety
 
 The celiac eTreg concept now has a more explicit product-development gap. Human cancer T-cell trials show that precision TCR replacement and multiplex CRISPR editing can be administered clinically, but translocations have been observed; a separate primary-cell study documents partial/whole chromosome loss and shows manufacturing conditions can reduce the problem. These are not estimates of risk for the Porret process: they justify product-specific genomic-integrity testing. The new synthesis proposes candidate quality attributes spanning identity, TSDR/FOXP3 stability, antigen specificity, potency, genomic integrity, cryopreservation and controllability. It is a research framework, not a regulatory specification.
+
+## Latest research update — HLA and antigen coverage
+
+Added LIT-0054–0056 and `research/gluten-antigen-hla-epitope-coverage.md`. Human data show that DQ2.2-only patients recognize a distinct epitope from DQ2.5 patients; highly homologous DQ2.5 alpha- and omega-gliadin epitopes generally recruit distinct T-cell specificities; and five additional wheat gliadin/glutenin epitope cores were identified among previously unexplained clones. The Porret eTreg result remains limited to two DQ2.5 epitopes in a transgenic mouse model. The new synthesis proposes a genotype × epitope × clonotype coverage matrix and explicitly separates HLA breadth from local bystander suppression.
 
 ## Latest research update: reprogramming pathogenic T cells
 
