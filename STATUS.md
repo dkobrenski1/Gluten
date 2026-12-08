@@ -257,3 +257,9 @@ This changes the computational priority: reproduce the bulk RNA signature and do
 
 The Jones et al. paper confirms the Zenodo processed GEX/TCR data and code deposit (DOI 10.5281/zenodo.20721145), but the exact Zenodo file inventory remains uninspected. No file schema, download or reanalysis is claimed.
 
+## Latest mechanistic refinement — TCR specificity and regulatory state are distinct axes
+
+A deeper read of Jones et al. 2026 clarifies that the study identifies CDR3 motifs associated with DQ2.5-gliadin epitope recognition and cross-reactivity, while TCR-defined clusters span multiple transcriptional clusters without a strong preferred cell state. This supports a two-axis model: TCR sequence determines antigen recognition; cellular context and regulatory programming shape effector versus regulatory state. A gluten-specific TCR does not itself make a cell regulatory, and a Tr1-like expression program does not establish gluten specificity.
+
+Added H80 to the hypothesis set and expanded the computational plan to analyze paired TCR/epitope recognition separately from cell-state scoring, using donor-aware statistics. The study also identifies classical FOXP3-associated Treg-like and EOMES/GZMK/GZMA cytotoxic CD4 populations across epitope groups; neither RNA-defined cluster alone proves durable suppressive function.
+
