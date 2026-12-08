@@ -114,3 +114,19 @@ Because bona fide human Tr1 cells can express GZMA, GZMB, GNLY and CCL5, these g
 - require orthogonal functional evidence before calling a population suppressive or epithelial-protective.
 
 Source: Cepika et al., Sci Adv 2026;12(28):eaec6358, particularly the introduction, Tr1 functional characterization, and signature discussion: https://pmc.ncbi.nlm.nih.gov/articles/PMC13353415/
+
+
+## Celiac epithelial antigen presentation changes the Tr1 target-safety question (2026-12-08)
+
+A critical refinement comes from two distinct human celiac epithelial studies:
+
+- Rahmani et al. (2024, *Gastroenterology*, DOI 10.1053/j.gastro.2024.07.008; PMID 39128638) found MHC class II expression in active celiac patient epithelium and showed that HLA-DQ2.5-expressing intestinal epithelial organoid monolayers can present gluten and activate CD4 T cells. IFN-gamma increased epithelial MHC-II expression in the organoid model. The patient observation is human tissue; the functional presentation experiments used organoid/transgenic-mouse systems.
+- Johnson et al. (2026, *PNAS*, DOI 10.1073/pnas.2525433123; PMID 41642982) reported IFN-gamma-associated HLA changes in villous enterocytes and proximity interactions between intraepithelial CTL TCRs and enterocyte HLA-E/HLA-B, but not HLA-DR. This is a separate class-I/HLA-E/IEL observation; it should not be conflated with HLA-DQ2.5 class-II presentation to CD4 cells. The TCR ligand specificity and functional killing mechanism remain incompletely resolved.
+
+**Design consequence:** the phrase “kill gliadin-presenting APCs” is too broad to serve as a safety specification. In an inflamed celiac mucosa, epithelial cells may themselves acquire antigen-presenting capacity. A Tr1-like cell activated by cognate peptide-HLA-II could, in principle, encounter antigen on both professional APCs and epithelium; whether it would kill either target is unknown. The Cepika Tr1 APC-killing result is from an alloantigen-specific system and does not establish target restriction in celiac tissue.
+
+The functional safety matrix must therefore include at least: (1) professional myeloid APCs; (2) HLA-DQ2.5/8+ B cells; (3) IFN-gamma-conditioned HLA-DQ2.5/8+ epithelial cells with and without cognate peptide; and (4) epithelial cells exposed to inflammatory cytokines without cognate gluten presentation. For each, separately measure Tr1 activation, degranulation, target-cell viability, antigen-presentation capacity and downstream gluten-specific responder activation. Include irrelevant peptide, HLA-DQ blockade and antigen-free controls. A useful outcome would be suppression of pathogenic responder activation without epithelial-cell loss or barrier impairment.
+
+This is a mechanistic safety question, not evidence that Tr1 cells currently damage celiac epithelium. No celiac-specific Tr1/epithelial killing experiment has been identified in the reviewed sources.
+
+Sources: Rahmani et al., https://pubmed.ncbi.nlm.nih.gov/39128638/ ; Johnson et al., https://pubmed.ncbi.nlm.nih.gov/41642982/ ; Cepika et al., https://pmc.ncbi.nlm.nih.gov/articles/PMC13353415/.
