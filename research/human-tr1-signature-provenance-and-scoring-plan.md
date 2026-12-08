@@ -19,17 +19,18 @@ The study's evidence is stronger than a marker-only proposal because it combines
 - CRISPR functional-genomics evidence implicating IRF4, BATF and MAF in Tr1 differentiation, phenotype and function;
 - application of the signature to independent human and mouse datasets.
 
-Important nuance: not every candidate regulator is Tr1-exclusive. IRF4 and BATF are also found in activated FOXP3+ Tregs; CTLA4 and other activation/checkpoint genes are shared. Tr1-enriched cells also express IFNG and cytotoxic-associated genes such as GZMA/GZMB, so cytotoxicity alone cannot exclude Tr1 identity. Conversely, IL10, LAG3, CTLA4 or MAF alone cannot establish it.
+Important nuance: not every candidate regulator is Tr1-exclusive. IRF4 and BATF are also found in activated FOXP3+ Tregs; CTLA4 and other activation/checkpoint genes are shared. Tr1-enriched cells also express IFNG and cytotoxic-associated genes such as GZMA/GZMB, so cytotoxicity alone cannot exclude Tr1 identity. However, the paper's direct Tr1-versus-Th1 comparison found higher GZMH, FCRL6, FGFBP2, NKG7 and PRF1 in Th1 cells, while Tr1 cells were relatively enriched for LAG3, LGMN, CTLA4, FURIN and MAF. This suggests a useful discriminating contrast: cytotoxic genes should be interpreted as a pattern and relative balance, not a binary Tr1 exclusion. Conversely, IL10, LAG3, CTLA4 or MAF alone cannot establish Tr1 identity.
 
-Reported Tr1-enriched features include LAG3, CTLA4, FURIN, TGFB1, MAF, BHLHE40, NFIL3, PRDM1, CCL5, CXCR6, GZMA and GZMB. These are illustrative reported features, **not a replacement for the exact Table S12 gene set**.
+Reported Tr1-enriched features include LAG3, ITGA2, CTLA4, FURIN, TGFB1, MAF, BHLHE40, NFIL3, PRDM1, RBPJ, ZEB2, CCL5, CXCR6, GZMA and GZMB. In the direct Tr1-versus-activated-Treg comparison, BHLHE40, MAF, NFIL3, RBPJ, ZEB2 and RUNX2, plus CCR5, ITGA2, PDCD1, CCL5, CCL3, GZMA, GZMB, IL10, IFNG and IL21, were reported as Tr1-upregulated. IRF4, BATF, VDR and TOX2 were shared with activated Treg-like cells in parts of the analysis. These are illustrative reported features, **not a replacement for the exact Table S12 gene set**.
 
 ## Proposed celiac analysis: staged scoring rather than one opaque label
 
 ### Stage 0 — obtain exact source signature
-1. Retrieve Cepika et al. Table S12 from the publisher supplement or a source-code/data release.
-2. Preserve the exact gene symbols, direction (positive or negative), source contrast and any weights/thresholds.
-3. Record genome annotation and symbol-mapping decisions.
-4. Store a source-attributed gene-set file; do not manually reconstruct missing genes from figures or marker descriptions.
+1. Retrieve Cepika et al. Table S12 and Table S5 from the publisher supplement or a source-code/data release.
+2. Preserve the 90-gene single-cell set, 68/13 cross-platform core, and expanded ScType classifier as separate objects.
+3. Preserve exact symbols, direction, source contrast, thresholds and any ScType weights.
+4. Record genome annotation and symbol-mapping decisions.
+5. Store source-attributed gene-set files; do not manually reconstruct missing genes from figures or marker descriptions.
 
 ### Stage 1 — reproduce reference behavior
 - Reproduce the paper's published scoring/ScType approach as closely as possible.
@@ -85,4 +86,4 @@ A Tr1-like RNA score is a candidate-state screen only. Stronger evidence would r
 
 ## Current limitation
 
-The exact Table S12 gene list has not yet been extracted into this repository, the Zenodo Jones dataset has not been downloaded, and no comparative scoring has been run. The next implementation step is to acquire and version the exact gene list and inspect the Jones processed-data file schema before writing analysis code.
+The exact Table S5/Table S12 gene lists and ScType matrix have not yet been extracted into this repository, the Zenodo Jones dataset has not been downloaded, and no comparative scoring has been run. The next implementation step is to acquire and version the exact gene list and inspect the Jones processed-data file schema before writing analysis code.
