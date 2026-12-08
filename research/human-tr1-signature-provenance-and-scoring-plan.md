@@ -167,3 +167,15 @@ Keep four endpoints distinct: (1) transferred-cell/clonotype persistence, (2) pe
 Cepika et al. also note that ex-vivo circulating Tr1 cells express lower levels of many TCR-inducible cytokines, chemokines and coinhibitory molecules than in-vitro-induced Tr1 cells; CTLA-4 is relatively higher than in non-Tr1 memory CD4 cells but lower than in strongly activated in-vitro Tr1 cells. Score broad lineage programs separately from activation state; low inducible-marker expression in a resting cell is not sufficient to exclude regulatory memory.
 
 See human-tr1-persistence-and-durability-evidence.md.
+
+## Maintenance mechanism: IL-10R feedback is a separate axis from Tr1 induction
+
+Brockmann et al. 2017 (PMID 28003377; PMCID PMC5263184) found that IL-10R signaling was not required for initial acquisition of a Tr1-like phenotype in mouse experiments, but was required for sustained IL-10 production and full in-vivo suppressive function. IL-10R-impaired Tr1 cells initially resembled controls, but after transfer only ~10% retained IL-10 expression at five weeks versus ~45% of wild-type cells. IL-10R/p38 signaling sustained IL-10 production; p38 inhibition reduced IL-10-positive Tr1 cells. Blocking IL-10R also reduced IL-10 production in mature human Tr1 cells in vitro, but long-term disease-control evidence was in mice.
+
+This supports separate measurements of induction, persistence, IL-10R signaling, IL-10 output and suppressive function. A self-reinforcing IL-10 loop may maintain Tr1 function, but it is not proof of autonomous epigenetic memory and has not been tested in celiac-specific Tr1 cells.
+
+Celiac-specific evidence provides a bridge but not the missing mechanism: Gianfrani et al. 2006 isolated DQ2-restricted gliadin-specific Tr1 clones from treated celiac intestinal mucosa that suppressed pathogenic Th0 clones in vitro. Salvati et al. 2005 found IL-10 induced long-term hyporesponsiveness in gliadin-specific mucosal T-cell lines ex vivo. Neither establishes durable in-vivo Tr1 conversion or IL-10R-dependent maintenance.
+
+A 2024 mouse TFH-to-Tr1 study found Tr1-associated loci including Il10 were epigenetically poised in TFH precursors, suggesting chromatin competence can precede conversion. This is mouse mechanistic evidence, not proof in human celiac memory cells.
+
+Keep chromatin competence, IL-10R feedback, antigen/TCR triggering and tissue inflammatory context as separate but potentially interacting layers. See human-tr1-il10r-feedback-and-maintenance.md.
