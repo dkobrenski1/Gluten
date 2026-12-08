@@ -13,7 +13,7 @@ Find and evaluate scientifically credible approaches that could ultimately resto
 | Workstream | Status | Intended outcome |
 |---|---|---|
 | Project definition | Established | Clear mission, scope, and success criteria |
-| Literature foundation | In progress | 80 populated records (highest ID: LIT-0088); structured evidence extraction |
+| Literature foundation | In progress | 83 populated records (highest ID: LIT-0091); structured evidence extraction |
 | Disease-mechanism map | In progress | Connect antigen-specific memory, regulation, and tissue effector amplification |
 | Treatment landscape | Started | Evaluate tolerance platforms and clinical evidence without overstating results |
 | AI research assistant | Planned | Source-grounded search, extraction, and synthesis |
@@ -24,7 +24,7 @@ Find and evaluate scientifically credible approaches that could ultimately resto
 
 - Created the GitHub project repository and research framework.
 - Established literature curation protocol and topic taxonomy.
-- Built the initial literature set and structured evidence extraction; it now contains 80 populated records (highest ID: LIT-0088).
+- Built the initial literature set and structured evidence extraction; it now contains 83 populated records (highest ID: LIT-0091).
 - Drafted syntheses on T-cell memory, tolerogenic APCs, HLA/epitope coverage, and regulatory-cell restoration.
 - Compared TAK-101 and KAN-101, including the non-significant KAN-101 phase 2a primary histology result.
 - Added evidence on persistent gluten-specific CD4 memory, antigen-specific Tregs, IL-15-mediated responder resistance, tissue-resident cytotoxic populations, Tr1 cells, epithelial IEL injury/survival, and IL-21 inflammatory amplification.
@@ -356,3 +356,8 @@ Added LIT-0089–0091 and research/clinical-trial-landscape-icds-2026.md. Three 
 Together with TEV-53408, these data suggest several ways to interrupt the pathway from gluten recognition to mucosal injury. They do not show that gluten-specific memory has been tolerized or that protection persists after treatment ends. A recurring design lesson is that histologic benefit and patient-reported benefit can diverge, especially across challenge trials versus symptomatic GFD cohorts.
 
 The literature database now contains 83 populated records (highest ID LIT-0091).
+
+
+## Latest research update — clinical protection versus antigen-specific tolerance
+
+Added `research/clinical-protection-versus-antigen-specific-tolerance.md`. The 2026 TEV-53408, ritlecitinib and FB102 challenge-trial readouts support short-term tissue protection through different intervention points, but do not establish durable antigen-specific tolerance. Their challenge regimens and populations differ substantially, so effect sizes cannot be ranked across trials. The new note separates tissue protection, reduced gluten-specific recall, active regulation, lineage stability, durability and preserved unrelated immunity. It also identifies direct pharmacodynamic tests needed to validate FB102's proposed Treg-sparing CD122 mechanism. The literature database currently contains 83 populated records through LIT-0091.
