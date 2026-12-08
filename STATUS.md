@@ -13,7 +13,7 @@ Find and evaluate scientifically credible approaches that could ultimately resto
 | Workstream | Status | Intended outcome |
 |---|---|---|
 | Project definition | Established | Clear mission, scope, and success criteria |
-| Literature foundation | In progress | 47 seed records; structured evidence extraction |
+| Literature foundation | In progress | 53 seed records; structured evidence extraction |
 | Disease-mechanism map | In progress | Connect antigen-specific memory, regulation, and tissue effector amplification |
 | Treatment landscape | Started | Evaluate tolerance platforms and clinical evidence without overstating results |
 | AI research assistant | Planned | Source-grounded search, extraction, and synthesis |
@@ -91,6 +91,10 @@ Added `research/antigen-presentation-niches-and-treg-trafficking.md`. The 2025 Y
 
 The celiac eTreg concept now has a more explicit product-development gap. Human cancer T-cell trials show that precision TCR replacement and multiplex CRISPR editing can be administered clinically, but translocations have been observed; a separate primary-cell study documents partial/whole chromosome loss and shows manufacturing conditions can reduce the problem. These are not estimates of risk for the Porret process: they justify product-specific genomic-integrity testing. The new synthesis proposes candidate quality attributes spanning identity, TSDR/FOXP3 stability, antigen specificity, potency, genomic integrity, cryopreservation and controllability. It is a research framework, not a regulatory specification.
 
+## Latest research update: reprogramming pathogenic T cells
+
+Added LIT-0048–0053 and a synthesis distinguishing anergy, exhaustion and true Tr1 lineage conversion. Human celiac tissue experiments show IL-10-induced hyporesponsiveness; separate human work shows gliadin-specific Tr1 cells suppress pathogenic clones in vitro. pMHCII nanoparticle studies show antigen-experienced autoreactive cells can convert to Tr1 in non-celiac mouse autoimmune models, including regulatory subsets persisting 5–10 weeks after treatment withdrawal. No equivalent reprogramming has been demonstrated for pathogenic gluten-specific memory cells.
+
 ## Latest research update: regulatory control of persistent gluten-specific memory
 
 Added LIT-0046–0047 and a synthesis of direct human evidence that gliadin-specific Tr1 cells can suppress pathogenic clones in vitro, alongside evidence that IL-15/inflammation can impair suppression. The analysis distinguishes persistent but quiescent memory CD4 cells from cytotoxic intraepithelial memory populations. It also flags the 2026 single-cell study's small four-donor cohort and its different Treg definition relative to Cook et al. 2017.
@@ -101,9 +105,9 @@ Added four seed records (LIT-0042–0045) covering IL-10-engineered tolerogenic 
 
 ## Next three priorities
 
-1. **Test regulatory control of persistent memory:** directly measure whether human celiac-derived Tr1/eTregs suppress multiclone gluten-specific memory CD4 cells, and whether the effect persists after the initiating signal is withdrawn.
-2. **Bridge the IL-15 gap:** separate regulatory-cell dysfunction from responder-cell resistance under IL-15-conditioned conditions, using human celiac-derived cells or relevant tissue models.
-3. **Prove tissue protection and breadth:** test epithelial protection, HLA/epitope coverage, effects on cytotoxic IEL pathways, and preservation of unrelated immune responses.
+1. **Test true reprogramming:** track individual gluten-specific memory clonotypes through IL-10/tolerogenic APC conditions and determine whether they acquire stable, functional Tr1 identity rather than transient hyporesponsiveness.
+2. **Bridge the IL-15 gap:** test whether reprogrammed cells suppress original and fresh gluten-specific responders under IL-15-conditioned conditions.
+3. **Prove durability and tissue protection:** after withdrawal of the tolerizing signal, assess lineage stability, epithelial protection, HLA/epitope breadth, cytotoxic IEL pathways, and preservation of unrelated immune responses.
 
 ## Key risks and guardrails
 
