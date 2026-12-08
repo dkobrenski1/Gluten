@@ -1,0 +1,70 @@
+# Public celiac single-cell and spatial datasets: analysis roadmap
+
+**Purpose:** identify public human datasets that can test the project's hypotheses about gluten-specific CD4 memory, Tr1/Treg regulation, IEL reprogramming, and persistent tissue remodeling.
+
+This is an inventory and analysis plan, not a claim that the datasets have already been reanalyzed. Check each GEO record for updated sample annotations, processed files, publication links and licensing before analysis.
+
+## Priority datasets
+
+| GEO accession | Study / content | Useful modalities and cohorts | Best questions | Main limitations |
+|---|---|---|---|---|
+| [GSE252762](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE252762) | Kornberg et al. 2023, natural-memory to cytotoxic IEL reprogramming | scRNA-seq, scTCR-seq, CITE-seq; active, treated, potential celiac, controls; five-person gluten-challenge blood subset | Which memory IEL clonotypes persist on GFD and acquire cytotoxic/NKR programs after challenge? Which CD4 activation states co-vary? | Challenge paired TCR subset is small; TCR does not identify cognate antigen; not designed to resolve gluten-specific CD4-to-Tr1 conversion. |
+| [GSE252545](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE252545) | FitzPatrick et al. 2025, immune-epithelial ecosystem | scRNA-seq and Visium spatial transcriptomics; active, treated and controls | Are Tfh-like CD4, B cells, Tregs and plasma cells organized into reproducible niches? Do CD8 TRM2/epithelial interactions persist in treated tissue? | Spatial spots are mixtures; inferred ligand-receptor links are hypotheses; cell identity and functional direction require validation. |
+| [GSE277276](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE277276) | Richards et al. 2025, stromal support of epithelial reprogramming | Large scRNA-seq dataset: 203,555 cells from active celiac and controls | Which fibroblast states associate with epithelial progenitor shifts? Are IL-1β/IFN-γ-linked stromal circuits reproducible? | Active disease versus controls; cross-sectional; cell-cell interaction inference does not prove causality or post-treatment persistence. |
+| [GSE315138](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE315138) | 2026 GEO series: single-cell RNA sequencing of active celiac and normal duodenal biopsies | scRNA-seq; active disease and controls; public GEO series | Independent replication of cell-state and pathway signatures | GEO series is newly public and no peer-reviewed publication was identified in the initial search; treat as provisional until sample metadata and publication status are verified. |
+
+## Recommended analysis sequence
+
+### 1. Reproduce published cell-state claims first
+
+- Download processed count matrices, metadata and TCR/CITE-seq objects where available.
+- Reconstruct author-defined cell annotations and compare with independent annotation.
+- Confirm batch, donor and tissue compartment structure before pooling.
+- Treat donor—not individual cell—as the biological replicate.
+- Reproduce the natural-memory/NKR/cytotoxic IEL state relationships in GSE252762.
+- Reproduce Tfh-like CD4, B-cell, Treg, CD8 TRM2 and epithelial-state relationships in GSE252545.
+- Reproduce NRG1/SMOC2 fibroblast and epithelial progenitor associations in GSE277276.
+
+### 2. Build a cross-study cell-state reference
+
+Use harmonized labels, but retain study-specific annotations:
+- gluten-specific/activated CD4, Tfh-like CD4, FOXP3+ Treg, candidate Tr1-like CD4;
+- B cells, plasma cells, candidate regulatory B-cell states;
+- natural-memory/NKR IEL, cytotoxic IEL, γδ IEL, CD8 TRM;
+- mature enterocyte, epithelial progenitor/transit-amplifying cells, goblet/secretory cells;
+- myeloid APC subsets, fibroblast/stromal states, endothelial cells.
+
+Do not call a cell Tr1 or Breg based only on a few markers. The public celiac datasets may not directly establish gluten specificity, lineage conversion or suppressive function.
+
+### 3. Test the central hypotheses
+
+**H73 / Tfh-to-Tr1:** Determine whether celiac Tfh-like CD4 signatures overlap published human Tr1 signatures. This is a prioritization exercise only: cross-sectional transcriptomic similarity cannot prove conversion or shared TCR clonotypes.
+
+**H74 / Tr1-to-Breg network:** Look for spatial co-occurrence of candidate IL-10-associated CD4 states and B-cell states in lymphoid aggregates. Do not label B cells as regulatory without a validated functional signature.
+
+**H75 / functional tolerance without full tissue reset:** Compare treated celiac samples with controls to identify residual tissue changes that persist despite clinical/histological response. These are candidate scars, not automatically pathogenic abnormalities.
+
+**H76 / tissue permissiveness:** Test whether persistent CD8 TRM, epithelial IFN-response and stromal programs correlate across donors. Correlation does not establish that they cause injury on gluten re-exposure.
+
+### 4. Analysis safeguards
+
+- Donor-level pseudobulk or mixed models; avoid cell-level pseudoreplication.
+- Explicitly model age, disease state, treatment status, tissue site, sequencing platform and batch where metadata allow.
+- Use independent cohorts for validation rather than train/test splits that leak cells from the same donor.
+- Keep a record of unavailable modalities: scRNA-seq alone cannot establish peptide specificity, TCR antigen recognition, regulatory suppression or clinical tolerance.
+- Distinguish discovery signatures from validated cell identities and causal pathways.
+
+## Initial computational deliverables
+
+1. Dataset manifest with accession, publication, sample counts, modalities, clinical groups, file types and known limitations.
+2. Reproducible preprocessing and donor-level quality-control report.
+3. Harmonized cell-state reference with confidence and evidence labels.
+4. Cross-study replication report for Tfh-like CD4, regulatory candidates, IEL states, epithelial programs and fibroblast states.
+5. Prioritized list of experiments that public observational data cannot answer.
+
+## Source links
+
+- GSE252762: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE252762
+- GSE252545: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE252545
+- GSE277276: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE277276
+- GSE315138: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE315138
