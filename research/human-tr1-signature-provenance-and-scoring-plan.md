@@ -84,6 +84,12 @@ A Tr1-like RNA score is a candidate-state screen only. Stronger evidence would r
 - Jones et al. 2026 antigen-resolved gluten-specific CD4 study: https://pmc.ncbi.nlm.nih.gov/articles/PMC13632718/
 - Jones processed data DOI: https://doi.org/10.5281/zenodo.20721145
 
+## Reference-cohort and translation caveats
+
+GSE261033 is not a large population reference atlas. GEO lists 28 samples because the series includes paired RNA/ATAC libraries, selected healthy-donor and post-treatment patient samples, and in-vitro differentiation time points. The key in-vivo peripheral-blood multiome comparison is small: two healthy donors and one patient nine months after T-allo10 infusion and allogeneic hematopoietic stem-cell transplantation, after one healthy donor was excluded as an outlier in the paper's flow-cytometry analysis. The in-vitro time course is useful for differentiation dynamics, but it does not add independent celiac donors. Treat this as a mechanistic human Tr1 reference, not a population reference distribution.
+
+The Tr1 cells in this study were generated/expanded in an alloantigen and transplant context. Their regulatory program is biologically informative, but the reference does not establish that gluten-specific celiac memory cells can acquire the same program, nor that such cells would function in the celiac intestinal cytokine environment.
+
 ## Current limitation
 
 The exact Table S5/Table S12 gene lists and ScType matrix have not yet been extracted into this repository, the Zenodo Jones dataset has not been downloaded, and no comparative scoring has been run. The next implementation step is to acquire and version the exact gene list and inspect the Jones processed-data file schema before writing analysis code.
