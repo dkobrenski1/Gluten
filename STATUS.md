@@ -13,7 +13,7 @@ Find and evaluate scientifically credible approaches that could ultimately resto
 | Workstream | Status | Intended outcome |
 |---|---|---|
 | Project definition | Established | Clear mission, scope, and success criteria |
-| Literature foundation | In progress | 85 seed records; structured evidence extraction |
+| Literature foundation | In progress | 63 populated records (highest ID: LIT-0086); structured evidence extraction |
 | Disease-mechanism map | In progress | Connect antigen-specific memory, regulation, and tissue effector amplification |
 | Treatment landscape | Started | Evaluate tolerance platforms and clinical evidence without overstating results |
 | AI research assistant | Planned | Source-grounded search, extraction, and synthesis |
@@ -24,7 +24,7 @@ Find and evaluate scientifically credible approaches that could ultimately resto
 
 - Created the GitHub project repository and research framework.
 - Established literature curation protocol and topic taxonomy.
-- Built the initial literature set and structured evidence extraction; it now contains 85 seed records.
+- Built the initial literature set and structured evidence extraction; it now contains 63 populated records (highest ID: LIT-0086).
 - Drafted syntheses on T-cell memory, tolerogenic APCs, HLA/epitope coverage, and regulatory-cell restoration.
 - Compared TAK-101 and KAN-101, including the non-significant KAN-101 phase 2a primary histology result.
 - Added evidence on persistent gluten-specific CD4 memory, antigen-specific Tregs, IL-15-mediated responder resistance, tissue-resident cytotoxic populations, Tr1 cells, epithelial IEL injury/survival, and IL-21 inflammatory amplification.
@@ -296,7 +296,7 @@ This makes the maintenance question more concrete: durable Tr1 activity may requ
 
 Added LIT-0086 (Passerini et al. 2024) and `research/il10-regulatory-networks-across-celiac-stages.md`. This human observational/ex-vivo study compares potential celiac disease, active villous-atrophy disease and treated disease. Potential celiac mucosa showed enrichment of IL-10-producing DC-10 cells; combined IL-10/TGF-beta blockade increased IFN-gamma responses in gliadin-stimulated intestinal T-cell lines. Tr1 cells were relatively enriched in treated mucosa compared with active disease, yet gluten-specific recall can still occur after gluten withdrawal.
 
-**Key interpretation:** regulatory-cell presence or relative abundance is not equivalent to functional tolerance. Potential celiac disease offers a natural human setting in which tolerogenic APCs may help contain an existing gluten-reactive response, but the observational/ex-vivo data do not prove DC-10 causality. Relative Tr1 enrichment after gluten withdrawal may partly reflect contraction of effector populations. The research model now treats antigen-specific Tr1 cells, tolerogenic APCs, IL-10 maintenance signals and tissue context as interacting but separately testable components. Literature database now contains 86 records.
+**Key interpretation:** regulatory-cell presence or relative abundance is not equivalent to functional tolerance. Potential celiac disease offers a natural human setting in which tolerogenic APCs may help contain an existing gluten-reactive response, but the observational/ex-vivo data do not prove DC-10 causality. Relative Tr1 enrichment after gluten withdrawal may partly reflect contraction of effector populations. The research model now treats antigen-specific Tr1 cells, tolerogenic APCs, IL-10 maintenance signals and tissue context as interacting but separately testable components. Literature database currently has 63 populated record IDs, with the highest ID LIT-0086; IDs are not a count.
 
 
 ## Latest research update — reference dataset hierarchy and signature validation
@@ -306,3 +306,8 @@ Resolved the Cepika et al. 2026 Tr1 reference as three assay subseries under GSE
 The official Cepika supplement PDF and Data S1/S2 ZIP have been located. Exact Table S5/Table S12 gene lists remain unextracted; no source-faithful classifier has been implemented. The paper itself labels its in-vivo candidate cluster Cytotoxic/Tr1 because it may contain a mixture of Tr1 and cytotoxic/Th1 cells. This supports the project's conservative candidate-state terminology and separate regulatory, lineage-exclusion, activation and cytotoxic modules.
 
 The Jones et al. paper confirms that the Zenodo deposit contains processed single-cell gene-expression/TCR data and analysis code, and that raw reads are in SRA PRJNA1484625. The Zenodo file inventory has not yet been retrieved, so data parsing and reanalysis remain pending.
+
+
+## Literature inventory count correction
+
+A direct count of record-ID rows in `literature/seed_literature.csv` finds 63 populated records, with the highest identifier LIT-0086. The identifier sequence contains gaps, so the highest ID must not be reported as the number of records. The earlier status statements describing 85 or 86 records were incorrect and have been corrected here. A separate CSV syntax/round-trip validation is still advisable before using the file as a programmatic database.
