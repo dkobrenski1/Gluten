@@ -138,3 +138,14 @@ Recommended order:
 
 ATAC accessibility is supportive regulatory-context evidence, not proof of gene expression, lineage stability or suppressive function. Donors—not cells, libraries or assay modalities—remain the biological units.
 
+
+
+## Additional mechanistic constraint — Tr1 cytotoxicity and activation-state heterogeneity
+
+Cepika et al. 2026 report that human antigen-induced Tr1 cells can express IFN-gamma, perforin and granzymes; their suppressive mechanism can include killing myeloid APCs. In the study's in-vitro system, Tr1 cells expressed granzyme B protein and released cytotoxic granules after stimulation. Cytotoxic expression must not be treated as an automatic exclusion from Tr1 identity. The therapeutic question is target-resolved: APC killing may suppress antigen presentation, while epithelial-cell injury would be harmful. The celiac analysis must report cytotoxicity separately from regulatory scoring and must not erase it from the Tr1 signature.
+
+The in-vitro Tr1 population also separated into resting-like Tr1-A and more activated Tr1-B states. Tr1-B had higher activation-inducible LAG3, CTLA4, DUSP4/DUSP5 and JUNB; RNA-velocity suggested a resting-to-activated direction but did not establish lineage conversion. Candidate regulatory states may be resting or activated, so marker thresholds must account for state.
+
+Orthogonal chromatin evidence is available: 881 significantly accessible peaks in Tr1 versus control populations, with AP-1, MAF, IRF and T-box motif enrichment and prominent IRF4/BHLHE40 footprints. Use chromatin concordance as supporting evidence, not proof of stable lineage or function.
+
+Functional validation priorities now explicitly separate (a) suppression of gluten-reactive CD4 cells, (b) APC-directed cytotoxicity, and (c) epithelial injury. A Tr1-like product should not be considered therapeutically suitable without demonstrating the desired target/outcome profile.
