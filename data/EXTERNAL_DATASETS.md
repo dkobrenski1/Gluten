@@ -81,3 +81,22 @@ Do not call a cell Tr1 or Breg based only on a few markers. The public celiac da
 - **Analysis distinction:** this study found little canonical Tfh signature in circulating gluten-specific cells. This does not refute tissue Tfh-like cells in GSE252545; the cohorts sample different compartments.
 
 See [antigen-resolved gluten-specific CD4 states](../research/antigen-resolved-gluten-specific-cd4-states.md) for the full synthesis and proposed comparison with GSE261033.
+
+## 2026-12-07 refinement — Tr1 reference data architecture
+
+The Cepika et al. paper links two official supplementary deliverables from its PMC record: an 8.8 MB PDF and a 239.4 KB ZIP containing Data S1 and S2. The ZIP is the authoritative next target for exact Table S5/Table S12 extraction. The exact gene tables have not yet been extracted, so no classifier implementation should be treated as source-faithful yet.
+
+The paper's data architecture should be tracked by assay rather than treating the 28-sample GSE261033 subseries as the whole reference:
+- **GSE261033:** scMultiome-related in-vitro differentiation and selected in-vivo peripheral-blood samples; GEO sample count includes paired modalities and time points, not independent donors.
+- **GSE333877:** umbrella/superseries grouping the study's subprojects; do not count it as an independent validation cohort.
+- **Additional study components:** the article reports separate bulk RNA-seq and ATAC-seq profiling used to derive the Tr1 regulatory program. The umbrella BioProject record lists separate transcriptome, epigenomics and scMultiome components. Map each subseries and sample before selecting files; do not merge assay-level sample counts into a donor count.
+
+A crucial empirical caution: Cepika et al. labelled their candidate in-vivo single-cell cluster C8 **"Cytotoxic/Tr1"**, not pure Tr1, because it may contain a mixture of Tr1 and cytotoxic/TH1 cells. Within-cluster expression of Tr1-associated markers was heterogeneous. This is a direct precedent for reporting signature-enriched candidate states rather than asserting identity from ScType alone.
+
+Official references:
+- Article and supplementary-materials links: https://pmc.ncbi.nlm.nih.gov/articles/PMC13353415/
+- Data S1/S2 ZIP: https://pmc.ncbi.nlm.nih.gov/articles/instance/13353415/bin/sciadv.aec6358_data_s1_and_s2.zip
+- GEO subseries: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE261033
+- GEO umbrella: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE333877
+- BioProject components: https://www.ncbi.nlm.nih.gov/bioproject/1473142
+
