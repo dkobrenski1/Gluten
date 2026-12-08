@@ -127,3 +127,15 @@ The Jones et al. article confirms that processed single-cell GEX/TCR data and an
 ## Tr1 cytotoxicity refinement
 
 Cepika et al. 2026 report Tr1-associated granzyme B protein and cytotoxic granule release; Tr1 suppression can include killing myeloid APCs. Do not exclude Tr1 identity based on cytotoxic markers alone. In celiac translation, distinguish APC-directed suppressive killing from harmful epithelial injury. The in-vitro Tr1 population also included resting-like and activated subclusters; the activated state had higher LAG3, CTLA4, DUSP4/DUSP5 and JUNB. Bulk ATAC-seq found 881 significantly accessible peaks with AP-1, MAF, IRF and T-box motif enrichment. These are supportive reference features, not proof of durable identity or function. See `research/cepika-human-tr1-mechanistic-refinements.md`. Exact Table S5/S12 gene sets remain unextracted; no classifier or celiac reanalysis is claimed.
+
+
+## Additional human celiac immune dataset: Passerini et al. 2024
+
+The NLM Dataset Catalog indexes a public supporting-data deposit for Passerini et al. 2024, “IL-10-producing regulatory cells impact on celiac disease evolution” (DOI 10.1016/j.clim.2024.109923). The catalog describes a Mendeley Data / institutional repository deposit (dataset URI `nhzr85fts6`, direct landing page https://ordr.hsr.it/datasets/nhzr85fts6) containing clinical and immunological data used to support the manuscript, plus a `raw_data_description` file mapping raw data to figures/tables.
+
+**Priority:** inspect this deposit before building new analyses. It may allow re-evaluation of the small human potential-CD/active-CD/GFD cohorts, gliadin-specific IFN-gamma/IL-10 responses, DC-10 frequencies and tissue immune composition. First retrieve the data dictionary and file inventory; verify patient-level identifiers, group sizes, missingness, assay definitions and whether raw values are de-identified. Do not infer unreported clinical outcomes or longitudinal trajectories. The cohort is small and the study is observational/ex-vivo, so reanalysis can strengthen estimates and expose confounding but cannot prove DC-10 causality or durable tolerance.
+
+- NLM Dataset Catalog record: https://datasetcatalog.nlm.nih.gov/dataset?q=0001355294
+- Dataset landing page: https://ordr.hsr.it/datasets/nhzr85fts6
+- Article: https://pmc.ncbi.nlm.nih.gov/articles/PMC10905269/
+
