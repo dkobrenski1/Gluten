@@ -249,3 +249,11 @@ A key interpretive refinement comes from the paper itself: its candidate in-vivo
 
 Updated the Tr1 scoring specification and public-dataset inventory with the supplement links, assay-level data architecture and mixed-cluster caveat. Next: extract exact source tables, verify overlap among the 13 negative core genes and eight added lineage-exclusion markers, then inspect the Jones Zenodo file schema before coding.
 
+## Dataset architecture correction — Cepika Tr1 reference spans three GEO subseries
+
+Corrected the public-data roadmap after resolving the umbrella BioProject. GSE333877 contains three subseries: GSE333496 bulk RNA-seq (11 samples), GSE333876 bulk ATAC-seq (33 samples), and GSE261033 scMultiome (28 assay samples). The RNA/ATAC component includes in-vitro T-allo10/Tr1 and control populations generated across five healthy donor pairs; the scMultiome component includes selected in-vivo samples and differentiation time points. These sample counts are assay counts, not independent donor counts, and GSE333877 is not an independent cohort.
+
+This changes the computational priority: reproduce the bulk RNA signature and donor structure first, examine chromatin accessibility as an orthogonal regulatory layer second, use scMultiome to understand heterogeneity third, and only then score the locked program in antigen-resolved gluten-specific celiac cells. ATAC accessibility supports regulatory plausibility but does not prove stable lineage or suppressive function.
+
+The Jones et al. paper confirms the Zenodo processed GEX/TCR data and code deposit (DOI 10.5281/zenodo.20721145), but the exact Zenodo file inventory remains uninspected. No file schema, download or reanalysis is claimed.
+
