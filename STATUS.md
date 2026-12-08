@@ -13,7 +13,7 @@ Find and evaluate scientifically credible approaches that could ultimately resto
 | Workstream | Status | Intended outcome |
 |---|---|---|
 | Project definition | Established | Clear mission, scope, and success criteria |
-| Literature foundation | In progress | 34 seed records; structured evidence extraction |
+| Literature foundation | In progress | 36 seed records; structured evidence extraction |
 | Disease-mechanism map | In progress | Connect antigen-specific memory, regulation, and tissue effector amplification |
 | Treatment landscape | Started | Evaluate tolerance platforms and clinical evidence without overstating results |
 | AI research assistant | Planned | Source-grounded search, extraction, and synthesis |
@@ -74,6 +74,7 @@ Added LIT-0032 (Fina et al. 2008) and LIT-0033 (Peluso et al. 2007). Celiac biop
 
 Added LIT-0034 (Battaglia et al. 2013). It supports IL-21 effects on Treg development/expansion but found no reversal of mature Treg suppressive activity in its tested human-cell assays, contrasting with Peluso et al. 2007. The IL-21 bridge hypothesis is therefore narrowed: assess Treg development, mature eTreg function, and responder susceptibility as separate endpoints.
 
+- Added gut-homing and tissue-adapted Treg research, including human small-intestinal Treg heterogeneity and the potential modular combination of gut-homing programming with gluten-specific TCR editing.
 - Added a compartment-aware IL-15 pathway synthesis, including epithelial IEL activation, JAK3/STAT5 survival, Akt/STAT3/IL-21 amplification, TGF-beta/Smad3 interference, and systemic immune trade-offs.
 - Added conflicting human-cell evidence on IL-21 and Treg suppression; separated Treg development, mature Treg function, and responder susceptibility as distinct experimental endpoints.
 
