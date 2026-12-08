@@ -1,6 +1,6 @@
 # Project Status
 
-**Last updated:** 2026-12-07  
+**Last updated:** 2026-12-08  
 **Overall status:** Active research foundation  
 **Current milestone:** Establish a reproducible cross-study comparison of human Tr1 identity and celiac Tfh-like CD4 states, then prioritize functional tests of antigen-specific reprogramming.
 
@@ -13,7 +13,7 @@ Find and evaluate scientifically credible approaches that could ultimately resto
 | Workstream | Status | Intended outcome |
 |---|---|---|
 | Project definition | Established | Clear mission, scope, and success criteria |
-| Literature foundation | In progress | 79 populated records (highest ID: LIT-0087); structured evidence extraction |
+| Literature foundation | In progress | 80 populated records (highest ID: LIT-0088); structured evidence extraction |
 | Disease-mechanism map | In progress | Connect antigen-specific memory, regulation, and tissue effector amplification |
 | Treatment landscape | Started | Evaluate tolerance platforms and clinical evidence without overstating results |
 | AI research assistant | Planned | Source-grounded search, extraction, and synthesis |
@@ -24,7 +24,7 @@ Find and evaluate scientifically credible approaches that could ultimately resto
 
 - Created the GitHub project repository and research framework.
 - Established literature curation protocol and topic taxonomy.
-- Built the initial literature set and structured evidence extraction; it now contains 79 populated records (highest ID: LIT-0087).
+- Built the initial literature set and structured evidence extraction; it now contains 80 populated records (highest ID: LIT-0088).
 - Drafted syntheses on T-cell memory, tolerogenic APCs, HLA/epitope coverage, and regulatory-cell restoration.
 - Compared TAK-101 and KAN-101, including the non-significant KAN-101 phase 2a primary histology result.
 - Added evidence on persistent gluten-specific CD4 memory, antigen-specific Tregs, IL-15-mediated responder resistance, tissue-resident cytotoxic populations, Tr1 cells, epithelial IEL injury/survival, and IL-21 inflammatory amplification.
@@ -336,3 +336,11 @@ The planned celiac scoring framework now separates positive Tr1, core negative s
 ## Latest data-discovery update — Passerini et al. supporting dataset
 
 Identified a public supporting-data deposit indexed by the NLM Dataset Catalog for Passerini et al. 2024 (LIT-0086), dataset URI `nhzr85fts6` at https://ordr.hsr.it/datasets/nhzr85fts6. The catalog describes clinical and immunological data used in the paper and a `raw_data_description` file mapping raw values to figures/tables. Added it to the external dataset inventory as a high-priority human data target. File inventory, schema and raw data have not yet been retrieved or analyzed.
+
+## Latest research update — anti-IL-15 clinical proof-of-concept and public dataset inventory (2026-12-08)
+
+Added LIT-0088 and research/tev53408-anti-il15-phase2a-results.md. The November 2026 International Celiac Disease Symposium abstract reports that a single dose of TEV-53408 attenuated gluten-induced villous injury during a six-week, 3 g/day gluten challenge: week-8 Vh:Cd LS mean change -0.43 versus -0.88 with placebo (mITT 20 vs 23; treatment difference 0.45, 95% CI 0.06–0.84; p<0.05). IEL density and exploratory inflammatory markers also favored treatment. This is meaningful human clinical evidence for the drug's ability to protect tissue during short-term gluten exposure, but it does not establish tolerance, memory-cell reprogramming, or protection after drug washout. The study is small, the primary analysis is based on 43 completers, and full peer-reviewed results and longer-term follow-up remain pending. This positive result should update—but not erase—the earlier mixed anti-IL-15 clinical record.
+
+The Passerini et al. 2024 public supporting-data deposit has now been verified at the file-inventory level: 18 figure-linked CSVs and one RTF raw-data description are available under a CC BY 4.0 deposit. No raw values have yet been downloaded or analyzed. The next data step is to obtain and read the RTF dictionary before interpreting the figure files.
+
+The literature database now contains 80 populated records (highest ID LIT-0088).
