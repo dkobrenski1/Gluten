@@ -240,3 +240,12 @@ Updated `research/human-tr1-signature-provenance-and-scoring-plan.md` with these
 ## Additional reference-dataset caveat — GSE261033
 
 GEO's 28-sample count includes multiple assay modalities and in-vitro time points, not 28 independent donors. The key in-vivo peripheral-blood multiome reference is limited to two healthy donors and one patient nine months after T-allo10 infusion/allo-HSCT, with one healthy donor excluded as a flow-cytometry outlier. This is a mechanistic human Tr1 reference, not a population-scale atlas. The alloantigen/transplant context is not equivalent to gluten-specific memory or the celiac intestinal environment. These limits are now explicit in the Tr1 scoring specification.
+
+## Latest research refinement — Tr1 supplement located; candidate cluster is mixed
+
+Located the official Cepika et al. 2026 supplementary-materials section. It links the 8.8 MB supplement PDF and a 239.4 KB Data S1/S2 ZIP, which is the authoritative target for exact Table S5/Table S12 gene extraction. The files have been located but the gene tables have **not yet been extracted or independently verified**; no scoring code or celiac-data analysis is claimed.
+
+A key interpretive refinement comes from the paper itself: its candidate in-vivo single-cell cluster C8 was labelled **"Cytotoxic/Tr1"**, because it could contain a mixture of Tr1 and cytotoxic/Th1 cells. Tr1-associated marker expression was heterogeneous within the cluster. This directly supports our conservative reporting rule: a signature score identifies a candidate Tr1-like program, not a functional Tr1 cell. The celiac comparison must retain separate regulatory, lineage-exclusion, activation and cytotoxic modules, and donor-level replication.
+
+Updated the Tr1 scoring specification and public-dataset inventory with the supplement links, assay-level data architecture and mixed-cluster caveat. Next: extract exact source tables, verify overlap among the 13 negative core genes and eight added lineage-exclusion markers, then inspect the Jones Zenodo file schema before coding.
+
