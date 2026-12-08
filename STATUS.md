@@ -13,7 +13,7 @@ Find and evaluate scientifically credible approaches that could ultimately resto
 | Workstream | Status | Intended outcome |
 |---|---|---|
 | Project definition | Established | Clear mission, scope, and success criteria |
-| Literature foundation | In progress | 57 seed records; structured evidence extraction |
+| Literature foundation | In progress | 62 seed records; structured evidence extraction |
 | Disease-mechanism map | In progress | Connect antigen-specific memory, regulation, and tissue effector amplification |
 | Treatment landscape | Started | Evaluate tolerance platforms and clinical evidence without overstating results |
 | AI research assistant | Planned | Source-grounded search, extraction, and synthesis |
@@ -24,7 +24,7 @@ Find and evaluate scientifically credible approaches that could ultimately resto
 
 - Created the GitHub project repository and research framework.
 - Established literature curation protocol and topic taxonomy.
-- Built the initial literature set and structured evidence extraction; it now contains 57 seed records.
+- Built the initial literature set and structured evidence extraction; it now contains 62 seed records.
 - Drafted syntheses on T-cell memory, tolerogenic APCs, HLA/epitope coverage, and regulatory-cell restoration.
 - Compared TAK-101 and KAN-101, including the non-significant KAN-101 phase 2a primary histology result.
 - Added evidence on persistent gluten-specific CD4 memory, antigen-specific Tregs, IL-15-mediated responder resistance, tissue-resident cytotoxic populations, Tr1 cells, epithelial IEL injury/survival, and IL-21 inflammatory amplification.
@@ -90,6 +90,10 @@ Added `research/antigen-presentation-niches-and-treg-trafficking.md`. The 2025 Y
 ## Latest research update — eTreg manufacturability and genomic safety
 
 The celiac eTreg concept now has a more explicit product-development gap. Human cancer T-cell trials show that precision TCR replacement and multiplex CRISPR editing can be administered clinically, but translocations have been observed; a separate primary-cell study documents partial/whole chromosome loss and shows manufacturing conditions can reduce the problem. These are not estimates of risk for the Porret process: they justify product-specific genomic-integrity testing. The new synthesis proposes candidate quality attributes spanning identity, TSDR/FOXP3 stability, antigen specificity, potency, genomic integrity, cryopreservation and controllability. It is a research framework, not a regulatory specification.
+
+## Latest research update — adaptive immunity and epithelial/IEL persistence
+
+Added LIT-0058–0062 and `research/adaptive-immunity-and-epithelial-iel-persistence.md`. The evidence supports antigen-dependent initiation with partly antigen-independent tissue-damage execution: epithelial stress/IL-15 can license cytotoxic IELs to kill enterocytes without conventional TCR recognition at the moment of killing. However, human observations and DQ8 mouse work indicate adaptive gluten-specific immunity and epithelial stress cooperate; IL-15 alone should not be treated as sufficient to explain typical celiac villous atrophy. Mayassi et al. show persistent remodeling of resident gamma-delta IEL subsets after gluten withdrawal, but this is not proof of ongoing injury. A more self-sustaining gluten-independent circuit is most clearly relevant to rare refractory celiac disease, especially type II, and must not be generalized to ordinary celiac disease.
 
 ## Latest research update — HLA and antigen coverage
 
