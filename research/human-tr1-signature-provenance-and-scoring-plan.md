@@ -8,6 +8,8 @@ Cepika et al. 2026, *Epigenetic landscape, key transcriptional regulators, and i
 
 The study defines a Tr1 expression signature by intersecting genes differentially expressed in antigen-induced Tr1 cells versus other cells in both its single-cell dataset and previously published bulk RNA-seq data. The article reports **68 commonly up-regulated and 13 commonly down-regulated genes** (Table S12). It then expands the down-regulated side with canonical lineage-exclusion markers: FOXP3 and IKZF2 (FOXP3+ Treg), RORC, IL23R and CCR6 (Th17), BCL6 and CXCR5 (Tfh), and GATA3 (Th2). Therefore, do not casually describe the published signature as a 73-gene set: 68 + 13 = 81 core shared DEGs, with a further eight named lineage-exclusion genes added to the negative set in the described expanded classifier. The exact full table should be extracted from Table S12 before implementation, and any overlaps checked rather than assumed.
 
+The paper also reports a separate initial single-cell contrast with 90 genes up-regulated in its Tr1 cluster (Table S5). That 90-gene set is not interchangeable with the later cross-platform 68/13 signature. The exact gene symbols and overlaps among Table S5, the 81 core genes and the expanded classifier must be checked directly in the supplementary tables before implementation.
+
 The authors used the signature with ScType for cell annotation. They caution that Tr1 features overlap with Th1, TEMRA, Tfh and Tph states, that non-CD4 cells should be removed before classification, and that predicted Tr1 populations require functional validation. The signature is a classifier aid, not a substitute for suppressive-function evidence.
 
 ## Biological interpretation of the reference
