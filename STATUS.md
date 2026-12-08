@@ -157,3 +157,8 @@ Added LIT-0070–0071. Gianfrani et al. (2003) identified an HLA-A2-restricted A
 
 
 A key interpretive guardrail has been added: older HLA-A2 gliadin-specific CD8 studies do not establish that all cytotoxic IELs are gluten-specific or identical to the populations in the 2026 spatial study. H62 now explicitly treats gluten-specific class-I-restricted CD8 cells as a potential subset and calls for paired TCR/antigen-specificity mapping.
+
+
+## Antigen-specificity synthesis — heterogeneous IEL model
+
+Added LIT-0072–0074. Picascia et al. (2017) expands evidence for gliadin-reactive CD8 responses restricted by HLA-A1/B8. Risnes et al. (2021) provides counterevidence to assuming all challenge-expanded CD8/gamma-delta IEL clonotypes directly recognize gluten: in five paired TCR-sequenced subjects, expanded/shared clonotypes were diverse without discernible common motifs. Kornberg et al. (2023) describes persistent natural-memory NKR+ IELs that can rapidly acquire cytotoxic natural-effector phenotypes in parallel with gluten-specific CD4 activation. The integrated model is heterogeneous: some class-I-restricted CD8 cells can recognize gliadin, while many IELs may be mobilized/reprogrammed as inflammatory bystanders. Direct TCR recognition and cytokine/NK-receptor licensing may coexist. Added H63–H65 and a cell identity→antigen→function→location experimental priority. Literature database now has 74 records.
