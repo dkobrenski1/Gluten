@@ -226,3 +226,12 @@ Refined the Cepika et al. 2026 reference before coding the cross-study analysis.
 Created `research/human-tr1-signature-provenance-and-scoring-plan.md`. It specifies source provenance, separate positive/negative and biological component scores, activation/IFN/cytotoxic sensitivity analyses, donor-level replication, and orthogonal functional validation. This is a more defensible approach than treating IL10, LAG3, CTLA4 or transcription-factor expression as proof of Tr1 identity.
 
 **Correction to the preceding research note:** the core shared DEG count is 81 (68 + 13), not 73. The expanded classifier adds the eight named lineage-exclusion genes, subject to exact Table S12 verification. No data have yet been downloaded or scored.
+
+
+## Latest research refinement — Tr1 signature versions and cytotoxic overlap
+
+A closer reading of Cepika et al. 2026 distinguishes three analysis objects: (1) 90 genes up-regulated in the initial single-cell Tr1 cluster (Table S5); (2) a cross-platform core of 68 up- and 13 down-regulated genes shared between single-cell and prior bulk RNA-seq (Table S12); and (3) an expanded ScType classifier that adds eight canonical CD4-lineage exclusion markers to the negative side. These must be extracted and stored separately; the exact gene lists and any overlaps remain to be checked against the supplement.
+
+A second important refinement is that Tr1 cells are not simply non-cytotoxic. They can express IFNG and granzymes. In the paper's direct comparison, conventional TH1 cells were relatively enriched for GZMH, FCRL6, FGFBP2, NKG7 and PRF1, whereas Tr1 cells were relatively enriched for LAG3, LGMN, CTLA4, FURIN and MAF. IRF4, BATF, VDR and TOX2 also overlap with activated Treg-like states. The celiac analysis will therefore treat cytotoxicity and activation as graded modules, not binary exclusion rules.
+
+Updated `research/human-tr1-signature-provenance-and-scoring-plan.md` with these distinctions. The next step remains extraction of exact supplement tables and inspection of the Jones processed-data schema; no data have been downloaded or reanalyzed.
