@@ -139,3 +139,31 @@ The decisive missing experiment is lineage-resolved conversion of human gluten-s
 - Chen et al. 2021, human alloantigen-specific Tr1 function and persistence: https://pmc.ncbi.nlm.nih.gov/articles/PMC9451143/
 - Solé & Santamaria 2021, pMHCII-mediated Tr1 reprogramming review: https://pubmed.ncbi.nlm.nih.gov/34335585/
 - Porret et al. 2025, engineered gluten-specific Tregs and bystander suppression: https://pubmed.ncbi.nlm.nih.gov/40106579/
+
+
+## 11. New human Tr1 identity data: moving beyond surface markers
+
+Cepika et al. 2026 (LIT-0078) provides a useful multiomic reference for antigen-induced human Tr1 cells. The study combines single-cell transcriptomics/TCR profiling, ATAC-seq and CRISPR-based functional genomics. IRF4, BATF and MAF had important roles in human Tr1 differentiation, phenotype and function. The study also derives a transcriptional signature for identifying candidate Tr1 cells in human datasets.
+
+Important cautions:
+- This is an alloantigen/tolerogenic-DC model, not gluten-specific celiac memory.
+- Tr1-like signatures overlap with activated Th1, Tfh-like and cytotoxic CD4 states.
+- CD49b/LAG-3 and IL-10 alone are insufficient to establish a stable regulatory lineage.
+- The study's multiomic signature is a better identity reference, but suppressive function still needs to be demonstrated in the actual celiac tissue context.
+
+**Updated assay recommendation:** combine paired TCR lineage tracking, single-cell RNA-seq, ATAC-seq or equivalent chromatin profiling, candidate TF activity (IRF4/BATF/MAF and context-dependent BHLHE40/PRDM1), and direct suppression assays. Use the molecular signature to classify candidate cells, not to replace functional proof.
+
+## 12. The pMHCII nanoparticle evidence is stronger—and more nuanced—than a simple persistence story
+
+- **Clemente-Casares et al. 2016 (LIT-0079):** pMHCII nanoparticles redirected disease-primed autoreactive CD4 cells into antigen-specific Tr1-like cells in multiple mouse autoimmune models, including human PBMC-engrafted mice. The induced cells suppressed antigen-loaded APCs and promoted cognate regulatory B-cell differentiation. This is direct preclinical evidence that the target precursor can be antigen-experienced rather than naïve.
+- **Umeshappa et al. 2019 (LIT-0080):** in liver-autoimmunity models, pMHCII-NP-induced Tr1-like cells recruited to liver and draining nodes and were associated with local Breg formation and myeloid APC suppression. However, in one PBC model, circulating cognate Tr1-like cells declined to about half within 4–6 weeks after withdrawal. Intermittent retreatment restored them.
+
+This changes the durability framing: do not assume one transient treatment will install permanent regulatory memory. Persistence depends on disease model, tissue niche, antigen availability and regulatory-network support. Some models show months-long persistence; others show meaningful contraction over weeks. A celiac program must measure its own withdrawal kinetics and may ultimately require periodic re-induction or a persistent cell product.
+
+## 13. Additional hypotheses and revised priorities
+
+- **H70 — Tr1 identity is a regulatory program, not a marker combination.** IRF4, BATF and MAF contribute to human antigen-induced Tr1 differentiation, but classification requires multiomic context and functional suppression. Confidence: moderate-high for the human alloantigen model; untested in celiac-specific reprogramming.
+- **H71 — disease-primed memory cells may be reprogrammable.** pMHCII nanoparticles redirected antigen-experienced autoreactive CD4 cells in multiple non-celiac mouse models. Confidence: moderate preclinically; low for human gluten-specific memory.
+- **H72 — persistence after withdrawal is context-dependent.** Some pMHCII models report prolonged persistence, while a liver-autoimmunity model showed substantial contraction within 4–6 weeks. Confidence: high that persistence varies by model; celiac-specific kinetics unknown.
+
+**Revised experimental priority:** measure not only whether a regulatory phenotype is induced, but whether its clone-specific suppressive function persists after withdrawal, whether regulatory cells occupy the right lymphoid and intestinal niches, and whether a secondary regulatory network remains when the original induced cells contract.
