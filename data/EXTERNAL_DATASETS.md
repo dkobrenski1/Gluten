@@ -100,3 +100,25 @@ Official references:
 - GEO umbrella: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE333877
 - BioProject components: https://www.ncbi.nlm.nih.gov/bioproject/1473142
 
+## Correction: Cepika study has three GEO subseries (2026-12-07)
+
+The prior inventory understated the study's public data architecture by treating GSE261033 as the principal usable reference. The umbrella GSE333877 contains three distinct subseries:
+- **GSE261033 — scMultiome:** selected in-vivo peripheral-blood samples plus in-vitro differentiation time points; GEO lists 28 assay samples. These are not 28 independent donors.
+- **GSE333876 — ATAC-seq:** 33 samples from the antigen-induced Tr1 and control-cell profiling component. BioProject PRJNA1473148 describes T-allo10 and control T-allo cells generated from total CD4 T-cell/dendritic-cell donor pairs from five healthy donors; Tr1 and non-Tr1 cells were isolated at day 10, with Teff controls from T-allo products.
+- **GSE333496 — RNA-seq:** 11 samples, the bulk transcriptomic component used alongside single-cell data to derive the shared Tr1 expression signature.
+
+GSE333877 is the umbrella, not an independent fourth cohort. Do not pool sample counts across modalities or count paired assays as independent donors. The five-donor in-vitro bulk/ATAC component is a more useful independent-donor reference for signature derivation than the very small in-vivo scMultiome cohort, while remaining an alloantigen-driven in-vitro system rather than celiac biology.
+
+This supports a better analysis order: extract and reproduce bulk Tr1-vs-control expression contrasts and ATAC accessibility first; then use scMultiome to understand within-cell heterogeneity and chromatin/RNA concordance; finally test the locked signature in the antigen-resolved Jones celiac dataset.
+
+Sources:
+- SuperSeries/BioProject component map: https://www.ncbi.nlm.nih.gov/bioproject/1473142
+- ATAC subseries GSE333876 / BioProject PRJNA1473148: https://www.ncbi.nlm.nih.gov/bioproject/1473148
+- RNA-seq subseries GSE333496: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE333496
+- scMultiome GSE261033: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE261033
+- Umbrella GSE333877: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE333877
+
+## Jones et al. Zenodo record: file schema still pending
+
+The Jones et al. article confirms that processed single-cell GEX/TCR data and analysis code are deposited at Zenodo DOI 10.5281/zenodo.20721145, with raw reads at PRJNA1484625. The public article does not enumerate the Zenodo filenames in its data-availability statement. The record's file inventory has not yet been retrieved; inspect the Zenodo API/landing page or run the repository's metadata-first script before selecting a parser or downloading data. Do not assume a Seurat, AnnData, or 10x format until the files are listed.
+
