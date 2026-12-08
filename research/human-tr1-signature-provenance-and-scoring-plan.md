@@ -95,3 +95,28 @@ The Tr1 cells in this study were generated/expanded in an alloantigen and transp
 ## Current limitation
 
 The exact Table S5/Table S12 gene lists and ScType matrix have not yet been extracted into this repository, the Zenodo Jones dataset has not been downloaded, and no comparative scoring has been run. The next implementation step is to acquire and version the exact gene list and inspect the Jones processed-data file schema before writing analysis code.
+
+## Supplement files located and an important annotation warning (2026-12-07)
+
+The primary article's PMC supplementary-materials section explicitly links both the 8.8 MB PDF and a separate 239.4 KB ZIP named `sciadv.aec6358_data_s1_and_s2.zip`. The latter is the next authoritative extraction target for Data S1/S2; the exact Table S5/Table S12 rows have **not yet been extracted or independently checked**. Preserve this distinction: locating the official file is not the same as extracting or verifying its contents.
+
+A further caution comes directly from the paper's own in-vivo analysis. The authors did **not** confidently label their candidate cluster C8 as pure Tr1: they annotated it **"Cytotoxic/Tr1"**, explicitly noting that it could contain a mixture of Tr1 and cytotoxic or TH1 cells. Within that cluster, some cells had high LAG3/CXCR6/CD38 while others showed only background expression. This is a particularly relevant warning for our celiac comparison, where gluten-specific CD4 cells are predominantly activated/Th1-like and include a cytotoxic subset. A positive ScType score should therefore be reported as a Tr1-signature-enriched candidate state, not a definitive Tr1 cell identity.
+
+The paper also shows why one cannot demand a fixed level of every canonical marker: in its candidate C8 cluster, CTLA4 was lower than in FOXP3+ Tregs, and CXCR6 was also expressed in Th17 and Treg clusters. IFNG, GZMA and GZMB were present in the candidate cluster, while MAF was also expressed in effector clusters. These findings reinforce the plan to retain separate positive, negative-lineage, activation, cytokine and cytotoxic modules and to examine per-cell heterogeneity.
+
+### Updated extraction workflow
+
+1. Obtain the official Data S1/S2 ZIP and inspect its file inventory without changing or reformatting source tables.
+2. Identify the exact table(s) containing Table S5 and Table S12 and preserve the original worksheets/columns.
+3. Export source-attributed machine-readable TSV/CSV copies with table number, direction, comparison, and source filename recorded.
+4. Verify counts (90 initial single-cell upregulated; 68 upregulated + 13 downregulated cross-platform core) against the article text and supplement.
+5. Compare the eight added lineage-exclusion genes with the 13 core downregulated genes; calculate the actual unique expanded negative-set size rather than assuming no overlap.
+6. Only then implement a source-faithful ScType matrix and a separately labelled project sensitivity-analysis score.
+
+### Additional primary-source links
+
+- Official supplement landing section in PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC13353415/#supplementary-materials
+- Data S1/S2 ZIP: https://pmc.ncbi.nlm.nih.gov/articles/instance/13353415/bin/sciadv.aec6358_data_s1_and_s2.zip
+- Article text describing the ambiguous in-vivo cluster and signature: https://pmc.ncbi.nlm.nih.gov/articles/PMC13353415/
+- Related GEO umbrella record: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE333877
+
