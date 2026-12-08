@@ -13,7 +13,7 @@ Find and evaluate scientifically credible approaches that could ultimately resto
 | Workstream | Status | Intended outcome |
 |---|---|---|
 | Project definition | Established | Clear mission, scope, and success criteria |
-| Literature foundation | In progress | 83 populated records (highest ID: LIT-0091); structured evidence extraction |
+| Literature foundation | In progress | 85 populated records (highest ID: LIT-0092); structured evidence extraction |
 | Disease-mechanism map | In progress | Connect antigen-specific memory, regulation, and tissue effector amplification |
 | Treatment landscape | Started | Evaluate tolerance platforms and clinical evidence without overstating results |
 | AI research assistant | Planned | Source-grounded search, extraction, and synthesis |
@@ -24,7 +24,7 @@ Find and evaluate scientifically credible approaches that could ultimately resto
 
 - Created the GitHub project repository and research framework.
 - Established literature curation protocol and topic taxonomy.
-- Built the initial literature set and structured evidence extraction; it now contains 83 populated records (highest ID: LIT-0091).
+- Built the initial literature set and structured evidence extraction; it now contains 85 populated records (highest ID: LIT-0092).
 - Drafted syntheses on T-cell memory, tolerogenic APCs, HLA/epitope coverage, and regulatory-cell restoration.
 - Compared TAK-101 and KAN-101, including the non-significant KAN-101 phase 2a primary histology result.
 - Added evidence on persistent gluten-specific CD4 memory, antigen-specific Tregs, IL-15-mediated responder resistance, tissue-resident cytotoxic populations, Tr1 cells, epithelial IEL injury/survival, and IL-21 inflammatory amplification.
@@ -403,3 +403,11 @@ Created `research/gluten-specific-treg-assay-discrepancy.md` to reconcile, witho
 ## Latest research update — stronger validation of gluten-specific FOXP3+ Tregs (2026-12-08)
 
 Added LIT-0092 (Cook et al. 2020) and refined `research/gluten-specific-treg-assay-discrepancy.md`. The 2020 follow-up reports that the OX40/CD25/CD39 gate was >80% enriched for CD25-high/CD127-low/FOXP3+ Tregs and that >85% of gluten-specific gated cells originated from peripheral FOXP3+ Tregs; it also found an oligoclonal TCR-beta repertoire in three celiac donors. This makes it inappropriate to dismiss Cook et al. 2017 as CD39-only misclassification. Conversely, Jones et al. 2026 detected ENTPD1/CD39 transcript in a TH1-like cluster, showing transcript-level CD39 alone is not a Treg identifier. The ~80% versus ~2% estimates remain unresolved because assay gates, denominators and measurement layers differ. Literature set now contains 84 populated records (highest ID: LIT-0092).
+
+## Latest research update — official Cepika Table S12 extracted (2026-12-08)
+
+The official Data S1/S2 archive was uploaded to the repository in commit `7433b8b`. I extracted the Excel workbook `aec6358_data_s1.xlsx`, worksheet **Table S12**, and verified the exact source lists: **68 core Tr1-upregulated genes, 13 core Tr1-downregulated genes, and eight added lineage-exclusion genes**. The 13 downregulated genes and eight exclusions have no overlap, giving 21 unique negative-set genes. The source-faithful list is now stored in `research/cepika-2026-table-s12-locked-signature.csv`, with extraction notes in `research/cepika-2026-table-s12-extraction.md`.
+
+This supersedes earlier statements that exact Table S12 membership was still unavailable. The 68-gene positive list includes `IFNG`, `IL21`, `CSF2`, `GZMA` and `CST7` as well as regulatory-associated genes. Cytokine/interferon and cytotoxic expression must therefore be scored as separate functional/state modules, not used as blanket Tr1 exclusion criteria. The eight lineage-exclusion genes remain separate from the 13 core-down genes. Table S5 remains a distinct single-cell DEG object and must not be conflated with Table S12.
+
+**What is now complete:** exact Table S12 gene membership, directions and expanded-negative-set overlap audit. **What is not complete:** independent reproduction of the signature in GEO, extraction/analysis of Table S5, or scoring of the Jones gluten-specific cells. No functional tolerance or lineage conversion is inferred.
