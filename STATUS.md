@@ -443,3 +443,17 @@ A separate mouse study (Gotot et al. 2012) found that Tregs can directly suppres
 The next decisive experiment is an autologous celiac T–B/APC co-culture with gluten-specific CD4 cells, candidate Tr1-like cells, TG2/DGP-specific B cells and TG2–gluten complexes. It should measure T-cell helper function, B-cell activation/plasmablast differentiation/antibody output, Breg function, TCR clonotype persistence, and regulatory activity after washout. Mucosal epithelial safety and histologic protection remain separate endpoints.
 
 The literature CSV now contains 93 unique populated records (highest ID LIT-0101). This count is based on record-ID rows, not the highest ID alone.
+
+## Latest research update — IL-15 has a context-dependent relationship with Tr1 regulation (2026-12-10)
+
+Added LIT-0102 (Bacchetta et al. 2002) and LIT-0103 (Brockmann et al. 2017), plus `research/il15-regulatory-cell-paradox-and-tr1-stability.md`.
+
+The important correction is that IL-15 is not uniformly anti-regulatory. In defined human in-vitro cultures, IL-15 supported expansion of established Tr1 clones; the cells continued to secrete immunosuppressive cytokines. In human celiac studies, however, IL-15 made responder T cells resistant to regulatory suppression, with PI3K signaling implicated. This means a tissue can contain regulators that remain viable or even expand while the target effector cells resist their suppressive action.
+
+A second maintenance requirement emerged: mature Tr1 cells need IL-10 receptor signaling to sustain IL-10 production and regulatory function. Brockmann et al. showed this in mouse in-vivo models and confirmed IL-10R dependence in human Tr1 cells in vitro. This suggests that initial Tr1 differentiation, expansion, and long-term suppressive function are separate endpoints.
+
+The revised working model has two independent axes: **regulator-intrinsic stability** (IL-10R/p38/IL-10 feedback) and **responder susceptibility** (IL-15/PI3K-associated resistance). The priority experiment now independently conditions regulators and responders with IL-15, distinguishes soluble IL-15 from APC trans-presentation, washes cells before testing, and measures suppression after repeat stimulation. It should also test whether IL-15 blockade restores responder susceptibility without compromising Tr1 persistence or unrelated immune functions.
+
+This does not establish that celiac patients need IL-15 blockade before tolerance induction. That sequence is a testable hypothesis only. TEV-53408's short-term tissue-protection result does not demonstrate generation or maintenance of gluten-specific Tr1 cells.
+
+The literature CSV now contains 95 unique populated records (highest ID LIT-0103).
