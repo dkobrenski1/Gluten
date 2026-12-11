@@ -42,7 +42,7 @@ This is useful evidence that regulatory T cells can act directly on B cells, but
 
 ### 4. Celiac disease supplies a plausible target circuit, not yet a demonstrated regulatory solution
 
-Celiac studies show that TG2–gluten complexes can be captured by TG2-specific and DGP-specific B cells, which then present gluten-derived peptides to gluten-specific CD4 cells and receive cognate help. In vitro, B-cell proliferation is greatly reduced when cognate T-cell help is unavailable (Lindstad et al., 2021; LIT-0095). A separate TG2 BCR knock-in mouse study found that autoreactive TG2-specific B cells were not deleted or anergized and could produce autoantibodies when given T-cell help (Høydahl et al., 2020; LIT-0095-adjacent existing literature record).
+Celiac studies show that TG2–gluten complexes can be captured by TG2-specific and DGP-specific B cells, which then present gluten-derived peptides to gluten-specific CD4 cells and receive cognate help. In vitro, B-cell proliferation is greatly reduced when cognate T-cell help is unavailable (Lindstad et al., 2021; LIT-0095). A separate TG2 BCR knock-in mouse study found that autoreactive TG2-specific B cells were not deleted or anergized and could produce autoantibodies when given T-cell help (Høydahl et al., 2020; LIT-0101).
 
 Human celiac gut studies also identify gluten-reactive CD4 populations with Tph/Tfh-like helper features. But Tph cells are generally CXCR5-negative peripheral helpers, whereas the pMHCII-NP lineage work specifically establishes a Tfh-to-Tr1 route in mice. Similarity in IL-21, PD-1, ICOS or B-cell-help function is not proof that these are the same precursor state or that celiac Tph cells are reprogrammable by the same intervention.
 
